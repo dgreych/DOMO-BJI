@@ -3,7 +3,7 @@
 <h1 align="center">DOMO</h1>
 <p align="center"><strong>Interfaces reais para demandas reais.</strong><br>Vitrine de sites e demonstrações digitais da Domo, publicada em GitHub Pages com páginas estáticas independentes.</p>
 <p align="center"><code>ESTÚDIO DIGITAL · PORTFÓLIO</code></p>
-<p align="center">[**Portfólio**](https://dgreych.github.io/DOMO-BJI/) · [**DiMeo Family**](https://dgreych.github.io/DOMO-BJI/dimeo-family/) · [**Atendimento**](https://wa.me/5522997028553)</p>
+<p align="center">[**Portfólio**](https://dgreych.github.io/DOMO-BJI/) · [**Beleza Leal**](https://dgreych.github.io/DOMO-BJI/beleza-leal/) · [**Atendimento**](https://wa.me/5522997028553)</p>
 
 ---
 
@@ -18,7 +18,7 @@
 ## Documentação e acesso
 
 - [Portfólio](https://dgreych.github.io/DOMO-BJI/)
-- [DiMeo Family](https://dgreych.github.io/DOMO-BJI/dimeo-family/)
+- [Beleza Leal](https://dgreych.github.io/DOMO-BJI/beleza-leal/)
 - [Atendimento](https://wa.me/5522997028553)
 
 > [!IMPORTANT]
@@ -47,7 +47,7 @@ A raiz contém a vitrine institucional da Domo, em HTML, CSS e JavaScript puros,
 
 Cada demonstração vive em pasta própria e é mantida independente da homepage.
 
-- `legado/` — demonstração personalizada já existente, preservada sem alterações.
+- `beleza-leal/` — site da Beleza Leal, restaurado do histórico.
 
 Demonstrações personalizadas não são listadas como cases públicos sem autorização do negócio.
 
