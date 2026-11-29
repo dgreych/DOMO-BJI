@@ -22,11 +22,10 @@ test('publica o Shogun no Pages existente com imagens locais válidas', () => {
   assert.match(html, /og:image" content="https:\/\/dgreych\.github\.io\/DOMO-BJI\/shogun\/assets\/shogun-cat-hero\.jpg/);
 });
 
-test('explica instalação própria gratuita e serviços opcionais sem prometer disponibilidade', () => {
-  assert.match(html, /própria instância.*gratuit/i);
-  assert.match(html, /SERVIÇOS OPCIONAIS/);
-  assert.match(html, /20 chamadas por dia/);
-  assert.match(html, /contagem é feita na API/);
+test('centraliza a contratação do Shogun sem preços ou ofertas paralelas', () => {
+  assert.match(html, /CONTRATAÇÃO/);
+  assert.match(html, /Contratar o Shogun/);
+  assert.doesNotMatch(html, /R\$|gratuit|mensalidade|chave paga|20 chamadas por dia|assinatura|valores|preço/i);
   assert.doesNotMatch(html, /24\/7|mudou a cara|tem assunto, tem comando|preto, vermelho, shogun|nazuna|gyomei|alaska|samurai/i);
 });
 
@@ -50,10 +49,9 @@ test('permite navegar no celular e respeita acessibilidade e movimento reduzido'
 
 test('direciona os atendimentos ao contato correto e deixa o envio para o visitante', () => {
   const contacts = [...html.matchAll(/https:\/\/wa\.me\/(\d+)(?:\?text=([^"\s]+))?/g)];
-  assert.ok(contacts.length >= 3);
+  assert.ok(contacts.length >= 2);
   assert.ok(contacts.every(([, number]) => number === '5522997028553'));
-  assert.ok(contacts.some(([, , message]) => decodeURIComponent(message ?? '').includes('API BunnyFy')));
-  assert.ok(contacts.some(([, , message]) => decodeURIComponent(message ?? '').includes('hospedagem do Shogun')));
+  assert.ok(contacts.some(([, , message]) => decodeURIComponent(message ?? '').includes('contratar o Shogun')));
   assert.match(script, /encodeURIComponent\(message\)/);
   assert.match(html, /revisar a mensagem no WhatsApp antes de enviar/);
 });
