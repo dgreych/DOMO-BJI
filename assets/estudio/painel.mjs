@@ -32,14 +32,24 @@ function render() {
       Pago: "Concluir entrega",
       Entregue: "Novo pedido",
       Cancelado: "Novo pedido",
-    }[status] || "Reservar estoque";
+    }[status] || "Reservar produtos";
   $("produto").disabled = !!o;
   $("qtd").disabled = !!o;
   $("menos").disabled = !!o || amount <= 1;
   $("mais").disabled = !!o || amount >= Math.min(stock(s, p.sku), 9999);
   $("etapas").dataset.etapa = String(["Em aberto", "Reservado", "Pago", "Entregue"].indexOf(status));
   $("aviso").hidden = local;
-  if (!full) return;
+  if (!full) {
+    $("orientacao").textContent = {
+      "Em aberto": "Escolha a quantidade. Ao reservar, observe o estoque livre.",
+      Reservado: "Os produtos já estão separados. Registre o pagamento para ver o saldo mudar.",
+      Pago: "O valor entrou no caixa. Conclua a entrega para encerrar o pedido.",
+      Entregue: "Venda concluída. O estoque já tinha mudado na reserva e o caixa, no pagamento.",
+      Cancelado: "Os produtos voltaram ao estoque. Comece outro pedido para testar de novo.",
+    }[status];
+    return;
+  }
+  $("acompanhar").hidden = !ops.some((x) => ["Reservado", "Pago"].includes(x.status));
   $("receber").textContent = money(totals.pending);
   $("caixa").textContent = money(totals.received);
   $("abertos").textContent = ops.filter((o) => ["Reservado", "Pago"].includes(o.status)).length;
@@ -51,8 +61,8 @@ function render() {
   rows.replaceChildren();
   if (!shown.length)
     rows.textContent = ops.length
-      ? "Nenhum pedido nesta etapa."
-      : "Os pedidos vão aparecer aqui assim que você reservar um item.";
+      ? "Nenhum pedido nesta etapa. Selecione Todos para ver as outras etapas."
+      : "Reserve um produto para ver o pedido aqui e registrar o pagamento.";
   for (const x of shown) {
     const li = document.createElement("li"),
       prod = item(x.sku);
@@ -103,9 +113,13 @@ function commit(event) {
     save();
     report(
       {
-        reserve: "Estoque reservado. Valor a receber atualizado.",
-        pay: "Pagamento registrado no caixa.",
-        deliver: "Pedido entregue.",
+        reserve: full
+          ? "Pedido #" + s.orders[0]?.id + " reservado. Em Pedidos, toque em Receber para registrar o pagamento."
+          : "Reserva feita. O estoque livre diminuiu e o saldo continua o mesmo.",
+        pay: full
+          ? "Pagamento registrado no caixa. Toque em Entregar quando o cliente retirar o pedido."
+          : "Pagamento registrado. Confira o novo saldo em caixa.",
+        deliver: "Pedido entregue. O estoque e o saldo continuam os mesmos.",
         cancel: "Reserva cancelada. Estoque devolvido.",
         restock: "Entrada registrada no estoque.",
       }[event.action],
@@ -163,7 +177,21 @@ $("qtd").oninput = () => {
   render();
   report("");
 };
-if (full) {
+if (!full) {
+  const teste = $("teste-venda");
+  teste.addEventListener("toggle", () => {
+    if (teste.open && teste.getBoundingClientRect().bottom > window.innerHeight)
+      teste.scrollIntoView({ block: "start" });
+  });
+  function revelarPedido() {
+    if (location.hash === "#pedido") {
+      teste.open = true;
+      teste.scrollIntoView({ block: "start" });
+    }
+  }
+  window.addEventListener("hashchange", revelarPedido);
+  revelarPedido();
+} else {
   $("filtro").onchange = render;
   $("entrada").onsubmit = (e) => {
     e.preventDefault();

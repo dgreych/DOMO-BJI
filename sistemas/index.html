@@ -3,15 +3,15 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Domo — Painel de gestão</title>
-    <meta name="description" content="Pedidos, estoque e recebimentos em uma operação interativa da Domo." />
+    <title>Domo — Simule uma venda, da reserva à entrega</title>
+    <meta name="description" content="Experimente uma venda na loja de exemplo da Domo e veja quando o estoque muda e o dinheiro entra no caixa." />
     <meta name="theme-color" content="#f8f7ef" />
     <link rel="icon" href="../assets/estudio/d.svg" />
     <link rel="canonical" href="https://dgreych.github.io/DOMO-BJI/sistemas/" />
-    <meta property="og:title" content="Domo — Painel de gestão" />
+    <meta property="og:title" content="Domo — Simule uma venda, da reserva à entrega" />
     <meta
       property="og:description"
-      content="Pedidos, estoque e recebimentos em uma operação interativa da Domo."
+      content="Experimente uma venda na loja de exemplo da Domo e veja quando o estoque muda e o dinheiro entra no caixa."
     />
     <meta property="og:image" content="https://dgreych.github.io/DOMO-BJI/assets/estudio/capa.jpg" />
     <meta property="og:url" content="https://dgreych.github.io/DOMO-BJI/sistemas/" />
@@ -54,8 +54,10 @@
         ><img src="../assets/estudio/d.svg" width="45" height="42" alt="" />domo</a
       >
       <nav id="navegacao" aria-label="Principal">
-        <a href="../#entregas">Soluções</a><a href="../sistemas/" aria-current="page">Sistema</a
-        ><a href="../portfolio/">Projetos</a><a href="../#estudio">Estúdio</a>
+        <a href="../portfolio/">Portfólio</a>
+        <a href="../#entregas">Soluções</a>
+        <a href="../sistemas/" aria-current="page">Simular venda</a>
+        <a href="../#estudio">Estúdio</a>
       </nav>
       <div class="atalhos">
         <a class="botao" href="https://wa.me/5522997028553" aria-label="Falar com a Domo no WhatsApp"
@@ -80,13 +82,18 @@
       <section id="painel" class="shell">
         <div class="cab-painel">
           <div>
-            <p class="chapeu"><i></i>Gestão · Simulação local</p>
-            <h1>Visão da operação<em>.</em></h1>
+            <p class="chapeu"><i></i>Sistema de gestão · Loja de exemplo</p>
+            <h1>Simule <em>uma venda.</em></h1>
           </div>
-          <div class="botoes">
-            <button class="texto" id="zerar" type="button">Reiniciar</button
-            ><button id="baixar" type="button" class="botao">Exportar CSV ↓</button>
-          </div>
+        </div>
+        <div class="guia-painel">
+          <p>Veja como uma loja controla o que ainda pode vender e o que já recebeu.
+            Os pedidos são fictícios e nenhum pagamento é feito.</p>
+          <ol>
+            <li><a href="#pedido">Reserve um produto</a> para separá-lo do estoque disponível.</li>
+            <li>Em <a href="#pedidos">Pedidos</a>, toque em <b>Receber</b> para colocar o valor no caixa.</li>
+            <li>Toque em <b>Entregar</b> para concluir a venda.</li>
+          </ol>
         </div>
         <div class="numeros">
           <div>Em andamento<strong id="abertos">0</strong></div>
@@ -96,7 +103,7 @@
         </div>
         <div class="operacao">
           <aside>
-            <form class="cupom" id="pedido">
+            <form class="cupom" id="pedido" aria-label="Reservar produtos na loja de exemplo">
               <div class="barra-pedido">
                 <div>
                   <img src="../assets/estudio/d.svg" alt="" width="25" height="24" /><b
@@ -137,9 +144,10 @@
                 <div>Saldo em caixa<b id="saldo">R$ 0,00</b></div>
               </div>
               <button class="acao" type="submit">
-                <span id="confirmar">Reservar estoque</span><span aria-hidden="true">→</span>
+                <span id="confirmar">Reservar produtos</span><span aria-hidden="true">→</span>
               </button>
               <p id="retorno" class="mensagem" role="status" aria-live="polite"></p>
+              <a href="#pedidos" class="texto ir-pedidos" id="acompanhar" hidden>Continuar em Pedidos ↓</a>
               <span id="aviso" hidden>Sem armazenamento local. Os dados duram até fechar a página.</span>
               <noscript>Ative o JavaScript para simular os pedidos.</noscript>
             </form>
@@ -180,7 +188,13 @@
             </section>
           </div>
         </div>
-        <p class="nota">Os dados da simulação ficam neste navegador. Nenhum pagamento é processado.</p>
+        <div class="nota">
+          <p>Os pedidos de exemplo ficam neste navegador. Você pode baixar a lista ou reiniciar a simulação para apagar os pedidos e restaurar o estoque inicial.</p>
+          <div class="botoes">
+            <button id="baixar" type="button" class="botao" disabled>Baixar pedidos (CSV) ↓</button>
+            <button class="texto" id="zerar" type="button">Reiniciar simulação</button>
+          </div>
+        </div>
       </section>
       <div class="shell aviso-publico">
         <a class="texto" href="../juridico/">Privacidade e tratamento de dados ↗</a>

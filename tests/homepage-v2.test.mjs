@@ -60,12 +60,33 @@ test("superfícies da Domo não promovem comunidades, marcas alheias ou contatos
   }
 });
 
-test("a Domo lidera a página e a operação funciona sem depender do portfólio", () => {
-  const main = home.split("<main")[1].split('id="trabalhos"')[0];
-  assert.ok(main.includes('href="sistemas/"'));
-  assert.ok(main.includes('id="pedido"'));
-  assert.doesNotMatch(main, /beleza-leal|hero-equipe|predador-lab|doze projetos/i);
-  assert.match(read("sistemas/index.html"), /id="painel"/);
+test("a abertura apresenta a Domo e o portfólio antes de qualquer simulação", () => {
+  const hero = home.split("<main")[1].split('id="trabalhos"')[0];
+  assert.match(hero, /<h1[^>]*>Sites e sistemas/);
+  assert.match(hero, /href="portfolio\/"/);
+  assert.match(hero, /href="portfolio\/dobra\/"/);
+  assert.match(hero, /wa\.me\/5522997028553/);
+  assert.doesNotMatch(hero, /<form|id="pedido"|beleza-leal|hero-equipe|predador-lab|doze projetos/i);
+  const selected = home.split('id="trabalhos"')[1].split('id="demonstracao"')[0];
+  for (const route of ["beleza-leal/", "portfolio/compasso/", "portfolio/sete-fornadas/"]) {
+    assert.ok(selected.includes('href="' + route + '"'));
+    assert.match(read(route + "index.html"), /<h1[ >]/);
+  }
+  assert.doesNotMatch(selected, /<form/);
+});
+test("o exemplo de venda é opcional, explica as etapas e oferece o painel completo", () => {
+  const example = home.split('id="demonstracao"')[1].split('id="entregas"')[0];
+  assert.match(example, /Reserva|Reserve/);
+  assert.match(example, /pagamento/);
+  assert.match(example, /entrega/);
+  assert.match(example, /<details id="teste-venda">[\s\S]*?<summary>[\s\S]*?id="pedido"[\s\S]*?<\/details>/);
+  assert.match(example, /href="sistemas\/"/);
+  assert.match(example, /Nenhuma compra ou cobrança/);
+  const panel = read("sistemas/index.html");
+  assert.match(panel, /id="painel"/);
+  assert.match(panel, /class="guia-painel"[\s\S]*?href="#pedido"[\s\S]*?href="#pedidos"[\s\S]*?class="numeros"/);
+  assert.match(panel, /nenhum pagamento é feito/);
+  assert.ok(panel.includes('id="acompanhar"'));
 });
 test("a clínica integra a grade comum e os projetos anteriores não são promovidos", () => {
   const list = read("portfolio/index.html");

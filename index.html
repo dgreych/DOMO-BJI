@@ -3,18 +3,18 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Domo — Sistemas, aplicativos e integrações sob medida</title>
+    <title>Domo — Sites, sistemas e aplicativos sob medida</title>
     <meta
       name="description"
-      content="Estúdio de software em Bom Jesus do Itabapoana. Sistemas de gestão, aplicativos, integrações e sites para a sua empresa."
+      content="A Domo desenvolve sites, sistemas de gestão, aplicativos e automações para empresas do Sudeste. Conheça o portfólio e converse sobre o seu projeto."
     />
     <meta name="theme-color" content="#f8f7ef" />
     <link rel="icon" href="assets/estudio/d.svg" />
     <link rel="canonical" href="https://dgreych.github.io/DOMO-BJI/" />
-    <meta property="og:title" content="Domo — Sistemas, aplicativos e integrações sob medida" />
+    <meta property="og:title" content="Domo — Sites, sistemas e aplicativos sob medida" />
     <meta
       property="og:description"
-      content="Estúdio de software em Bom Jesus do Itabapoana. Sistemas de gestão, aplicativos, integrações e sites para a sua empresa."
+      content="A Domo desenvolve sites, sistemas de gestão, aplicativos e automações para empresas do Sudeste. Conheça o portfólio e converse sobre o seu projeto."
     />
     <meta property="og:image" content="https://dgreych.github.io/DOMO-BJI/assets/estudio/capa.jpg" />
     <meta property="og:url" content="https://dgreych.github.io/DOMO-BJI/" />
@@ -57,8 +57,10 @@
         ><img src="assets/estudio/d.svg" width="45" height="42" alt="" />domo</a
       >
       <nav id="navegacao" aria-label="Principal">
-        <a href="#entregas">Soluções</a><a href="sistemas/">Sistema</a><a href="portfolio/">Projetos</a
-        ><a href="#estudio">Estúdio</a>
+        <a href="portfolio/">Portfólio</a>
+        <a href="#entregas">Soluções</a>
+        <a href="#demonstracao">Simular venda</a>
+        <a href="#estudio">Estúdio</a>
       </nav>
       <div class="atalhos">
         <a class="botao" href="https://wa.me/5522997028553" aria-label="Falar com a Domo no WhatsApp"
@@ -80,187 +82,56 @@
       </div>
     </header>
     <main id="conteudo">
-      <section class="abertura shell">
+      <section class="abertura shell" aria-labelledby="apresentacao">
         <div class="chamada">
-          <p class="chapeu"><i></i>Estúdio de software</p>
-          <h1>Software<br /><em>sob medida.</em></h1>
+          <p class="chapeu"><i></i>Estúdio de software · Sudeste</p>
+          <h1 id="apresentacao">Sites e sistemas<br /><em>sob medida.</em></h1>
           <p class="intro">
-            Da equipe em campo ao fechamento do caixa. Criamos sistemas, aplicativos e automações para
-            empresas do Sudeste.
+            Criamos sites, aplicativos e automações para você receber pedidos, calcular orçamentos
+            e acompanhar as vendas sem digitar tudo de novo.
           </p>
           <div class="acoes">
-            <a class="botao" href="https://wa.me/5522997028553"
-              >Conversar sobre um projeto
-              <svg
-                width="21"
-                height="21"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.7"
-                aria-hidden="true"
-              >
-                <path d="M5 19 19 5M5 5h14v14" /></svg></a
-            ><a class="texto" href="#entregas">Soluções ↓</a>
+            <a class="botao" href="portfolio/">Ver portfólio <span aria-hidden="true">→</span></a>
+            <a class="texto" href="https://wa.me/5522997028553">Pedir orçamento ↗</a>
           </div>
         </div>
-        <div class="campo">
-          <div class="selo"><span>domo &nbsp; / &nbsp; gestão</span><span>Simulação</span></div>
-          <form class="cupom" id="pedido">
-            <div class="barra-pedido">
-              <div>
-                <img src="assets/estudio/d.svg" alt="" width="25" height="24" /><b
-                  >Pedido <span id="codigo">#1042</span></b
-                >
-              </div>
-              <span id="estado">Em aberto</span>
-            </div>
-            <div class="etapas" id="etapas" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-            <div class="artigo">
-              <img src="assets/estudio/fotos/grao.webp" id="foto" width="64" height="64" alt="" />
-              <div>
-                <select aria-label="Produto do pedido" id="produto">
-                  <option value="cafe">Café em grãos</option>
-                  <option value="pao">Pão artesanal</option>
-                  <option value="folhado">Croissant</option></select
-                ><span id="info">Pacote de 250 g · R$ 36,00</span>
-              </div>
-            </div>
-            <div class="edicao">
-              <div class="numero">
-                <button id="menos" type="button" aria-label="Diminuir quantidade">−</button
-                ><input
-                  type="number"
-                  aria-label="Quantidade"
-                  id="qtd"
-                  min="1"
-                  max="9999"
-                  required
-                  inputmode="numeric"
-                  value="4"
-                /><button type="button" aria-label="Aumentar quantidade" id="mais">+</button>
-              </div>
-              <strong id="preco">R$ 144,00</strong>
-            </div>
-            <div class="dados">
-              <div>Estoque livre<b id="disponivel">28 un.</b></div>
-              <div>Saldo em caixa<b id="saldo">R$ 0,00</b></div>
-            </div>
-            <button class="acao" type="submit">
-              <span id="confirmar">Reservar estoque</span><span aria-hidden="true">→</span>
-            </button>
-            <p id="retorno" class="mensagem" role="status" aria-live="polite"></p>
-            <span id="aviso" hidden>Sem armazenamento local. Os dados duram até fechar a página.</span>
-            <noscript>Ative o JavaScript para simular os pedidos.</noscript>
-          </form>
-          <a href="sistemas/" class="abrir"
-            >Abrir painel completo
-            <svg
-              width="21"
-              height="21"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.7"
-              aria-hidden="true"
-            >
-              <path d="M5 19 19 5M5 5h14v14" /></svg
-          ></a>
-        </div>
-      </section>
-      <section class="shell bloco oferta" id="entregas">
-        <div class="titulo">
-          <h2>Onde a Domo <em>entra.</em></h2>
-        </div>
-        <div class="capacidades">
-          <article>
-            <span class="ordem">01</span>
-            <h3>Sistemas de gestão</h3>
-            <p>
-              Cada pedido movimenta o estoque e o financeiro. A equipe acompanha recebimentos, fechamento de
-              caixa e balanços.
-            </p>
-            <a class="texto" href="sistemas/">Operar o painel ↗</a>
-          </article>
-          <article>
-            <span class="ordem">02</span>
-            <h3>Aplicativos nativos</h3>
-            <p>
-              Android para a equipe em campo. Windows e Linux para o escritório. Os registros de uma visita
-              podem chegar ao computador antes de o técnico voltar.
-            </p>
-            <a class="texto" href="#contato">Falar sobre um aplicativo ↗</a>
-          </article>
-          <article>
-            <span class="ordem">03</span>
-            <h3>Aplicativos web</h3>
-            <p>
-              O cliente acompanha uma solicitação no celular. No escritório, sua equipe revisa, aprova e
-              distribui o trabalho pelo navegador.
-            </p>
-            <a class="texto" href="sistemas/#pedidos">Abrir os pedidos ↗</a>
-          </article>
-          <article>
-            <span class="ordem">04</span>
-            <h3>Automação e chatbots</h3>
-            <p>
-              WhatsApp, Discord e Telegram podem receber pedidos, consultar o andamento de um serviço e
-              encaminhar a conversa para a pessoa certa.
-            </p>
-            <a class="texto" href="#contato">Planejar o atendimento ↗</a>
-          </article>
-          <article>
-            <span class="ordem">05</span>
-            <h3>Integração fiscal</h3>
-            <p>
-              Conectamos o caixa à Sefaz para emissão de notas fiscais e acompanhamento de autorizações,
-              conforme as exigências da sua operação.
-            </p>
-            <a class="texto" href="#contato">Conversar sobre emissão fiscal ↗</a>
-          </article>
-          <article>
-            <span class="ordem">06</span>
-            <h3>Sites e lojas</h3>
-            <p>
-              Um catálogo que calcula orçamentos e recebe pedidos. Um portfólio que organiza o briefing. Uma agenda que ajuda o
-              cliente a escolher um horário.
-            </p>
-            <a class="texto" href="portfolio/">Explorar projetos ↗</a>
-          </article>
-        </div>
-      </section>
-      <section class="shell bloco" id="estudio">
-        <div class="oficina">
-          <p class="chapeu"><i></i>O estúdio · Bom Jesus do Itabapoana, RJ</p>
-          <h2>De Bom Jesus<br /><em>para o Sudeste.</em></h2>
-          <div>
-            <p>
-              A Domo nasceu em Bom Jesus do Itabapoana, no Noroeste Fluminense. Atendemos principalmente
-              empreendedores da região Sudeste.
-            </p>
-            <p>
-              Começamos com um caso real do seu negócio, como uma venda que precisa ser digitada em três
-              lugares. Sua equipe experimenta a primeira versão no celular e no computador antes de colocarmos
-              o sistema em uso.
-            </p>
+        <a class="campo vitrine" href="portfolio/dobra/" aria-label="Conhecer o site da Dobra, projeto autoral de orçamento para gráfica">
+          <div class="selo"><span>Portfólio</span><span>Projeto autoral</span></div>
+          <div class="amostra-dobra">
+            <img alt="" src="assets/estudio/telas/dobra.jpg" width="1100" height="680" fetchpriority="high" />
           </div>
-        </div>
+          <div class="legenda-vitrine">
+            <div class="nome">
+              <h2>Dobra</h2>
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M5 19 19 5M5 5h14v14" />
+              </svg>
+            </div>
+            <p>O cliente escolhe o papel e a quantidade. O site da gráfica calcula o preço na hora.</p>
+          </div>
+        </a>
       </section>
       <section class="shell bloco" id="trabalhos">
         <div class="titulo">
           <h2>Projetos <em>selecionados.</em></h2>
-          <a class="texto" href="portfolio/">Ver portfólio →</a>
+          <a class="texto" href="portfolio/">Ver os 11 projetos →</a>
         </div>
         <div class="grade amostras">
-          <article class="projeto" data-tipo="Sistemas" id="dobra">
-            <a href="portfolio/dobra/">
+          <article class="projeto" data-tipo="Atendimento" id="beleza-leal">
+            <a href="beleza-leal/">
               <div class="imagem">
-                <img alt="" height="680" loading="lazy" src="assets/estudio/telas/dobra.jpg" width="1100" />
+                <img
+                  alt=""
+                  height="680"
+                  loading="lazy"
+                  src="assets/estudio/telas/beleza-leal.jpg"
+                  width="1100"
+                />
               </div>
               <div class="descricao">
-                <div class="setor">Gráfica</div>
+                <div class="setor">Clínica de estética</div>
                 <div class="nome">
-                  <h3>Dobra</h3>
+                  <h3>Beleza Leal</h3>
                   <svg
                     aria-hidden="true"
                     fill="none"
@@ -274,8 +145,40 @@
                   </svg>
                 </div>
                 <p class="resumo">
-                  Compare papéis, tamanhos e tiragens. Veja quanto custa imprimir o lote e quanto sai cada
-                  unidade.
+                  Conheça a equipe, escolha o assunto e confira a mensagem antes de enviá-la pelo WhatsApp da clínica.
+                </p>
+              </div></a
+            >
+          </article>
+          <article class="projeto" data-tipo="Pedidos" id="sete-fornadas">
+            <a href="portfolio/sete-fornadas/">
+              <div class="imagem">
+                <img
+                  alt=""
+                  height="680"
+                  loading="lazy"
+                  src="assets/estudio/telas/sete-fornadas.jpg"
+                  width="1100"
+                />
+              </div>
+              <div class="descricao">
+                <div class="setor">Padaria artesanal</div>
+                <div class="nome">
+                  <h3>Sete Fornadas</h3>
+                  <svg
+                    aria-hidden="true"
+                    fill="none"
+                    height="21"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    viewbox="0 0 24 24"
+                    width="21"
+                  >
+                    <path d="M5 19 19 5M5 5h14v14"></path>
+                  </svg>
+                </div>
+                <p class="resumo">
+                  Monte uma sacola de pães. Ao escolher o multigrãos, veja como o site ajusta a retirada ao horário da fornada.
                 </p>
               </div></a
             >
@@ -308,46 +211,148 @@
                   </svg>
                 </div>
                 <p class="resumo">
-                  Encontre as turmas que cabem na sua rotina e monte uma semana de aulas de yoga, pilates e
-                  mobilidade.
+                  Filtre as aulas pelo horário e monte sua semana antes de confirmar uma vaga com a equipe.
                 </p>
               </div></a
             >
           </article>
-          <article class="projeto" data-tipo="Atendimento" id="beleza-leal">
-            <a href="beleza-leal/">
-              <div class="imagem">
-                <img
-                  alt=""
-                  height="680"
-                  loading="lazy"
-                  src="assets/estudio/telas/beleza-leal.jpg"
-                  width="1100"
-                />
-              </div>
-              <div class="descricao">
-                <div class="setor">Clínica de estética</div>
-                <div class="nome">
-                  <h3>Beleza Leal</h3>
-                  <svg
-                    aria-hidden="true"
-                    fill="none"
-                    height="21"
-                    stroke="currentColor"
-                    stroke-width="1.7"
-                    viewbox="0 0 24 24"
-                    width="21"
-                  >
-                    <path d="M5 19 19 5M5 5h14v14"></path>
-                  </svg>
+        </div>
+        <p class="origem-projetos">Sete Fornadas e Compasso são projetos autorais. Você pode experimentar a sacola e a agenda sem fazer um pedido ou reservar uma vaga.</p>
+      </section>
+      <section class="shell bloco exemplo" id="demonstracao" aria-labelledby="titulo-exemplo">
+        <div>
+          <p class="chapeu"><i></i>Sistema de gestão · Exemplo de uma loja</p>
+          <h2 id="titulo-exemplo">Pedido feito.<br /><em>Dinheiro em caixa?</em></h2>
+          <p class="intro">
+            Imagine uma loja com 28 pacotes de café. Um cliente reserva quatro para pagar na retirada.
+            Sobram 24 para vender. Quanto entrou no caixa? Por enquanto, nada.
+          </p>
+          <p class="intro">
+            Veja como o mesmo pedido ajuda quem separa a mercadoria e quem fecha o caixa.
+          </p>
+        </div>
+        <div class="roteiro">
+          <ol class="passos">
+            <li><b>Reserve os produtos.</b> O estoque livre diminui.</li>
+            <li><b>Registre o pagamento.</b> O valor entra no caixa.</li>
+            <li><b>Conclua a entrega.</b> O estoque não diminui de novo.</li>
+          </ol>
+          <details id="teste-venda">
+            <summary><span>Testar o pedido de café</span><span>Fechar simulação</span></summary>
+            <div class="campo">
+              <div class="selo"><span>Loja de exemplo</span><span>Simulação</span></div>
+              <form class="cupom" id="pedido" aria-label="Simular um pedido" aria-describedby="orientacao">
+                <div class="barra-pedido">
+                  <div>
+                    <img src="assets/estudio/d.svg" alt="" width="25" height="24" /><b
+                      >Pedido <span id="codigo">#1042</span></b
+                    >
+                  </div>
+                  <span id="estado">Em aberto</span>
                 </div>
-                <p class="resumo">
-                  A pessoa conhece a equipe, escolhe o cuidado que procura e leva a dúvida direto para o
-                  WhatsApp da clínica.
-                </p>
-              </div></a
-            >
+                <div class="etapas" id="etapas" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+                <p class="orientacao" id="orientacao">Escolha o produto e a quantidade. Ao reservar, observe o estoque livre.</p>
+                <div class="artigo">
+                  <img src="assets/estudio/fotos/grao.webp" id="foto" loading="lazy" width="64" height="64" alt="" />
+                  <div>
+                    <select aria-label="Produto do pedido" id="produto">
+                      <option value="cafe">Café em grãos</option>
+                      <option value="pao">Pão artesanal</option>
+                      <option value="folhado">Croissant</option></select
+                    ><span id="info">Pacote de 250 g · R$ 36,00</span>
+                  </div>
+                </div>
+                <div class="edicao">
+                  <div class="numero">
+                    <button id="menos" type="button" aria-label="Diminuir quantidade">−</button
+                    ><input
+                      type="number"
+                      aria-label="Quantidade"
+                      id="qtd"
+                      min="1"
+                      max="9999"
+                      required
+                      inputmode="numeric"
+                      value="4"
+                    /><button type="button" aria-label="Aumentar quantidade" id="mais">+</button>
+                  </div>
+                  <strong id="preco">R$ 144,00</strong>
+                </div>
+                <div class="dados">
+                  <div>Estoque livre<b id="disponivel">28 un.</b></div>
+                  <div>Saldo em caixa<b id="saldo">R$ 0,00</b></div>
+                </div>
+                <button class="acao" type="submit">
+                  <span id="confirmar">Reservar produtos</span><span aria-hidden="true">→</span>
+                </button>
+                <p id="retorno" class="mensagem" role="status" aria-live="polite"></p>
+                <span id="aviso" hidden>Sem armazenamento local. Os dados duram até fechar a página.</span>
+                <noscript>Ative o JavaScript para simular os pedidos.</noscript>
+              </form>
+              <a href="sistemas/" class="abrir">Ver todos os pedidos da loja ↗</a>
+            </div>
+          </details>
+          <p class="aviso-teste">Os dados de exemplo ficam neste navegador. Nenhuma compra ou cobrança é feita.</p>
+        </div>
+      </section>
+      <section class="shell bloco oferta" id="entregas">
+        <div class="titulo">
+          <h2>O que a Domo <em>desenvolve.</em></h2>
+        </div>
+        <div class="capacidades">
+          <article>
+            <span class="ordem">01</span>
+            <h3>Sistemas de gestão</h3>
+            <p>Confira quais pedidos ainda estão em aberto, o que há em estoque e quanto entrou no caixa. Acompanhe os recebimentos e os balanços da empresa.</p>
+            <a class="texto" href="sistemas/">Simular a rotina da loja ↗</a>
           </article>
+          <article>
+            <span class="ordem">02</span>
+            <h3>Aplicativos nativos</h3>
+            <p>O técnico registra a visita no Android. O escritório recebe as informações no Windows ou Linux, sem esperar a volta da equipe.</p>
+            <a class="texto" href="#contato">Conversar sobre um aplicativo ↓</a>
+          </article>
+          <article>
+            <span class="ordem">03</span>
+            <h3>Aplicativos web</h3>
+            <p>O cliente acompanha uma solicitação pelo celular. Sua equipe analisa o pedido, distribui o trabalho e atualiza o andamento pelo navegador.</p>
+            <a class="texto" href="#contato">Planejar um sistema para a equipe ↓</a>
+          </article>
+          <article>
+            <span class="ordem">04</span>
+            <h3>Automação e chatbots</h3>
+            <p>Um assistente recebe pedidos, informa o andamento de um serviço e passa a conversa para a pessoa certa no WhatsApp, Discord ou Telegram.</p>
+            <a class="texto" href="#contato">Planejar o atendimento ↓</a>
+          </article>
+          <article>
+            <span class="ordem">05</span>
+            <h3>Integração fiscal</h3>
+            <p>Conectamos o sistema da empresa à Sefaz para emitir notas fiscais e acompanhar a autorização de cada venda, conforme a sua operação.</p>
+            <a class="texto" href="#contato">Conversar sobre emissão fiscal ↓</a>
+          </article>
+          <article>
+            <span class="ordem">06</span>
+            <h3>Sites e lojas</h3>
+            <p>Um catálogo que calcula orçamentos, uma agenda que mostra horários disponíveis ou um formulário que organiza o briefing antes do primeiro contato.</p>
+            <a class="texto" href="portfolio/">Conhecer o portfólio ↗</a>
+          </article>
+        </div>
+      </section>
+      <section class="shell bloco" id="estudio">
+        <div class="oficina">
+          <p class="chapeu"><i></i>O estúdio · Bom Jesus do Itabapoana, RJ</p>
+          <h2>De Bom Jesus<br /><em>para o Sudeste.</em></h2>
+          <div>
+            <p>
+              A Domo nasceu em Bom Jesus do Itabapoana, no Noroeste Fluminense. Atendemos principalmente
+              empreendedores da região Sudeste.
+            </p>
+            <p>
+              Começamos com um caso real do seu negócio, como uma venda que precisa ser digitada em três
+              lugares. Sua equipe experimenta a primeira versão no celular e no computador antes de colocarmos
+              o sistema em uso.
+            </p>
+          </div>
         </div>
       </section>
       <section class="shell bloco lgpd" id="privacidade">

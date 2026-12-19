@@ -416,12 +416,12 @@ footer .marca {
   padding-block: clamp(35px, 4.6vw, 78px);
 }
 .chamada h1 {
-  font: 700 clamp(66px, 7.6vw, 120px) / 0.98 var(--letra);
-  letter-spacing: -0.087em;
+  font: 700 min(5.8vw, 90px) / 1.04 var(--letra);
+  letter-spacing: -0.075em;
   margin: 28px 0 27px;
 }
 .chamada h1 em {
-  font: italic 400 0.99em/.98 var(--livro);
+  font: italic 400 1.12em/1 var(--livro);
   letter-spacing: -0.075em;
 }
 .intro {
@@ -469,6 +469,163 @@ footer .marca {
   inset: 7% auto 0 -9%;
   border-radius: 0 50% 50% 0;
   z-index: -1;
+}
+.vitrine {
+  color: white;
+  padding-inline: 6%;
+}
+.vitrine:hover {
+  color: white;
+}
+.amostra-dobra {
+  width: 100%;
+  aspect-ratio: 2.06;
+  overflow: hidden;
+  box-shadow: 0 16px 38px #02115852;
+}
+.amostra-dobra img {
+  width: 100%;
+  object-position: top;
+  transition: transform .3s;
+}
+.vitrine:hover img {
+  transform: scale(1.025);
+}
+.legenda-vitrine {
+  width: 100%;
+  padding: 19px 0 29px;
+}
+.legenda-vitrine .nome {
+  margin: 0 0 8px;
+}
+.legenda-vitrine h2 {
+  font-size: clamp(33px, 3.2vw, 48px);
+}
+.legenda-vitrine svg {
+  color: currentColor;
+}
+.legenda-vitrine p {
+  font-size: clamp(16px, 1.3vw, 20px);
+  line-height: 1.4;
+  max-width: 44ch;
+  text-wrap: pretty;
+}
+#trabalhos .titulo {
+  margin-top: 0;
+}
+.origem-projetos,
+.aviso-teste {
+  color: var(--cinza);
+  font-size: 15px;
+  text-wrap: pretty;
+  margin-top: 24px;
+}
+.proximo-exemplo {
+  margin-top: 44px;
+}
+.exemplo {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 6%;
+  align-items: start;
+}
+.exemplo h2 {
+  margin: 18px 0 24px;
+  font-size: clamp(42px, 4vw, 65px);
+}
+.exemplo .intro + .intro {
+  margin-top: 14px;
+}
+.passos, .guia-painel ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: passos;
+}
+.passos li, .guia-painel li {
+  counter-increment: passos;
+  position: relative;
+  padding: 17px 0 17px 42px;
+  border-bottom: 1px solid var(--fio);
+  font-size: clamp(17px, 1.3vw, 20px);
+  color: var(--cinza);
+}
+.passos li:before, .guia-painel li:before {
+  content: counter(passos, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  color: var(--azul);
+  font-weight: 700;
+}
+.passos b, .guia-painel b {
+  color: var(--tinta);
+}
+.roteiro summary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  min-height: 50px;
+  margin-top: 25px;
+  padding: 10px 22px;
+  background: var(--azul);
+  color: white;
+  border-radius: 32px;
+  font-weight: 700;
+  list-style: none;
+}
+.roteiro summary::-webkit-details-marker,
+.roteiro details:not([open]) summary span + span,
+.roteiro details[open] summary span:first-child {
+  display: none;
+}
+.roteiro summary:after {
+  content: "+";
+  font-size: 22px;
+  line-height: 1;
+}
+.roteiro details[open] summary:after {
+  content: "−";
+}
+.roteiro details[open] summary {
+  margin-bottom: 18px;
+  background: var(--tinta);
+}
+.aviso-teste {
+  margin-top: 14px;
+}
+.orientacao {
+  color: #1931a3;
+  font-size: 15px;
+  line-height: 1.38;
+}
+.guia-painel {
+  margin-bottom: 32px;
+}
+.guia-painel p {
+  max-width: 66ch;
+  font-size: clamp(17px, 1.4vw, 21px);
+  color: var(--cinza);
+}
+.guia-painel ol {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 3%;
+  margin-top: 12px;
+}
+.guia-painel a {
+  color: var(--azul);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.ir-pedidos {
+  color: var(--azul);
+  padding: 6px 0;
+}
+#painel .nota .botoes {
+  margin-top: 14px;
+  gap: 8px 22px;
 }
 .selo,
 .abrir,
@@ -1000,12 +1157,21 @@ select:disabled {
   }
 }
 @media (max-width: 800px) {
-  .abertura {
+  .abertura,
+  .exemplo {
     grid-template-columns: 100%;
     gap: 32px;
   }
   .chamada h1 {
-    font-size: min(14vw, 85px);
+    font-size: min(11.9vw, 85px);
+  }
+  .guia-painel ol {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .passos li, .guia-painel li {
+    padding-block: 12px;
+    padding-left: 34px;
   }
   .chamada .acoes {
     gap: 20px;
@@ -1073,7 +1239,7 @@ select:disabled {
     gap: 30px;
   }
   .chamada h1 {
-    font-size: min(15.2vw, 90px);
+    font-size: min(11.9vw, 84px);
     margin: 20px 0 17px;
   }
   .intro {
@@ -1173,7 +1339,13 @@ select:disabled {
   }
   .cabecalho {
     flex-wrap: wrap;
-    gap: 18px;
+    gap: 0;
+  }
+  .exemplo {
+    gap: 14px;
+  }
+  .legenda-vitrine {
+    padding: 14px 0 19px;
   }
   .cabecalho h1 {
     font-size: 14vw;
@@ -1298,7 +1470,7 @@ select:disabled {
     padding: 10px;
     font-size: 13px;
   }
-  .chamada .acoes .texto {
+  .atalhos .botao svg {
     display: none;
   }
   .numero input,
