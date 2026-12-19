@@ -57,7 +57,8 @@ test("acessibilidade, imagem de compartilhamento e dados estruturados", () => {
   const css = read("assets/estudio/site.css");
   assert.match(home, /application\/ld\+json/);
   assert.match(home, /property="og:image" content="https:\/\/[^"]+\.jpg"/);
-  assert.match(home, /aria-live="polite"/);
+  assert.match(home, /aria-controls="navegacao"/);
+  assert.match(read("portfolio/index.html"), /aria-live="polite"/);
   assert.match(css, /prefers-reduced-motion:\s*reduce/);
   assert.match(css, /:focus-visible/);
 });
@@ -75,4 +76,24 @@ test("superfícies da Domo não promovem comunidades, marcas alheias ou contatos
       file,
     );
   }
+});
+
+test("Beleza Leal tem destaque fixo na abertura, inclusive sem JavaScript", () => {
+  const opening = home.split('id="trabalhos"')[0];
+  assert.ok(opening.includes('href="beleza-leal/"'));
+  assert.ok(opening.includes('src="beleza-leal/assets/hero-equipe.jpg"'));
+  assert.ok(opening.includes('fetchpriority="high"'));
+  assert.ok(!opening.includes('href="portfolio/predador-lab/"'));
+  assert.ok(!opening.includes('class="slide"'));
+});
+test("a primeira posição do catálogo é da clínica e os 12 projetos são distintos", () => {
+  const catalog = read("portfolio/index.html");
+  const cards = Array.from(catalog.matchAll(/<article\s+id="([^"]+)"/g), (m) => m[1]);
+  assert.equal(cards[0], "beleza-leal");
+  assert.equal(cards[1], "predador-lab");
+  assert.equal(cards.length, 12);
+  assert.equal(new Set(cards).size, 12);
+  assert.ok(catalog.includes('href="../beleza-leal/"'));
+  assert.ok(catalog.includes('href="predador-lab/"'));
+  assert.ok(catalog.includes('href="../beleza-leal/#triagem"'));
 });

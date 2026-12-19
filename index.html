@@ -6,7 +6,7 @@
     <title>Domo — Sites e sistemas sob medida</title>
     <meta
       name="description"
-      content="Estúdio de software em Bom Jesus do Itabapoana, RJ. Conheça nossos sites, catálogos, agendas e ferramentas para atendimento."
+      content="Sites e sistemas sob medida em Bom Jesus do Itabapoana, RJ. Seu cliente escolhe serviços e organiza o pedido antes de chamar no WhatsApp."
     />
     <meta name="theme-color" content="#f8f7ef" />
     <link rel="icon" href="assets/estudio/d.svg" />
@@ -14,7 +14,7 @@
     <meta property="og:title" content="Domo — Sites e sistemas sob medida" />
     <meta
       property="og:description"
-      content="Estúdio de software em Bom Jesus do Itabapoana, RJ. Conheça nossos sites, catálogos, agendas e ferramentas para atendimento."
+      content="Sites e sistemas sob medida em Bom Jesus do Itabapoana, RJ. Seu cliente escolhe serviços e organiza o pedido antes de chamar no WhatsApp."
     />
     <meta property="og:image" content="https://dgreych.github.io/DOMO-BJI/assets/estudio/capa.jpg" />
     <meta property="og:url" content="https://dgreych.github.io/DOMO-BJI/" />
@@ -42,443 +42,352 @@
   <body id="topo">
     <a class="pular" href="#conteudo">Pular para o conteúdo</a>
     <header class="shell topo">
-      <a class="marca" href="./" aria-label="Domo, início">
-        <img src="assets/estudio/d.svg" width="45" height="42" alt="" />
-        domo
-      </a>
-      <nav aria-label="Principal">
-        <a href="portfolio/">Portfólio</a>
-        <a href="#entregas">Serviços</a>
-        <a href="#estudio">Estúdio</a>
+      <a class="marca" href="./" aria-label="Domo, início"
+        ><img src="assets/estudio/d.svg" width="45" height="42" alt="" />domo</a
+      >
+      <nav id="navegacao" aria-label="Principal">
+        <a href="portfolio/">Portfólio</a><a href="#entregas">Serviços</a><a href="#estudio">Estúdio</a>
       </nav>
-      <a class="botao" href="https://wa.me/5522997028553">
-        Falar com a Domo
-        <svg
-          viewBox="0 0 24 24"
-          width="22"
-          height="22"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.7"
-          aria-hidden="true"
-        >
-          <path d="M5 19 19 5M5 5h14v14" />
-        </svg>
-      </a>
+      <div class="atalhos">
+        <a class="botao" href="https://wa.me/5522997028553" aria-label="Falar com a Domo no WhatsApp"
+          ><span><span class="longo">Falar no </span>WhatsApp</span
+          ><svg
+            viewBox="0 0 24 24"
+            width="21"
+            height="21"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            aria-hidden="true"
+          >
+            <path d="M5 19 19 5M5 5h14v14" /></svg
+        ></a>
+        <button id="menu" aria-label="Abrir menu" aria-controls="navegacao" aria-expanded="false" hidden>
+          <span></span><span></span>
+        </button>
+      </div>
     </header>
     <main id="conteudo">
-      <section class="shell hero">
+      <section class="shell abertura" aria-labelledby="apresentacao">
         <div class="chamada">
-          <div class="chapeu">
-            <i></i>
-            Estúdio de software · RJ
+          <p class="chapeu"><i></i>Sites e sistemas sob medida</p>
+          <h1 id="apresentacao">O atendimento<br /><em>começa no site.</em></h1>
+          <p class="intro">
+            Antes de chamar no WhatsApp, seu cliente já pode comparar serviços, montar um pedido ou calcular
+            quanto vai gastar.
+          </p>
+          <div class="acoes">
+            <a class="botao" href="portfolio/">Ver portfólio <span aria-hidden="true">→</span></a>
+            <a class="texto" href="#entregas">O que fazemos</a>
           </div>
-          <h1>
-            Sites e sistemas
-            <br />
-            <em>sob medida.</em>
-          </h1>
-          <p>Da vitrine ao orçamento, criamos ferramentas para o jeito que seu negócio funciona.</p>
-          <a class="linha" href="portfolio/">
-            Conhecer o portfólio
-            <span>→</span>
-          </a>
         </div>
-        <div
-          class="destaques"
-          aria-label="Destaques do portfólio"
-          role="region"
-          aria-roledescription="carrossel"
-        >
-          <div aria-live="polite">
-            <a class="slide" href="portfolio/sete-fornadas/">
-              <img
-                class="capa"
-                src="assets/estudio/fotos/pao.webp"
-                width="1280"
-                height="980"
-                alt=""
-                fetchpriority="high"
-              />
-              <span class="legenda">
-                <small>01 / 04</small>
-                Sete Fornadas
-                <span>Padaria artesanal</span>
-                <svg
+        <div class="capa">
+          <a
+            class="retrato"
+            href="beleza-leal/"
+            aria-label="Abrir o site da Beleza Leal, projeto em destaque"
+          >
+            <img
+              width="960"
+              height="1280"
+              alt="Equipe da Beleza Leal"
+              src="beleza-leal/assets/hero-equipe.jpg"
+              fetchpriority="high"
+            />
+            <div class="credito">
+              <div><span>Projeto em destaque</span><strong>Beleza Leal</strong></div>
+              <span class="seta"
+                ><svg
                   viewBox="0 0 24 24"
-                  width="22"
-                  height="22"
+                  width="21"
+                  height="21"
                   fill="none"
                   stroke="currentColor"
                   stroke-width="1.7"
                   aria-hidden="true"
                 >
-                  <path d="M5 19 19 5M5 5h14v14" />
-                </svg>
-              </span>
-            </a>
-            <a class="slide" href="portfolio/predador-lab/" hidden>
-              <img
-                class="capa"
-                src="portfolio/predador-lab/assets/previa.jpg"
-                width="1280"
-                height="980"
-                alt=""
-                loading="lazy"
-              />
-              <span class="legenda">
-                <small>02 / 04</small>
-                Predador Lab
-                <span>Educação digital</span>
-                <svg
-                  viewBox="0 0 24 24"
-                  width="22"
-                  height="22"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.7"
-                  aria-hidden="true"
-                >
-                  <path d="M5 19 19 5M5 5h14v14" />
-                </svg>
-              </span>
-            </a>
-            <a class="slide" href="portfolio/vao-27/" hidden>
-              <img
-                class="capa"
-                src="assets/estudio/fotos/sala.webp"
-                width="1280"
-                height="980"
-                alt=""
-                loading="lazy"
-              />
-              <span class="legenda">
-                <small>03 / 04</small>
-                Vão 27
-                <span>Arquitetura</span>
-                <svg
-                  viewBox="0 0 24 24"
-                  width="22"
-                  height="22"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.7"
-                  aria-hidden="true"
-                >
-                  <path d="M5 19 19 5M5 5h14v14" />
-                </svg>
-              </span>
-            </a>
-            <a class="slide" href="portfolio/duas-curvas/" hidden>
-              <img
-                class="capa"
-                src="assets/estudio/fotos/bike.webp"
-                width="1280"
-                height="980"
-                alt=""
-                loading="lazy"
-              />
-              <span class="legenda">
-                <small>04 / 04</small>
-                Duas Curvas
-                <span>Oficina de bicicletas</span>
-                <svg
-                  viewBox="0 0 24 24"
-                  width="22"
-                  height="22"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.7"
-                  aria-hidden="true"
-                >
-                  <path d="M5 19 19 5M5 5h14v14" />
-                </svg>
-              </span>
-            </a>
-          </div>
-          <div class="trocas" hidden>
-            <button aria-label="Projeto anterior" data-passo="-1">←</button>
-            <button aria-label="Próximo projeto" data-passo="1">→</button>
-          </div>
+                  <path d="M5 19 19 5M5 5h14v14" /></svg
+              ></span>
+            </div>
+          </a>
         </div>
       </section>
-      <section class="shell bloco" id="trabalhos">
+      <section class="shell bloco" id="trabalhos" aria-label="Trabalhos da Domo">
+        <article id="beleza-leal" class="projeto principal" data-tipo="Atendimento">
+          <a class="previa" href="beleza-leal/" aria-label="Visitar o site da Beleza Leal"
+            ><img
+              src="assets/estudio/telas/beleza-leal.jpg"
+              width="1100"
+              height="680"
+              alt="Página da Beleza Leal com a equipe da clínica"
+              loading="lazy" /><img
+              src="assets/estudio/telas/beleza-celular.jpg"
+              width="390"
+              height="810"
+              alt="Versão do site para celular"
+              loading="lazy"
+          /></a>
+          <div class="relato">
+            <p class="chapeu"><i></i>Por dentro do projeto</p>
+            <h2>Beleza Leal</h2>
+            <p>Como orientar quem ainda não sabe qual serviço procurar?</p>
+            <p>
+              O site apresenta a equipe e o Método BL. Quem chega pode escolher o assunto, escrever uma dúvida
+              e revisar a mensagem antes de abrir o WhatsApp da clínica.
+            </p>
+            <div class="acoes">
+              <a class="botao" href="beleza-leal/"
+                >Visitar o site
+                <svg
+                  viewBox="0 0 24 24"
+                  width="21"
+                  height="21"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" /></svg></a
+              ><a class="texto" href="beleza-leal/#triagem">Ver como funciona</a>
+            </div>
+          </div>
+        </article>
         <div class="titulo">
-          <h2>
-            Projetos
-            <em>em foco.</em>
-          </h2>
-          <a class="linha" href="portfolio/">
-            Todos os projetos (12)
-            <span>→</span>
-          </a>
+          <h2>Outros <em>projetos.</em></h2>
+          <a href="portfolio/" class="texto">Ver todos os 12 →</a>
         </div>
         <div class="grade">
           <article id="predador-lab" class="projeto" data-tipo="Sistemas">
             <a href="portfolio/predador-lab/">
               <div class="imagem">
                 <img
-                  src="portfolio/predador-lab/assets/previa.jpg"
-                  alt=""
-                  width="1120"
+                  src="assets/estudio/telas/predador-lab.jpg"
+                  width="1100"
                   height="680"
                   loading="lazy"
+                  alt=""
                 />
               </div>
-              <div class="nome">
-                <h3>Predador Lab</h3>
-                <svg
-                  viewBox="0 0 24 24"
-                  width="22"
-                  height="22"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.7"
-                  aria-hidden="true"
-                >
-                  <path d="M5 19 19 5M5 5h14v14" />
-                </svg>
-              </div>
-              <p class="setor">
-                Educação digital
-                <span>/</span>
-                Sistemas
-              </p>
-              <p class="resumo">
-                Operação Python, do primeiro print aos 100 desafios com progresso salvo no navegador.
-              </p>
-            </a>
+              <div class="descricao">
+                <div class="setor">Plataforma de ensino</div>
+                <div class="nome">
+                  <h3>Predador Lab</h3>
+                  <svg
+                    viewBox="0 0 24 24"
+                    width="21"
+                    height="21"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    aria-hidden="true"
+                  >
+                    <path d="M5 19 19 5M5 5h14v14" />
+                  </svg>
+                </div>
+                <p class="resumo">
+                  Aprenda Python em 100 desafios. Cada resposta vem com uma explicação, e o progresso fica
+                  salvo no navegador.
+                </p>
+              </div></a
+            >
           </article>
-          <article id="beleza-leal" class="projeto" data-tipo="Atendimento">
-            <a href="beleza-leal/">
+          <article id="sete-fornadas" class="projeto" data-tipo="Pedidos">
+            <a href="portfolio/sete-fornadas/">
               <div class="imagem">
                 <img
-                  src="beleza-leal/assets/og-beleza-leal.jpg"
-                  alt=""
-                  width="1120"
+                  src="assets/estudio/telas/sete-fornadas.jpg"
+                  width="1100"
                   height="680"
                   loading="lazy"
+                  alt=""
                 />
               </div>
-              <div class="nome">
-                <h3>Beleza Leal</h3>
-                <svg
-                  viewBox="0 0 24 24"
-                  width="22"
-                  height="22"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.7"
-                  aria-hidden="true"
-                >
-                  <path d="M5 19 19 5M5 5h14v14" />
-                </svg>
-              </div>
-              <p class="setor">
-                Estética e bem-estar
-                <span>/</span>
-                Atendimento
-              </p>
-              <p class="resumo">
-                Conheça a equipe da clínica e escolha o motivo da conversa antes de abrir o WhatsApp.
-              </p>
-            </a>
+              <div class="descricao">
+                <div class="setor">Padaria artesanal</div>
+                <div class="nome">
+                  <h3>Sete Fornadas</h3>
+                  <svg
+                    viewBox="0 0 24 24"
+                    width="21"
+                    height="21"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    aria-hidden="true"
+                  >
+                    <path d="M5 19 19 5M5 5h14v14" />
+                  </svg>
+                </div>
+                <p class="resumo">
+                  Monte a sacola e escolha a hora de buscar os pães. O horário de retirada acompanha a fornada
+                  mais tardia.
+                </p>
+              </div></a
+            >
           </article>
           <article id="vao-27" class="projeto" data-tipo="Sites">
             <a href="portfolio/vao-27/">
               <div class="imagem">
-                <img src="assets/estudio/fotos/sala.webp" alt="" width="1120" height="680" loading="lazy" />
-                <span class="placa sala">Vão 27</span>
+                <img src="assets/estudio/telas/vao-27.jpg" width="1100" height="680" loading="lazy" alt="" />
               </div>
-              <div class="nome">
-                <h3>Vão 27</h3>
-                <svg
-                  viewBox="0 0 24 24"
-                  width="22"
-                  height="22"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.7"
-                  aria-hidden="true"
-                >
-                  <path d="M5 19 19 5M5 5h14v14" />
-                </svg>
-              </div>
-              <p class="setor">
-                Arquitetura
-                <span>/</span>
-                Sites
-              </p>
-              <p class="resumo">
-                Visite três projetos e guarde referências para a primeira conversa com o escritório.
-              </p>
-            </a>
-          </article>
-          <article id="duas-curvas" class="projeto" data-tipo="Atendimento">
-            <a href="portfolio/duas-curvas/">
-              <div class="imagem">
-                <img src="assets/estudio/fotos/bike.webp" alt="" width="1120" height="680" loading="lazy" />
-                <span class="placa bike">Duas Curvas</span>
-              </div>
-              <div class="nome">
-                <h3>Duas Curvas</h3>
-                <svg
-                  viewBox="0 0 24 24"
-                  width="22"
-                  height="22"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.7"
-                  aria-hidden="true"
-                >
-                  <path d="M5 19 19 5M5 5h14v14" />
-                </svg>
-              </div>
-              <p class="setor">
-                Oficina de bicicletas
-                <span>/</span>
-                Atendimento
-              </p>
-              <p class="resumo">
-                Do barulho na corrente à ordem de serviço. Descreva o que a bicicleta está pedindo.
-              </p>
-            </a>
-          </article>
-        </div>
-        <div class="mais">
-          <a class="botao" href="portfolio/">
-            Explorar o portfólio
-            <svg
-              viewBox="0 0 24 24"
-              width="22"
-              height="22"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.7"
-              aria-hidden="true"
+              <div class="descricao">
+                <div class="setor">Arquitetura</div>
+                <div class="nome">
+                  <h3>Vão 27</h3>
+                  <svg
+                    viewBox="0 0 24 24"
+                    width="21"
+                    height="21"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    aria-hidden="true"
+                  >
+                    <path d="M5 19 19 5M5 5h14v14" />
+                  </svg>
+                </div>
+                <p class="resumo">
+                  Passe pelos ambientes e guarde as referências que gostaria de levar à primeira conversa com
+                  o arquiteto.
+                </p>
+              </div></a
             >
-              <path d="M5 19 19 5M5 5h14v14" />
-            </svg>
-          </a>
+          </article>
+          <article id="dobra" class="projeto" data-tipo="Sistemas">
+            <a href="portfolio/dobra/">
+              <div class="imagem">
+                <img src="assets/estudio/telas/dobra.jpg" width="1100" height="680" loading="lazy" alt="" />
+              </div>
+              <div class="descricao">
+                <div class="setor">Gráfica</div>
+                <div class="nome">
+                  <h3>Dobra</h3>
+                  <svg
+                    viewBox="0 0 24 24"
+                    width="21"
+                    height="21"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    aria-hidden="true"
+                  >
+                    <path d="M5 19 19 5M5 5h14v14" />
+                  </svg>
+                </div>
+                <p class="resumo">
+                  Compare papéis, tamanhos e tiragens. Veja quanto custa imprimir o lote e quanto sai cada
+                  unidade.
+                </p>
+              </div></a
+            >
+          </article>
         </div>
       </section>
-      <section id="entregas" class="shell bloco servicos">
+      <section class="shell bloco servicos" id="entregas">
         <div>
-          <p class="chapeu">Serviços</p>
-          <h2>
-            Do balcão
-            <br />
-            <em>à tela.</em>
-          </h2>
+          <p class="chapeu"><i></i>Serviços</p>
+          <h2>Do que você<br /><em>precisa hoje?</em></h2>
         </div>
         <div class="itens">
-          <details open>
-            <summary>
-              <small>01</small>
-              Sites e portfólios
-            </summary>
-            <p>
-              Uma página que mostra seu trabalho e ajuda o cliente a escolher o próximo passo. O visitante
-              pode guardar referências para um briefing.
-            </p>
-            <a href="portfolio/vao-27/">Conhecer Vão 27 ↗</a>
+          <details name="servicos" open>
+            <summary><small>01</small>Apresentar meu trabalho</summary>
+            <div>
+              <p>
+                Um site reúne seus serviços, imagens e projetos. No Vão 27, por exemplo, a pessoa salva os
+                ambientes de que gostou para montar um briefing com o arquiteto.
+              </p>
+              <a class="texto" href="portfolio/vao-27/">Montar uma seleção no Vão 27 ↗</a>
+            </div>
           </details>
-          <details>
-            <summary>
-              <small>02</small>
-              Catálogos e pedidos
-            </summary>
-            <p>
-              Seu cliente confere o que está disponível, escolhe quantidades e organiza a retirada. O pedido
-              já chega com os detalhes que importam.
-            </p>
-            <a href="portfolio/sete-fornadas/">Conhecer Sete Fornadas ↗</a>
+          <details name="servicos">
+            <summary><small>02</small>Organizar os pedidos</summary>
+            <div>
+              <p>
+                Um catálogo mostra preços, opções e horários de retirada. Na Sete Fornadas, quem escolhe o
+                multigrãos só vê horários em que o pão já saiu do forno.
+              </p>
+              <a class="texto" href="portfolio/sete-fornadas/">Montar uma sacola ↗</a>
+            </div>
           </details>
-          <details>
-            <summary>
-              <small>03</small>
-              Agendas e atendimento
-            </summary>
-            <p>
-              Horários, serviços e preferências em um só lugar. Você recebe o contexto da conversa e confirma
-              cada atendimento pessoalmente.
-            </p>
-            <a href="portfolio/compasso/">Conhecer Compasso ↗</a>
+          <details name="servicos">
+            <summary><small>03</small>Facilitar o primeiro contato</summary>
+            <div>
+              <p>
+                O cliente escolhe um assunto e explica o que precisa. Na Beleza Leal, dá até para pedir
+                orientação quando ainda não se sabe qual serviço procurar.
+              </p>
+              <a class="texto" href="beleza-leal/#triagem">Conhecer o atendimento da clínica ↗</a>
+            </div>
           </details>
-          <details>
-            <summary>
-              <small>04</small>
-              Orçamentos e sistemas
-            </summary>
-            <p>
-              Uma ferramenta com as regras do seu serviço. Em uma gráfica, por exemplo, papel, tiragem e
-              acabamento entram no cálculo do orçamento.
-            </p>
-            <a href="portfolio/dobra/">Conhecer Dobra ↗</a>
+          <details name="servicos">
+            <summary><small>04</small>Ajudar a escolher um horário</summary>
+            <div>
+              <p>
+                Uma agenda permite comparar dias, horários e atividades antes de conversar com a equipe. A
+                confirmação continua com quem atende.
+              </p>
+              <a class="texto" href="portfolio/compasso/">Escolher aulas no Compasso ↗</a>
+            </div>
+          </details>
+          <details name="servicos">
+            <summary><small>05</small>Calcular orçamentos</summary>
+            <div>
+              <p>
+                Transformamos as regras de preço em um cálculo que o cliente pode ajustar. Na gráfica Dobra,
+                mudar a tiragem mostra o efeito no total e no preço por impresso.
+              </p>
+              <a class="texto" href="portfolio/dobra/">Calcular uma tiragem ↗</a>
+            </div>
           </details>
         </div>
       </section>
-      <section id="estudio" class="shell bloco estudio">
-        <div class="chapeu">
-          <i></i>
-          O estúdio
+      <section class="shell bloco estudio" id="estudio">
+        <div>
+          <p class="chapeu"><i></i>O estúdio</p>
+          <h2>Feito em<br /><em>Bom Jesus.</em></h2>
         </div>
         <div>
-          <h2>
-            De Bom Jesus do Itabapoana
-            <em>para quem faz negócio.</em>
-          </h2>
+          <p>A Domo é um estúdio de software de Bom Jesus do Itabapoana, no Noroeste Fluminense.</p>
           <p>
-            A Domo é um estúdio de software do Noroeste Fluminense. O trabalho começa com uma conversa sobre
-            sua rotina. A gente acompanha como um pedido chega, onde a fila cresce e o que se repete todo dia.
+            Na primeira conversa, a gente pede um exemplo. Pode ser um orçamento que demora a sair ou um
+            pedido que chega pela metade. É desse caso que nasce a primeira versão do site.
           </p>
-          <p>
-            Com isso em mãos, desenhamos uma primeira versão para você experimentar no celular. Ajustamos
-            juntos antes de publicar e acompanhamos o uso depois da entrega.
-          </p>
+          <p>Você testa no celular, aponta o que falta e acompanha os ajustes até a publicação.</p>
         </div>
       </section>
       <section class="contato" id="contato">
         <div class="shell">
           <div>
-            <span class="chapeu">Contato direto</span>
-            <h2>
-              O que a gente pode
-              <br />
-              <em>fazer por você?</em>
-            </h2>
+            <p class="chapeu">Fale com a Domo</p>
+            <h2>Qual pergunta você<br />responde <em>todo dia?</em></h2>
           </div>
           <div>
             <p>
-              Conte como você atende seus clientes hoje e o que gostaria de mudar. A primeira conversa é pelo
-              WhatsApp.
+              Pode começar por aí. Conte o que seus clientes perguntam e como você responde. A gente pensa
+              junto no que o site pode resolver.
             </p>
-            <a href="https://wa.me/5522997028553" class="botao">
-              Conversar no WhatsApp
+            <a class="botao" href="https://wa.me/5522997028553"
+              >Conversar no WhatsApp
               <svg
                 viewBox="0 0 24 24"
-                width="22"
-                height="22"
+                width="21"
+                height="21"
                 fill="none"
                 stroke="currentColor"
                 stroke-width="1.7"
                 aria-hidden="true"
               >
-                <path d="M5 19 19 5M5 5h14v14" />
-              </svg>
-            </a>
+                <path d="M5 19 19 5M5 5h14v14" /></svg
+            ></a>
           </div>
         </div>
       </section>
     </main>
     <footer class="shell">
-      <a class="marca" href="./" aria-label="Domo, início">
-        <img src="assets/estudio/d.svg" width="45" height="42" alt="" />
-        domo
-      </a>
-      <span>Bom Jesus do Itabapoana, RJ</span>
-      <a href="juridico/">Privacidade e termos</a>
-      <a href="#topo">Voltar ao topo ↑</a>
+      <a class="marca" href="./" aria-label="Domo, início"
+        ><img src="assets/estudio/d.svg" width="42" height="40" alt="" />domo</a
+      ><span>Bom Jesus do Itabapoana, RJ</span><a href="juridico/">Privacidade e termos</a
+      ><a href="#topo">Voltar ao topo ↑</a>
     </footer>
   </body>
 </html>
