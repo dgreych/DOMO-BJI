@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Domo — Painel de gestão</title>
+    <meta name="description" content="Pedidos, estoque e recebimentos em uma operação interativa da Domo." />
+    <meta name="theme-color" content="#f8f7ef" />
+    <link rel="icon" href="../assets/estudio/d.svg" />
+    <link rel="canonical" href="https://dgreych.github.io/DOMO-BJI/sistemas/" />
+    <meta property="og:title" content="Domo — Painel de gestão" />
+    <meta
+      property="og:description"
+      content="Pedidos, estoque e recebimentos em uma operação interativa da Domo."
+    />
+    <meta property="og:image" content="https://dgreych.github.io/DOMO-BJI/assets/estudio/capa.jpg" />
+    <meta property="og:url" content="https://dgreych.github.io/DOMO-BJI/sistemas/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="../assets/estudio/site.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Domo",
+        "url": "https://dgreych.github.io/DOMO-BJI/",
+        "logo": "https://dgreych.github.io/DOMO-BJI/assets/estudio/d.svg",
+        "areaServed": "Região Sudeste do Brasil",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "comercial",
+          "url": "https://wa.me/5522997028553"
+        },
+        "taxID": "61.036.407/0001-63",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua Vinte e Nove de Setembro, 84 - Centro",
+          "addressLocality": "Bom Jesus do Itabapoana",
+          "addressRegion": "RJ",
+          "postalCode": "28360-000",
+          "addressCountry": "BR"
+        }
+      }
+    </script>
+    <script src="../assets/estudio/estudio.js" defer></script>
+    <script src="../assets/estudio/observacao.js" defer></script>
+    <script type="module" src="../assets/estudio/painel.mjs"></script>
+  </head>
+  <body id="topo">
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+    <header class="shell topo">
+      <a class="marca" href="../" aria-label="Domo, início"
+        ><img src="../assets/estudio/d.svg" width="45" height="42" alt="" />domo</a
+      >
+      <nav id="navegacao" aria-label="Principal">
+        <a href="../#entregas">Soluções</a><a href="../sistemas/" aria-current="page">Sistema</a
+        ><a href="../portfolio/">Projetos</a><a href="../#estudio">Estúdio</a>
+      </nav>
+      <div class="atalhos">
+        <a class="botao" href="https://wa.me/5522997028553" aria-label="Falar com a Domo no WhatsApp"
+          ><span><span class="longo">Falar no </span>WhatsApp</span
+          ><svg
+            viewBox="0 0 24 24"
+            width="21"
+            height="21"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            aria-hidden="true"
+          >
+            <path d="M5 19 19 5M5 5h14v14" /></svg
+        ></a>
+        <button id="menu" aria-label="Abrir menu" aria-controls="navegacao" aria-expanded="false" hidden>
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+    <main id="conteudo">
+      <section id="painel" class="shell">
+        <div class="cab-painel">
+          <div>
+            <p class="chapeu"><i></i>Gestão · Simulação local</p>
+            <h1>Visão da operação<em>.</em></h1>
+          </div>
+          <div class="botoes">
+            <button class="texto" id="zerar" type="button">Reiniciar</button
+            ><button id="baixar" type="button" class="botao">Exportar CSV ↓</button>
+          </div>
+        </div>
+        <div class="numeros">
+          <div>Em andamento<strong id="abertos">0</strong></div>
+          <div>Entregues<strong id="vendas">0</strong></div>
+          <div>A receber<strong id="receber">R$ 0,00</strong></div>
+          <div>Em caixa<strong id="caixa">R$ 0,00</strong></div>
+        </div>
+        <div class="operacao">
+          <aside>
+            <form class="cupom" id="pedido">
+              <div class="barra-pedido">
+                <div>
+                  <img src="../assets/estudio/d.svg" alt="" width="25" height="24" /><b
+                    >Pedido <span id="codigo">#1042</span></b
+                  >
+                </div>
+                <span id="estado">Em aberto</span>
+              </div>
+              <div class="etapas" id="etapas" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+              <div class="artigo">
+                <img src="../assets/estudio/fotos/grao.webp" id="foto" width="64" height="64" alt="" />
+                <div>
+                  <select aria-label="Produto do pedido" id="produto">
+                    <option value="cafe">Café em grãos</option>
+                    <option value="pao">Pão artesanal</option>
+                    <option value="folhado">Croissant</option></select
+                  ><span id="info">Pacote de 250 g · R$ 36,00</span>
+                </div>
+              </div>
+              <div class="edicao">
+                <div class="numero">
+                  <button id="menos" type="button" aria-label="Diminuir quantidade">−</button
+                  ><input
+                    type="number"
+                    aria-label="Quantidade"
+                    id="qtd"
+                    min="1"
+                    max="9999"
+                    required
+                    inputmode="numeric"
+                    value="4"
+                  /><button type="button" aria-label="Aumentar quantidade" id="mais">+</button>
+                </div>
+                <strong id="preco">R$ 144,00</strong>
+              </div>
+              <div class="dados">
+                <div>Estoque livre<b id="disponivel">28 un.</b></div>
+                <div>Saldo em caixa<b id="saldo">R$ 0,00</b></div>
+              </div>
+              <button class="acao" type="submit">
+                <span id="confirmar">Reservar estoque</span><span aria-hidden="true">→</span>
+              </button>
+              <p id="retorno" class="mensagem" role="status" aria-live="polite"></p>
+              <span id="aviso" hidden>Sem armazenamento local. Os dados duram até fechar a página.</span>
+              <noscript>Ative o JavaScript para simular os pedidos.</noscript>
+            </form>
+          </aside>
+          <div>
+            <section class="caixa" id="pedidos">
+              <div class="fila">
+                <h2>Pedidos</h2>
+                <select aria-label="Filtrar pedidos" id="filtro">
+                  <option>Todos</option>
+                  <option>Reservado</option>
+                  <option>Pago</option>
+                  <option>Entregue</option>
+                  <option>Cancelado</option>
+                </select>
+              </div>
+              <ul id="movimentos"></ul>
+              <p id="estado-geral" role="status" class="mensagem"></p>
+            </section>
+            <section class="caixa">
+              <h2>Estoque disponível</h2>
+              <div class="armazem">
+                <div>Café em grãos<b id="qty-cafe"></b></div>
+                <div>Pão artesanal<b id="qty-pao"></b></div>
+                <div>Croissant<b id="qty-folhado"></b></div>
+              </div>
+              <form id="entrada">
+                <label
+                  >Produto<select id="repor">
+                    <option value="cafe">Café em grãos</option>
+                    <option value="pao">Pão artesanal</option>
+                    <option value="folhado">Croissant</option>
+                  </select></label
+                ><label
+                  >Unidades<input type="number" id="volume" value="10" required min="1" max="9999" /></label
+                ><button class="botao" type="submit">Repor estoque</button>
+              </form>
+            </section>
+          </div>
+        </div>
+        <p class="nota">Os dados da simulação ficam neste navegador. Nenhum pagamento é processado.</p>
+      </section>
+      <div class="shell aviso-publico">
+        <a class="texto" href="../juridico/">Privacidade e tratamento de dados ↗</a>
+      </div>
+      <section class="contato" id="contato">
+        <div class="shell">
+          <div>
+            <p class="chapeu">Contato</p>
+            <h2>Qual parte do trabalho <em>trava o resto?</em></h2>
+          </div>
+          <div>
+            <p>Pode mandar um áudio. Conte o que acontece hoje e onde sua equipe perde tempo.</p>
+            <a class="botao" href="https://wa.me/5522997028553"
+              >Falar com a Domo
+              <svg
+                width="21"
+                height="21"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                aria-hidden="true"
+              >
+                <path d="M5 19 19 5M5 5h14v14" /></svg
+            ></a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="shell empresa">
+      <div>
+        <a class="marca" href="../" aria-label="Domo, página inicial"
+          ><img alt="" width="45" height="42" src="../assets/estudio/d.svg" />domo</a
+        ><small>CNPJ 61.036.407/0001-63</small>
+      </div>
+      <address>
+        Rua Vinte e Nove de Setembro, 84 &mdash; Centro<br />Bom Jesus do Itabapoana, RJ<br />CEP 28360-000 ·
+        Brasil
+      </address>
+      <div>
+        <a href="../juridico/">Privacidade e LGPD ↗</a
+        ><a href="../juridico/#direitos">Exercer meus direitos</a
+        ><a href="../juridico/#nao-contato">Parar contatos comerciais</a>
+      </div>
+    </footer>
+  </body>
+</html>

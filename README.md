@@ -1,18 +1,13 @@
 # Domo — estúdio de software
 
-Sites e sistemas sob medida em Bom Jesus do Itabapoana e região.
+- [Domo](https://domo-estudio.pages.dev/)
+- [Sistema de gestão](https://domo-estudio.pages.dev/sistemas/)
+- [Projetos](https://domo-estudio.pages.dev/portfolio/)
 
-- [Estúdio](https://domo-estudio.pages.dev/)
-- [Portfólio](https://domo-estudio.pages.dev/portfolio/)
-- [Predador Lab](https://domo-estudio.pages.dev/portfolio/predador-lab/)
-- [Beleza Leal](https://domo-estudio.pages.dev/beleza-leal/)
+O painel simula vendas, estoque e financeiro em centavos no navegador. A simulação não realiza cobranças. Os onze trabalhos do catálogo incluem dez criações autorais.
 
-## Publicação
+## Execução e qualidade
 
-A raiz é servida pelo GitHub Pages em `/DOMO-BJI/`. Os links internos funcionam também na raiz da publicação independente da Domo na Cloudflare. O pacote para a Cloudflare inclui apenas a vitrine, o jurídico, a Beleza Leal, as rotas do portfólio e seus arquivos públicos. A cópia da Cloudflare substitui o prefixo canônico pelo domínio próprio do estúdio.
+Use um servidor HTTP estático na raiz. Os testes rodam com `node --test tests/*.test.mjs`. Para conferir uma página no aparelho, acrescente `?diagnostico=1` ao endereço. As medidas ficam no navegador e só são salvas se você baixar o relatório. Créditos de imagem e licenças estão em `assets/estudio/`.
 
-Os dez sites autorais usam marcas fictícias. As interações ocorrem no navegador, sem reservas ou pedidos externos. O Predador Lab guarda o progresso por origem do navegador. As fontes e os créditos fotográficos estão em `assets/estudio/`.
-
-## Desenvolvimento
-
-Use `python3 -m http.server 8080` na raiz e abra `http://localhost:8080/`. Para validar os testes, execute `node --test tests/*.test.mjs` com Node.js 22 ou posterior.
+A publicação do GitHub Pages usa o prefixo `/DOMO-BJI/`. A cópia do estúdio na Cloudflare usa a raiz do domínio e URLs canônicas próprias.

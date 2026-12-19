@@ -3,18 +3,18 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Domo — Sites e sistemas sob medida</title>
+    <title>Domo — Sistemas, aplicativos e integrações sob medida</title>
     <meta
       name="description"
-      content="Sites e sistemas sob medida em Bom Jesus do Itabapoana, RJ. Seu cliente escolhe serviços e organiza o pedido antes de chamar no WhatsApp."
+      content="Estúdio de software em Bom Jesus do Itabapoana. Sistemas de gestão, aplicativos, integrações e sites para a sua empresa."
     />
     <meta name="theme-color" content="#f8f7ef" />
     <link rel="icon" href="assets/estudio/d.svg" />
     <link rel="canonical" href="https://dgreych.github.io/DOMO-BJI/" />
-    <meta property="og:title" content="Domo — Sites e sistemas sob medida" />
+    <meta property="og:title" content="Domo — Sistemas, aplicativos e integrações sob medida" />
     <meta
       property="og:description"
-      content="Sites e sistemas sob medida em Bom Jesus do Itabapoana, RJ. Seu cliente escolhe serviços e organiza o pedido antes de chamar no WhatsApp."
+      content="Estúdio de software em Bom Jesus do Itabapoana. Sistemas de gestão, aplicativos, integrações e sites para a sua empresa."
     />
     <meta property="og:image" content="https://dgreych.github.io/DOMO-BJI/assets/estudio/capa.jpg" />
     <meta property="og:url" content="https://dgreych.github.io/DOMO-BJI/" />
@@ -29,15 +29,26 @@
         "name": "Domo",
         "url": "https://dgreych.github.io/DOMO-BJI/",
         "logo": "https://dgreych.github.io/DOMO-BJI/assets/estudio/d.svg",
-        "areaServed": "Bom Jesus do Itabapoana e região",
+        "areaServed": "Região Sudeste do Brasil",
         "contactPoint": {
           "@type": "ContactPoint",
           "contactType": "comercial",
           "url": "https://wa.me/5522997028553"
+        },
+        "taxID": "61.036.407/0001-63",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua Vinte e Nove de Setembro, 84 - Centro",
+          "addressLocality": "Bom Jesus do Itabapoana",
+          "addressRegion": "RJ",
+          "postalCode": "28360-000",
+          "addressCountry": "BR"
         }
       }
     </script>
     <script src="assets/estudio/estudio.js" defer></script>
+    <script src="assets/estudio/observacao.js" defer></script>
+    <script type="module" src="assets/estudio/painel.mjs"></script>
   </head>
   <body id="topo">
     <a class="pular" href="#conteudo">Pular para o conteúdo</a>
@@ -46,7 +57,8 @@
         ><img src="assets/estudio/d.svg" width="45" height="42" alt="" />domo</a
       >
       <nav id="navegacao" aria-label="Principal">
-        <a href="portfolio/">Portfólio</a><a href="#entregas">Serviços</a><a href="#estudio">Estúdio</a>
+        <a href="#entregas">Soluções</a><a href="sistemas/">Sistema</a><a href="portfolio/">Projetos</a
+        ><a href="#estudio">Estúdio</a>
       </nav>
       <div class="atalhos">
         <a class="botao" href="https://wa.me/5522997028553" aria-label="Falar com a Domo no WhatsApp"
@@ -68,210 +80,197 @@
       </div>
     </header>
     <main id="conteudo">
-      <section class="shell abertura" aria-labelledby="apresentacao">
+      <section class="abertura shell">
         <div class="chamada">
-          <p class="chapeu"><i></i>Sites e sistemas sob medida</p>
-          <h1 id="apresentacao">O atendimento<br /><em>começa no site.</em></h1>
+          <p class="chapeu"><i></i>Estúdio de software</p>
+          <h1>Software<br /><em>sob medida.</em></h1>
           <p class="intro">
-            Antes de chamar no WhatsApp, seu cliente já pode comparar serviços, montar um pedido ou calcular
-            quanto vai gastar.
+            Da equipe em campo ao fechamento do caixa. Criamos sistemas, aplicativos e automações para
+            empresas do Sudeste.
           </p>
           <div class="acoes">
-            <a class="botao" href="portfolio/">Ver portfólio <span aria-hidden="true">→</span></a>
-            <a class="texto" href="#entregas">O que fazemos</a>
+            <a class="botao" href="https://wa.me/5522997028553"
+              >Conversar sobre um projeto
+              <svg
+                width="21"
+                height="21"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                aria-hidden="true"
+              >
+                <path d="M5 19 19 5M5 5h14v14" /></svg></a
+            ><a class="texto" href="#entregas">Soluções ↓</a>
           </div>
         </div>
-        <div class="capa">
-          <a
-            class="retrato"
-            href="beleza-leal/"
-            aria-label="Abrir o site da Beleza Leal, projeto em destaque"
-          >
-            <img
-              width="960"
-              height="1280"
-              alt="Equipe da Beleza Leal"
-              src="beleza-leal/assets/hero-equipe.jpg"
-              fetchpriority="high"
-            />
-            <div class="credito">
-              <div><span>Projeto em destaque</span><strong>Beleza Leal</strong></div>
-              <span class="seta"
-                ><svg
-                  viewBox="0 0 24 24"
-                  width="21"
-                  height="21"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.7"
-                  aria-hidden="true"
+        <div class="campo">
+          <div class="selo"><span>domo &nbsp; / &nbsp; gestão</span><span>Simulação</span></div>
+          <form class="cupom" id="pedido">
+            <div class="barra-pedido">
+              <div>
+                <img src="assets/estudio/d.svg" alt="" width="25" height="24" /><b
+                  >Pedido <span id="codigo">#1042</span></b
                 >
-                  <path d="M5 19 19 5M5 5h14v14" /></svg
-              ></span>
+              </div>
+              <span id="estado">Em aberto</span>
             </div>
-          </a>
+            <div class="etapas" id="etapas" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+            <div class="artigo">
+              <img src="assets/estudio/fotos/grao.webp" id="foto" width="64" height="64" alt="" />
+              <div>
+                <select aria-label="Produto do pedido" id="produto">
+                  <option value="cafe">Café em grãos</option>
+                  <option value="pao">Pão artesanal</option>
+                  <option value="folhado">Croissant</option></select
+                ><span id="info">Pacote de 250 g · R$ 36,00</span>
+              </div>
+            </div>
+            <div class="edicao">
+              <div class="numero">
+                <button id="menos" type="button" aria-label="Diminuir quantidade">−</button
+                ><input
+                  type="number"
+                  aria-label="Quantidade"
+                  id="qtd"
+                  min="1"
+                  max="9999"
+                  required
+                  inputmode="numeric"
+                  value="4"
+                /><button type="button" aria-label="Aumentar quantidade" id="mais">+</button>
+              </div>
+              <strong id="preco">R$ 144,00</strong>
+            </div>
+            <div class="dados">
+              <div>Estoque livre<b id="disponivel">28 un.</b></div>
+              <div>Saldo em caixa<b id="saldo">R$ 0,00</b></div>
+            </div>
+            <button class="acao" type="submit">
+              <span id="confirmar">Reservar estoque</span><span aria-hidden="true">→</span>
+            </button>
+            <p id="retorno" class="mensagem" role="status" aria-live="polite"></p>
+            <span id="aviso" hidden>Sem armazenamento local. Os dados duram até fechar a página.</span>
+            <noscript>Ative o JavaScript para simular os pedidos.</noscript>
+          </form>
+          <a href="sistemas/" class="abrir"
+            >Abrir painel completo
+            <svg
+              width="21"
+              height="21"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              aria-hidden="true"
+            >
+              <path d="M5 19 19 5M5 5h14v14" /></svg
+          ></a>
         </div>
       </section>
-      <section class="shell bloco" id="trabalhos" aria-label="Trabalhos da Domo">
-        <article id="beleza-leal" class="projeto principal" data-tipo="Atendimento">
-          <a class="previa" href="beleza-leal/" aria-label="Visitar o site da Beleza Leal"
-            ><img
-              src="assets/estudio/telas/beleza-leal.jpg"
-              width="1100"
-              height="680"
-              alt="Página da Beleza Leal com a equipe da clínica"
-              loading="lazy" /><img
-              src="assets/estudio/telas/beleza-celular.jpg"
-              width="390"
-              height="810"
-              alt="Versão do site para celular"
-              loading="lazy"
-          /></a>
-          <div class="relato">
-            <p class="chapeu"><i></i>Por dentro do projeto</p>
-            <h2>Beleza Leal</h2>
-            <p>Como orientar quem ainda não sabe qual serviço procurar?</p>
-            <p>
-              O site apresenta a equipe e o Método BL. Quem chega pode escolher o assunto, escrever uma dúvida
-              e revisar a mensagem antes de abrir o WhatsApp da clínica.
-            </p>
-            <div class="acoes">
-              <a class="botao" href="beleza-leal/"
-                >Visitar o site
-                <svg
-                  viewBox="0 0 24 24"
-                  width="21"
-                  height="21"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.7"
-                  aria-hidden="true"
-                >
-                  <path d="M5 19 19 5M5 5h14v14" /></svg></a
-              ><a class="texto" href="beleza-leal/#triagem">Ver como funciona</a>
-            </div>
-          </div>
-        </article>
+      <section class="shell bloco oferta" id="entregas">
         <div class="titulo">
-          <h2>Outros <em>projetos.</em></h2>
-          <a href="portfolio/" class="texto">Ver todos os 12 →</a>
+          <h2>Onde a Domo <em>entra.</em></h2>
         </div>
-        <div class="grade">
-          <article id="predador-lab" class="projeto" data-tipo="Sistemas">
-            <a href="portfolio/predador-lab/">
-              <div class="imagem">
-                <img
-                  src="assets/estudio/telas/predador-lab.jpg"
-                  width="1100"
-                  height="680"
-                  loading="lazy"
-                  alt=""
-                />
-              </div>
-              <div class="descricao">
-                <div class="setor">Plataforma de ensino</div>
-                <div class="nome">
-                  <h3>Predador Lab</h3>
-                  <svg
-                    viewBox="0 0 24 24"
-                    width="21"
-                    height="21"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.7"
-                    aria-hidden="true"
-                  >
-                    <path d="M5 19 19 5M5 5h14v14" />
-                  </svg>
-                </div>
-                <p class="resumo">
-                  Aprenda Python em 100 desafios. Cada resposta vem com uma explicação, e o progresso fica
-                  salvo no navegador.
-                </p>
-              </div></a
-            >
+        <div class="capacidades">
+          <article>
+            <span class="ordem">01</span>
+            <h3>Sistemas de gestão</h3>
+            <p>
+              Cada pedido movimenta o estoque e o financeiro. A equipe acompanha recebimentos, fechamento de
+              caixa e balanços.
+            </p>
+            <a class="texto" href="sistemas/">Operar o painel ↗</a>
           </article>
-          <article id="sete-fornadas" class="projeto" data-tipo="Pedidos">
-            <a href="portfolio/sete-fornadas/">
-              <div class="imagem">
-                <img
-                  src="assets/estudio/telas/sete-fornadas.jpg"
-                  width="1100"
-                  height="680"
-                  loading="lazy"
-                  alt=""
-                />
-              </div>
-              <div class="descricao">
-                <div class="setor">Padaria artesanal</div>
-                <div class="nome">
-                  <h3>Sete Fornadas</h3>
-                  <svg
-                    viewBox="0 0 24 24"
-                    width="21"
-                    height="21"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.7"
-                    aria-hidden="true"
-                  >
-                    <path d="M5 19 19 5M5 5h14v14" />
-                  </svg>
-                </div>
-                <p class="resumo">
-                  Monte a sacola e escolha a hora de buscar os pães. O horário de retirada acompanha a fornada
-                  mais tardia.
-                </p>
-              </div></a
-            >
+          <article>
+            <span class="ordem">02</span>
+            <h3>Aplicativos nativos</h3>
+            <p>
+              Android para a equipe em campo. Windows e Linux para o escritório. Os registros de uma visita
+              podem chegar ao computador antes de o técnico voltar.
+            </p>
+            <a class="texto" href="#contato">Falar sobre um aplicativo ↗</a>
           </article>
-          <article id="vao-27" class="projeto" data-tipo="Sites">
-            <a href="portfolio/vao-27/">
-              <div class="imagem">
-                <img src="assets/estudio/telas/vao-27.jpg" width="1100" height="680" loading="lazy" alt="" />
-              </div>
-              <div class="descricao">
-                <div class="setor">Arquitetura</div>
-                <div class="nome">
-                  <h3>Vão 27</h3>
-                  <svg
-                    viewBox="0 0 24 24"
-                    width="21"
-                    height="21"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.7"
-                    aria-hidden="true"
-                  >
-                    <path d="M5 19 19 5M5 5h14v14" />
-                  </svg>
-                </div>
-                <p class="resumo">
-                  Passe pelos ambientes e guarde as referências que gostaria de levar à primeira conversa com
-                  o arquiteto.
-                </p>
-              </div></a
-            >
+          <article>
+            <span class="ordem">03</span>
+            <h3>Aplicativos web</h3>
+            <p>
+              O cliente acompanha uma solicitação no celular. No escritório, sua equipe revisa, aprova e
+              distribui o trabalho pelo navegador.
+            </p>
+            <a class="texto" href="sistemas/#pedidos">Abrir os pedidos ↗</a>
           </article>
-          <article id="dobra" class="projeto" data-tipo="Sistemas">
+          <article>
+            <span class="ordem">04</span>
+            <h3>Automação e chatbots</h3>
+            <p>
+              WhatsApp, Discord e Telegram podem receber pedidos, consultar o andamento de um serviço e
+              encaminhar a conversa para a pessoa certa.
+            </p>
+            <a class="texto" href="#contato">Planejar o atendimento ↗</a>
+          </article>
+          <article>
+            <span class="ordem">05</span>
+            <h3>Integração fiscal</h3>
+            <p>
+              Conectamos o caixa à Sefaz para emissão de notas fiscais e acompanhamento de autorizações,
+              conforme as exigências da sua operação.
+            </p>
+            <a class="texto" href="#contato">Conversar sobre emissão fiscal ↗</a>
+          </article>
+          <article>
+            <span class="ordem">06</span>
+            <h3>Sites e lojas</h3>
+            <p>
+              Um catálogo que calcula orçamentos e recebe pedidos. Um portfólio que organiza o briefing. Uma agenda que ajuda o
+              cliente a escolher um horário.
+            </p>
+            <a class="texto" href="portfolio/">Explorar projetos ↗</a>
+          </article>
+        </div>
+      </section>
+      <section class="shell bloco" id="estudio">
+        <div class="oficina">
+          <p class="chapeu"><i></i>O estúdio · Bom Jesus do Itabapoana, RJ</p>
+          <h2>De Bom Jesus<br /><em>para o Sudeste.</em></h2>
+          <div>
+            <p>
+              A Domo nasceu em Bom Jesus do Itabapoana, no Noroeste Fluminense. Atendemos principalmente
+              empreendedores da região Sudeste.
+            </p>
+            <p>
+              Começamos com um caso real do seu negócio, como uma venda que precisa ser digitada em três
+              lugares. Sua equipe experimenta a primeira versão no celular e no computador antes de colocarmos
+              o sistema em uso.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="shell bloco" id="trabalhos">
+        <div class="titulo">
+          <h2>Projetos <em>selecionados.</em></h2>
+          <a class="texto" href="portfolio/">Ver portfólio →</a>
+        </div>
+        <div class="grade amostras">
+          <article class="projeto" data-tipo="Sistemas" id="dobra">
             <a href="portfolio/dobra/">
               <div class="imagem">
-                <img src="assets/estudio/telas/dobra.jpg" width="1100" height="680" loading="lazy" alt="" />
+                <img alt="" height="680" loading="lazy" src="assets/estudio/telas/dobra.jpg" width="1100" />
               </div>
               <div class="descricao">
                 <div class="setor">Gráfica</div>
                 <div class="nome">
                   <h3>Dobra</h3>
                   <svg
-                    viewBox="0 0 24 24"
-                    width="21"
-                    height="21"
+                    aria-hidden="true"
                     fill="none"
+                    height="21"
                     stroke="currentColor"
                     stroke-width="1.7"
-                    aria-hidden="true"
+                    viewbox="0 0 24 24"
+                    width="21"
                   >
-                    <path d="M5 19 19 5M5 5h14v14" />
+                    <path d="M5 19 19 5M5 5h14v14"></path>
                   </svg>
                 </div>
                 <p class="resumo">
@@ -281,97 +280,107 @@
               </div></a
             >
           </article>
+          <article class="projeto" data-tipo="Atendimento" id="compasso">
+            <a href="portfolio/compasso/">
+              <div class="imagem">
+                <img
+                  alt=""
+                  height="680"
+                  loading="lazy"
+                  src="assets/estudio/telas/compasso.jpg"
+                  width="1100"
+                />
+              </div>
+              <div class="descricao">
+                <div class="setor">Estúdio de movimento</div>
+                <div class="nome">
+                  <h3>Compasso</h3>
+                  <svg
+                    aria-hidden="true"
+                    fill="none"
+                    height="21"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    viewbox="0 0 24 24"
+                    width="21"
+                  >
+                    <path d="M5 19 19 5M5 5h14v14"></path>
+                  </svg>
+                </div>
+                <p class="resumo">
+                  Encontre as turmas que cabem na sua rotina e monte uma semana de aulas de yoga, pilates e
+                  mobilidade.
+                </p>
+              </div></a
+            >
+          </article>
+          <article class="projeto" data-tipo="Atendimento" id="beleza-leal">
+            <a href="beleza-leal/">
+              <div class="imagem">
+                <img
+                  alt=""
+                  height="680"
+                  loading="lazy"
+                  src="assets/estudio/telas/beleza-leal.jpg"
+                  width="1100"
+                />
+              </div>
+              <div class="descricao">
+                <div class="setor">Clínica de estética</div>
+                <div class="nome">
+                  <h3>Beleza Leal</h3>
+                  <svg
+                    aria-hidden="true"
+                    fill="none"
+                    height="21"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    viewbox="0 0 24 24"
+                    width="21"
+                  >
+                    <path d="M5 19 19 5M5 5h14v14"></path>
+                  </svg>
+                </div>
+                <p class="resumo">
+                  A pessoa conhece a equipe, escolhe o cuidado que procura e leva a dúvida direto para o
+                  WhatsApp da clínica.
+                </p>
+              </div></a
+            >
+          </article>
         </div>
       </section>
-      <section class="shell bloco servicos" id="entregas">
+      <section class="shell bloco lgpd" id="privacidade">
         <div>
-          <p class="chapeu"><i></i>Serviços</p>
-          <h2>Do que você<br /><em>precisa hoje?</em></h2>
-        </div>
-        <div class="itens">
-          <details name="servicos" open>
-            <summary><small>01</small>Apresentar meu trabalho</summary>
-            <div>
-              <p>
-                Um site reúne seus serviços, imagens e projetos. No Vão 27, por exemplo, a pessoa salva os
-                ambientes de que gostou para montar um briefing com o arquiteto.
-              </p>
-              <a class="texto" href="portfolio/vao-27/">Montar uma seleção no Vão 27 ↗</a>
-            </div>
-          </details>
-          <details name="servicos">
-            <summary><small>02</small>Organizar os pedidos</summary>
-            <div>
-              <p>
-                Um catálogo mostra preços, opções e horários de retirada. Na Sete Fornadas, quem escolhe o
-                multigrãos só vê horários em que o pão já saiu do forno.
-              </p>
-              <a class="texto" href="portfolio/sete-fornadas/">Montar uma sacola ↗</a>
-            </div>
-          </details>
-          <details name="servicos">
-            <summary><small>03</small>Facilitar o primeiro contato</summary>
-            <div>
-              <p>
-                O cliente escolhe um assunto e explica o que precisa. Na Beleza Leal, dá até para pedir
-                orientação quando ainda não se sabe qual serviço procurar.
-              </p>
-              <a class="texto" href="beleza-leal/#triagem">Conhecer o atendimento da clínica ↗</a>
-            </div>
-          </details>
-          <details name="servicos">
-            <summary><small>04</small>Ajudar a escolher um horário</summary>
-            <div>
-              <p>
-                Uma agenda permite comparar dias, horários e atividades antes de conversar com a equipe. A
-                confirmação continua com quem atende.
-              </p>
-              <a class="texto" href="portfolio/compasso/">Escolher aulas no Compasso ↗</a>
-            </div>
-          </details>
-          <details name="servicos">
-            <summary><small>05</small>Calcular orçamentos</summary>
-            <div>
-              <p>
-                Transformamos as regras de preço em um cálculo que o cliente pode ajustar. Na gráfica Dobra,
-                mudar a tiragem mostra o efeito no total e no preço por impresso.
-              </p>
-              <a class="texto" href="portfolio/dobra/">Calcular uma tiragem ↗</a>
-            </div>
-          </details>
-        </div>
-      </section>
-      <section class="shell bloco estudio" id="estudio">
-        <div>
-          <p class="chapeu"><i></i>O estúdio</p>
-          <h2>Feito em<br /><em>Bom Jesus.</em></h2>
+          <p class="chapeu"><i></i>Privacidade e LGPD</p>
+          <h2>Seus dados,<br /><em>suas escolhas.</em></h2>
         </div>
         <div>
-          <p>A Domo é um estúdio de software de Bom Jesus do Itabapoana, no Noroeste Fluminense.</p>
           <p>
-            Na primeira conversa, a gente pede um exemplo. Pode ser um orçamento que demora a sair ou um
-            pedido que chega pela metade. É desse caso que nasce a primeira versão do site.
+            A simulação de gestão guarda os pedidos neste navegador. Você pode apagá-los no painel. Para
+            consultar ou corrigir seus dados, pedir a exclusão ou interromper contatos comerciais, fale com a
+            Domo.
           </p>
-          <p>Você testa no celular, aponta o que falta e acompanha os ajustes até a publicação.</p>
+          <div class="acoes">
+            <a class="texto" href="juridico/">Como tratamos os dados ↗</a
+            ><a class="texto" href="juridico/#direitos">Exercer meus direitos ↗</a>
+          </div>
         </div>
       </section>
       <section class="contato" id="contato">
         <div class="shell">
           <div>
-            <p class="chapeu">Fale com a Domo</p>
-            <h2>Qual pergunta você<br />responde <em>todo dia?</em></h2>
+            <p class="chapeu">Contato</p>
+            <h2>Qual parte do trabalho <em>trava o resto?</em></h2>
           </div>
           <div>
-            <p>
-              Pode começar por aí. Conte o que seus clientes perguntam e como você responde. A gente pensa
-              junto no que o site pode resolver.
-            </p>
+            <p>Pode mandar um áudio. Conte o que acontece hoje e onde sua equipe perde tempo.</p>
             <a class="botao" href="https://wa.me/5522997028553"
-              >Conversar no WhatsApp
+              >Falar com a Domo
               <svg
-                viewBox="0 0 24 24"
                 width="21"
                 height="21"
+                viewBox="0 0 24 24"
                 fill="none"
                 stroke="currentColor"
                 stroke-width="1.7"
@@ -383,11 +392,20 @@
         </div>
       </section>
     </main>
-    <footer class="shell">
-      <a class="marca" href="./" aria-label="Domo, início"
-        ><img src="assets/estudio/d.svg" width="42" height="40" alt="" />domo</a
-      ><span>Bom Jesus do Itabapoana, RJ</span><a href="juridico/">Privacidade e termos</a
-      ><a href="#topo">Voltar ao topo ↑</a>
+    <footer class="shell empresa">
+      <div>
+        <a class="marca" href="./" aria-label="Domo, página inicial"
+          ><img alt="" width="45" height="42" src="assets/estudio/d.svg" />domo</a
+        ><small>CNPJ 61.036.407/0001-63</small>
+      </div>
+      <address>
+        Rua Vinte e Nove de Setembro, 84 &mdash; Centro<br />Bom Jesus do Itabapoana, RJ<br />CEP 28360-000 ·
+        Brasil
+      </address>
+      <div>
+        <a href="juridico/">Privacidade e LGPD ↗</a><a href="juridico/#direitos">Exercer meus direitos</a
+        ><a href="juridico/#nao-contato">Parar contatos comerciais</a>
+      </div>
     </footer>
   </body>
 </html>
