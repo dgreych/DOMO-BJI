@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Ramalhete — Flores por encomenda</title>
+    <meta name="description" content="Escolha flores, formato e um bilhete para acompanhar a entrega." />
+    <meta name="robots" content="noindex,follow" />
+    <link rel="canonical" href="https://dgreych.github.io/DOMO-BJI/portfolio/ramalhete/" />
+    <meta property="og:image" content="https://dgreych.github.io/DOMO-BJI/assets/estudio/fotos/flores.webp" />
+    <meta property="og:title" content="Ramalhete — Flores por encomenda" />
+    <link rel="stylesheet" href="../../assets/estudio/projetos.css" />
+    <script defer src="../../assets/estudio/comum.js"></script>
+    <script defer src="site.js"></script>
+  </head>
+  <body class="ramalhete">
+    <header>
+      <a class="logo" href="#inicio">✿ Ramalhete</a>
+      <nav>
+        <a href="#escolha">Montar um buquê ↓</a>
+        <a href="../#ramalhete">Portfólio ↗</a>
+      </nav>
+    </header>
+    <main id="inicio">
+      <section class="flor">
+        <img src="../../assets/estudio/fotos/flores.webp" alt="Girassóis amarelos entre folhagens" />
+        <div>
+          <small>Flores da estação</small>
+          <h1>
+            Um jeito de dizer
+            <em>lembrei de você.</em>
+          </h1>
+          <p>Escolha as flores, o tamanho e as palavras. A gente cuida do laço.</p>
+          <a href="#escolha" class="acao">Escolher flores ↓</a>
+        </div>
+      </section>
+      <section class="colunas" id="escolha">
+        <div>
+          <h2>Monte o arranjo</h2>
+          <label>
+            Paleta
+            <select id="flores">
+              <option value="0">Girassóis e folhagens</option>
+              <option value="1">Rosas e flores do campo</option>
+            </select>
+          </label>
+          <label>
+            Tamanho
+            <select id="porte">
+              <option value="1">Um mimo · 5 hastes</option>
+              <option value="2">Um abraço · 10 hastes</option>
+              <option value="3">Uma festa · 15 hastes</option>
+            </select>
+          </label>
+          <label>
+            Seu cartão
+            <textarea rows="3" maxlength="150" placeholder="Hoje eu queria te dizer…" id="bilhete"></textarea>
+          </label>
+        </div>
+        <div class="cartao">
+          <img src="../../assets/estudio/fotos/rosas.webp" alt="Flores para o buquê escolhido" />
+          <output role="status" id="resultado" aria-live="polite"></output>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <a href="../#ramalhete">← Portfólio da Domo</a>
+      <span>Ramalhete &nbsp; / &nbsp; Flores por encomenda</span>
+      <a href="#inicio">Início ↑</a>
+    </footer>
+  </body>
+</html>

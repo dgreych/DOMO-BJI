@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Sereno — Cafés especiais</title>
+    <meta name="description" content="Escolha um método, pese o café e acompanhe a extração no relógio." />
+    <meta name="robots" content="noindex,follow" />
+    <link rel="canonical" href="https://dgreych.github.io/DOMO-BJI/portfolio/sereno/" />
+    <meta property="og:image" content="https://dgreych.github.io/DOMO-BJI/assets/estudio/fotos/coado.webp" />
+    <meta property="og:title" content="Sereno — Cafés especiais" />
+    <link rel="stylesheet" href="../../assets/estudio/projetos.css" />
+    <script defer src="../../assets/estudio/comum.js"></script>
+    <script defer src="site.js"></script>
+  </head>
+  <body class="sereno">
+    <header>
+      <a class="logo" href="#inicio">SERENO</a>
+      <nav>
+        <a href="#escolha">Guia de preparo ↓</a>
+        <a href="../#sereno">Portfólio ↗</a>
+      </nav>
+    </header>
+    <main id="inicio">
+      <section class="cafe">
+        <img src="../../assets/estudio/fotos/coado.webp" alt="Café sendo preparado no filtro de papel" />
+        <h1>
+          Café de origem.
+          <br />
+          <em>Ritual de casa.</em>
+        </h1>
+      </section>
+      <section id="escolha" class="colunas">
+        <div>
+          <small>Bancada de preparo</small>
+          <h2>A sua medida.</h2>
+          <label>
+            Método
+            <select id="metodo">
+              <option value="0">Filtro V60</option>
+              <option value="1">Prensa francesa</option>
+              <option value="2">Filtro de pano</option>
+            </select>
+          </label>
+          <label>
+            Quantidade de café em gramas
+            <input type="number" min="5" max="100" value="15" id="gramas" />
+          </label>
+          <output role="status" id="resultado" aria-live="polite"></output>
+        </div>
+        <aside>
+          <small>Tempo de extração</small>
+          <div id="tempo" role="timer">03:00</div>
+          <button class="acao" id="iniciar">Iniciar</button>
+          <button id="reiniciar">Zerar</button>
+          <p id="passo" aria-live="polite"></p>
+        </aside>
+      </section>
+      <section class="faixa">
+        <img src="../../assets/estudio/fotos/grao.webp" alt="Detalhe dos grãos depois da torra" />
+        <div>
+          <h2>Ajuste fino.</h2>
+          <p>
+            Se a bebida ficou amarga, experimente uma moagem mais grossa. Para um café mais encorpado, use um
+            pouco menos de água na próxima vez.
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <a href="../#sereno">← Portfólio da Domo</a>
+      <span>Sereno &nbsp; / &nbsp; Cafés especiais</span>
+      <a href="#inicio">Início ↑</a>
+    </footer>
+  </body>
+</html>

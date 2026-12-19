@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Dobra — Gráfica independente</title>
+    <meta
+      name="description"
+      content="Teste papéis e acabamentos e calcule o custo por exemplar de uma tiragem."
+    />
+    <meta name="robots" content="noindex,follow" />
+    <link rel="canonical" href="https://dgreych.github.io/DOMO-BJI/portfolio/dobra/" />
+    <meta property="og:image" content="https://dgreych.github.io/DOMO-BJI/assets/estudio/cartaz.svg" />
+    <meta property="og:title" content="Dobra — Gráfica independente" />
+    <link rel="stylesheet" href="../../assets/estudio/projetos.css" />
+    <script defer src="../../assets/estudio/comum.js"></script>
+    <script defer src="site.js"></script>
+  </head>
+  <body class="dobra">
+    <header>
+      <a class="logo" href="#inicio">DOBRA ✳</a>
+      <nav>
+        <a href="#escolha">Calcular tiragem ↓</a>
+        <a href="../#dobra">Portfólio ↗</a>
+      </nav>
+    </header>
+    <main id="inicio">
+      <section class="grafica">
+        <div>
+          <small>Oficina gráfica / Impresso 01</small>
+          <h1>
+            Papel,
+            <br />
+            tinta e
+            <br />
+            <em>ideia.</em>
+          </h1>
+        </div>
+        <img src="../../assets/estudio/cartaz.svg" alt="Cartaz tipográfico em laranja e preto da Dobra" />
+      </section>
+      <section class="colunas" id="escolha">
+        <div>
+          <h2>Seu impresso</h2>
+          <label>
+            01 / Formato
+            <select id="formato">
+              <option value="1">Postal A6 · 105 × 148 mm</option>
+              <option value="2">Panfleto A5 · 148 × 210 mm</option>
+              <option value="4">Cartaz A4 · 210 × 297 mm</option>
+            </select>
+          </label>
+          <label>
+            02 / Papel
+            <select id="papel">
+              <option value="0.55">Offset 180 g</option>
+              <option value="0.75">Reciclado 240 g</option>
+              <option value="1">Couchê fosco 300 g</option>
+            </select>
+          </label>
+          <label>
+            03 / Tiragem
+            <select id="tiragem">
+              <option value="50">50 unidades</option>
+              <option value="100">100 unidades</option>
+              <option value="250">250 unidades</option>
+              <option value="500">500 unidades</option>
+              <option value="1000">1000 unidades</option>
+            </select>
+          </label>
+          <label class="check">
+            <input type="checkbox" id="verso" />
+            Imprimir também no verso
+          </label>
+        </div>
+        <aside>
+          <small>Custo estimado</small>
+          <output role="status" id="resultado" aria-live="polite"></output>
+          <p>
+            Inclui R$ 35 de preparação. A partir de 500 impressos, o custo de impressão por unidade cai 15%.
+          </p>
+        </aside>
+      </section>
+      <section class="guia">
+        <h2>Antes de imprimir</h2>
+        <details>
+          <summary>Como preparar o arquivo?</summary>
+          <p>
+            Exporte em PDF, no tamanho final, com 3 mm de sangria. Deixe textos e marcas a pelo menos 5 mm da
+            borda.
+          </p>
+        </details>
+        <details>
+          <summary>Qual papel escolher?</summary>
+          <p>
+            O offset aceita escrita à mão. O reciclado destaca a textura. O couchê fosco dá mais definição a
+            imagens e fotografias.
+          </p>
+        </details>
+      </section>
+    </main>
+    <footer>
+      <a href="../#dobra">← Portfólio da Domo</a>
+      <span>Dobra &nbsp; / &nbsp; Gráfica independente</span>
+      <a href="#inicio">Início ↑</a>
+    </footer>
+  </body>
+</html>

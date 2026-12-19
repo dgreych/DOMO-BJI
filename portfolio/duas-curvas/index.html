@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Duas Curvas — Oficina de bicicletas</title>
+    <meta
+      name="description"
+      content="Do barulho na corrente à ordem de serviço. Descreva o que a bicicleta está pedindo."
+    />
+    <meta name="robots" content="noindex,follow" />
+    <link rel="canonical" href="https://dgreych.github.io/DOMO-BJI/portfolio/duas-curvas/" />
+    <meta property="og:image" content="https://dgreych.github.io/DOMO-BJI/assets/estudio/fotos/bike.webp" />
+    <meta property="og:title" content="Duas Curvas — Oficina de bicicletas" />
+    <link rel="stylesheet" href="../../assets/estudio/projetos.css" />
+    <script defer src="../../assets/estudio/comum.js"></script>
+    <script defer src="site.js"></script>
+  </head>
+  <body class="duas-curvas">
+    <header>
+      <a class="logo" href="#inicio">// DUAS CURVAS</a>
+      <nav>
+        <a href="#escolha">Ficha de revisão ↓</a>
+        <a href="../#duas-curvas">Portfólio ↗</a>
+      </nav>
+    </header>
+    <main id="inicio">
+      <section class="bike">
+        <div>
+          <small>Oficina independente de bicicletas</small>
+          <h1>
+            De volta
+            <br />
+            <em>à rua.</em>
+          </h1>
+          <a class="acao" href="#escolha">Preparar revisão ↓</a>
+        </div>
+        <img src="../../assets/estudio/fotos/bike.webp" alt="Bicicleta de estrada de quadro branco" />
+      </section>
+      <section class="colunas" id="escolha">
+        <div>
+          <small>01 / O que você percebeu?</small>
+          <h2>Conta como foi o pedal.</h2>
+          <label class="check">
+            <input type="checkbox" value="freio" />
+            O freio está fazendo barulho
+          </label>
+          <label class="check">
+            <input type="checkbox" value="marcha" />
+            A marcha escapa
+          </label>
+          <label class="check">
+            <input type="checkbox" value="roda" />
+            A roda está oscilando
+          </label>
+          <label class="check">
+            <input type="checkbox" value="rotina" />
+            Chegou a hora da revisão geral
+          </label>
+        </div>
+        <aside>
+          <small>02 / Para a oficina</small>
+          <label>
+            Tipo de bicicleta
+            <select id="tipo">
+              <option value="Urbana">Urbana</option>
+              <option value="MTB">Mountain bike</option>
+              <option value="Estrada">Estrada</option>
+            </select>
+          </label>
+          <output role="status" id="resultado" aria-live="polite"></output>
+          <p>Leve a ficha à oficina para avaliação presencial.</p>
+        </aside>
+      </section>
+      <section class="faixa">
+        <img src="../../assets/estudio/fotos/quadro.webp" alt="Detalhes de uma bicicleta preta" />
+        <h2>
+          Da corrente
+          <br />
+          ao cubo.
+        </h2>
+      </section>
+    </main>
+    <footer>
+      <a href="../#duas-curvas">← Portfólio da Domo</a>
+      <span>Duas Curvas &nbsp; / &nbsp; Oficina de bicicletas</span>
+      <a href="#inicio">Início ↑</a>
+    </footer>
+  </body>
+</html>

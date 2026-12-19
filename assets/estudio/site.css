@@ -1,0 +1,795 @@
+@import "fontes.css";
+:root {
+  --papel: #f8f7ef;
+  --tinta: #202120;
+  --azul: #213dd2;
+  --fio: #cccac0;
+  --cinza: #555650;
+  --livro: Livro, Georgia, serif;
+  color: var(--tinta);
+  background: var(--papel);
+  font:
+    16px/1.5 Sans,
+    Arial,
+    sans-serif;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 1.5rem;
+}
+body,
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+button,
+summary {
+  cursor: pointer;
+}
+button {
+  font: inherit;
+  color: inherit;
+  border: 0;
+  background: none;
+}
+a,
+button {
+  transition:
+    color 0.2s,
+    background 0.2s;
+}
+a:hover,
+summary:hover,
+nav [aria-current] {
+  color: var(--azul);
+}
+img {
+  max-width: 100%;
+  display: block;
+  height: auto;
+}
+[hidden] {
+  display: none !important;
+}
+:focus-visible {
+  outline: 3px solid #cf642a;
+  outline-offset: 5px;
+}
+.pular {
+  position: absolute;
+  left: 4%;
+  background: white;
+  padding: 1rem;
+  z-index: 4;
+  transform: translateY(-140%);
+}
+.pular:focus {
+  transform: none;
+}
+.shell {
+  width: min(89%, 1380px);
+  margin: auto;
+}
+.topo,
+.marca,
+nav,
+.botao,
+footer,
+.titulo,
+.linha,
+.nome,
+.legenda,
+.barra,
+.filtros,
+.chapeu {
+  display: flex;
+  align-items: center;
+}
+.topo,
+footer,
+.titulo,
+.nome,
+.barra {
+  justify-content: space-between;
+}
+.topo {
+  height: 96px;
+  border-bottom: 1px solid var(--fio);
+}
+.marca {
+  font:
+    700 2.55rem/1 Bloco,
+    Arial,
+    sans-serif;
+  letter-spacing: -0.09em;
+  gap: 8px;
+  align-items: center;
+  color: var(--azul);
+  padding-right: 0.12em;
+}
+.marca img {
+  width: 1.04em;
+}
+.marca:hover {
+  color: #12278a;
+}
+nav {
+  gap: clamp(25px, 3.7vw, 62px);
+}
+nav a {
+  padding: 12px 0;
+  font-size: 16px;
+}
+.botao {
+  display: inline-flex;
+  gap: 23px;
+  background: var(--azul);
+  color: white;
+  font-weight: 700;
+  padding: 14px 21px;
+  border-radius: 30px;
+  font-size: 15px;
+}
+.botao:hover {
+  background: #142990;
+  color: white;
+}
+.botao svg {
+  width: 19px;
+}
+.hero {
+  display: grid;
+  grid-template-columns: 46fr 54fr;
+  align-items: center;
+  gap: 2.3%;
+  padding: clamp(42px, 5vw, 85px) 0 clamp(56px, 6vw, 100px);
+}
+.chapeu,
+.legenda small,
+.setor,
+.barra > span {
+  font:
+    700 0.74rem/1.4 Sans,
+    Arial,
+    sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+}
+.chapeu {
+  gap: 11px;
+  color: var(--azul);
+}
+.chapeu i {
+  display: block;
+  background: var(--azul);
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+h1,
+h2 {
+  font: 400 clamp(3rem, 5.6vw, 5.45rem) / 1.04 var(--livro);
+  letter-spacing: -0.062em;
+}
+em {
+  color: var(--azul);
+  font-weight: 400;
+}
+.hero h1 {
+  letter-spacing: -0.054em;
+  word-spacing: 0.045em;
+  margin: 30px 0 24px;
+}
+.chamada p,
+.estudio p,
+.contato p {
+  font-size: clamp(18px, 1.48vw, 22px);
+  max-width: 23em;
+  line-height: 1.48;
+  letter-spacing: -0.018em;
+  color: var(--cinza);
+}
+.linha {
+  width: fit-content;
+  gap: 23px;
+  color: var(--azul);
+  font-weight: 700;
+  border-bottom: 1.5px solid;
+  padding: 6px 0;
+  font-size: 1rem;
+}
+.linha span,
+.trocas button {
+  font:
+    normal 24px/1 Arial,
+    sans-serif;
+}
+.linha:hover {
+  color: var(--tinta);
+}
+.chamada .linha {
+  margin-top: 32px;
+}
+.destaques {
+  position: relative;
+  min-width: 0;
+}
+.slide {
+  display: block;
+}
+.capa {
+  width: 100%;
+  aspect-ratio: 1.32;
+  object-fit: cover;
+  background: #e1dfd5;
+}
+.slide[href*="predador"] .capa {
+  object-fit: contain;
+  background: #0c0c0d;
+}
+.legenda {
+  height: 64px;
+  gap: 14px;
+  padding-right: 98px;
+  font-size: 17px;
+  letter-spacing: -0.02em;
+  font-weight: bold;
+}
+.legenda small {
+  color: var(--azul);
+  letter-spacing: 0.04em;
+}
+.legenda span {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--cinza);
+}
+.legenda svg {
+  width: 17px;
+  flex-shrink: 0;
+}
+.trocas {
+  display: flex;
+  gap: 6px;
+  position: absolute;
+  bottom: 10px;
+  right: 0;
+}
+.trocas button {
+  border: 1px solid var(--fio);
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+}
+.trocas button:hover,
+.filtros [aria-pressed="true"] {
+  background: var(--azul);
+  color: white;
+  border-color: var(--azul);
+}
+.bloco {
+  border-top: 1px solid var(--fio);
+  padding: clamp(60px, 6.1vw, 96px) 0;
+}
+.titulo {
+  margin-bottom: clamp(30px, 3vw, 58px);
+}
+h2 {
+  font-size: clamp(2.6rem, 4.65vw, 4.7rem);
+}
+.grade {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(40px, 5.2vw, 88px) 3.2%;
+}
+.projeto > a {
+  display: block;
+}
+.imagem {
+  overflow: hidden;
+  position: relative;
+  aspect-ratio: 1.78;
+  background: #e5e1d8;
+}
+.imagem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+.projeto:hover img {
+  transform: scale(1.035);
+}
+.nome {
+  margin: 19px 0 8px;
+}
+.nome svg {
+  color: var(--azul);
+  width: 27px;
+  height: 27px;
+}
+.nome h3 {
+  font: 400 clamp(1.8rem, 2.4vw, 2.5rem) / 1.1 var(--livro);
+  letter-spacing: -0.05em;
+}
+.setor {
+  font-size: 0.68rem;
+  color: var(--azul);
+  letter-spacing: 0.095em;
+}
+.setor span {
+  margin: 0 5px;
+}
+.resumo {
+  font-size: 1.05rem;
+  color: var(--cinza);
+  max-width: 45ch;
+  margin-top: 15px;
+}
+.placa {
+  position: absolute;
+  inset: 0;
+  background: #100a0930;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  color: #fff;
+  font: 4.8vw var(--livro);
+  letter-spacing: -0.06em;
+}
+.placa.bike,
+.placa.yoga {
+  font:
+    700 italic clamp(2rem, 5vw, 5.5rem) / 1 Estreita,
+    sans-serif;
+  text-transform: uppercase;
+  color: #e6ff44;
+}
+.placa.yoga {
+  color: #ffebe2;
+  text-transform: lowercase;
+  font:
+    700 5vw Bloco,
+    sans-serif;
+}
+.placa.flores,
+.placa.mesa {
+  font-style: italic;
+  background: #2700144d;
+}
+.placa.cabana {
+  font: 400 3vw var(--livro);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.placa.sala {
+  font:
+    700 5.3vw Bloco,
+    Arial,
+    sans-serif;
+  letter-spacing: -0.09em;
+}
+.placa.coado {
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-size: 3.6vw;
+}
+.mais {
+  text-align: center;
+  margin-top: 56px;
+}
+.servicos,
+.estudio,
+.contato .shell {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  gap: 5%;
+}
+.servicos h2,
+.contato h2 {
+  margin-top: 30px;
+}
+details {
+  border-bottom: 1px solid var(--fio);
+  padding: 18px 0;
+}
+details:first-child {
+  padding-top: 0;
+}
+summary {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  font-size: clamp(1.25rem, 2.1vw, 2rem);
+  letter-spacing: -0.035em;
+  line-height: 1.25;
+  min-height: 44px;
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+summary small {
+  font:
+    bold 13px Sans,
+    sans-serif;
+  color: var(--azul);
+}
+summary:after {
+  content: "+";
+  color: var(--azul);
+  margin-left: auto;
+}
+details[open] summary:after {
+  content: "−";
+}
+details p,
+details a {
+  margin: 15px 0 10px 37px;
+  font-size: 17px;
+  max-width: 50ch;
+}
+details p {
+  color: var(--cinza);
+}
+details a {
+  display: inline-block;
+  color: var(--azul);
+  border-bottom: 1px solid;
+}
+.estudio .chapeu {
+  align-self: start;
+  margin-top: 10px;
+}
+.estudio p {
+  margin-top: 22px;
+  max-width: 54ch;
+}
+.estudio h2 {
+  font-size: clamp(2.1rem, 3.6vw, 3.7rem);
+}
+.contato {
+  background: var(--azul);
+  color: var(--papel);
+}
+.contato .shell {
+  align-items: end;
+  padding: clamp(68px, 7vw, 132px) 0;
+  grid-template-columns: 1.4fr 1fr;
+}
+.contato .chapeu,
+.contato p,
+.contato em {
+  color: inherit;
+}
+.contato .botao {
+  color: var(--azul);
+  background: var(--papel);
+  margin-top: 30px;
+}
+.contato .botao:hover {
+  background: #fff;
+  color: var(--tinta);
+}
+footer {
+  gap: 20px;
+  padding: 36px 0;
+  font-size: 14px;
+}
+footer .marca {
+  font-size: 2rem;
+}
+.catalogo {
+  padding: 65px 0 85px;
+}
+.catalogo h1 {
+  font-size: clamp(4.25rem, 9vw, 9rem);
+  margin: 18px 0 38px;
+}
+.barra {
+  border-block: 1px solid var(--fio);
+  padding: 18px 0;
+  margin-bottom: 45px;
+  gap: 20px;
+}
+.filtros {
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.filtros button {
+  padding: 10px 18px;
+  border-radius: 26px;
+  border: 1px solid var(--fio);
+  font-size: 15px;
+  min-height: 44px;
+}
+.filtros button:hover {
+  border-color: var(--azul);
+}
+.nota {
+  margin-top: 65px;
+  font-size: 15px;
+  max-width: 61ch;
+  color: var(--cinza);
+}
+@media (max-width: 1110px) {
+  .legenda span {
+    display: none;
+  }
+  .hero {
+    gap: 3%;
+  }
+  .capa {
+    aspect-ratio: 1.13;
+  }
+  .chamada p {
+    max-width: 90%;
+  }
+  .hero h1 {
+    font-size: 5.5vw;
+  }
+  .legenda {
+    font-size: 16px;
+    gap: 9px;
+  }
+}
+@media (max-width: 840px) {
+  .shell {
+    width: 90%;
+  }
+  .topo {
+    height: 82px;
+  }
+  .marca {
+    font-size: 2.15rem;
+  }
+  .botao {
+    font-size: 14px;
+    gap: 10px;
+    padding: 12px 15px;
+  }
+  nav {
+    gap: 20px;
+  }
+  nav a {
+    font-size: 15px;
+  }
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 38px;
+    padding: 54px 0 35px;
+  }
+  .hero h1 {
+    font-size: clamp(3.25rem, 10.5vw, 5.5rem);
+    margin: 22px 0;
+  }
+  .chamada p {
+    max-width: 26em;
+  }
+  .chamada .linha {
+    margin-top: 18px;
+  }
+  .capa {
+    aspect-ratio: 1.6;
+  }
+  .legenda span {
+    display: block;
+  }
+  .servicos,
+  .estudio,
+  .contato .shell {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .servicos br {
+    display: none;
+  }
+  .servicos br:after {
+    content: " ";
+  }
+  .servicos em {
+    margin-left: 0.18em;
+  }
+  .estudio .chapeu {
+    margin: 0;
+  }
+  .contato h2 {
+    margin-top: 15px;
+  }
+  .contato p {
+    max-width: 40ch;
+  }
+  footer,
+  .barra {
+    flex-wrap: wrap;
+  }
+  .placa {
+    font-size: 5vw;
+  }
+  .titulo {
+    align-items: start;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .linha {
+    font-size: 15px;
+  }
+}
+@media (max-width: 640px) {
+  .shell {
+    width: 89.5%;
+  }
+  .topo {
+    height: auto;
+    flex-wrap: wrap;
+    padding: 17px 0 2px;
+  }
+  .marca {
+    font-size: 2rem;
+  }
+  nav {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    margin-top: 8px;
+  }
+  nav a {
+    font-size: 14px;
+    min-height: 44px;
+  }
+  .botao {
+    font-size: 13px;
+    padding: 11px 14px;
+  }
+  .topo .botao {
+    gap: 7px;
+  }
+  .topo svg {
+    width: 15px;
+  }
+  .hero {
+    padding: 38px 0 24px;
+    gap: 28px;
+  }
+  .hero h1 {
+    font-size: 12.1vw;
+    margin: 18px 0;
+  }
+  .chamada p {
+    font-size: 17px;
+    max-width: 95%;
+  }
+  .chapeu {
+    font-size: 10px;
+  }
+  .legenda span {
+    display: none;
+  }
+  .legenda {
+    font-size: 15px;
+    padding-right: 95px;
+    gap: 7px;
+  }
+  .legenda small {
+    font-size: 10px;
+  }
+  .legenda svg {
+    width: 14px;
+  }
+  .trocas {
+    gap: 3px;
+  }
+  .capa {
+    aspect-ratio: 1.4;
+  }
+  .bloco {
+    padding: 42px 0;
+  }
+  .titulo {
+    gap: 12px;
+    margin-bottom: 27px;
+  }
+  h2 {
+    font-size: 10vw;
+  }
+  .grade {
+    grid-template-columns: 1fr;
+  }
+  .imagem {
+    aspect-ratio: 1.77;
+  }
+  .nome {
+    margin-top: 16px;
+  }
+  .resumo {
+    font-size: 16px;
+    margin-top: 11px;
+  }
+  .placa,
+  .placa.sala,
+  .placa.yoga,
+  .placa.bike {
+    font-size: 10vw;
+  }
+  .placa.cabana,
+  .placa.coado {
+    font-size: 7vw;
+  }
+  .mais {
+    margin-top: 36px;
+  }
+  .barra {
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+  .filtros button {
+    padding: 8px 13px;
+    font-size: 14px;
+  }
+  .barra > span {
+    font-size: 10px;
+  }
+  .catalogo {
+    padding: 38px 0 48px;
+  }
+  .catalogo h1 {
+    margin: 13px 0 22px;
+  }
+  .nota {
+    margin-top: 40px;
+  }
+  .contato .shell {
+    padding: 48px 0;
+  }
+  .contato .botao {
+    font-size: 15px;
+  }
+  footer {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 20px 10px;
+    font-size: 13px;
+  }
+  footer span {
+    text-align: right;
+    max-width: 145px;
+    justify-self: end;
+  }
+  footer a:last-child {
+    text-align: right;
+  }
+  .servicos h2 {
+    margin-top: 16px;
+  }
+}
+@media (max-width: 360px) {
+  .legenda svg {
+    display: none;
+  }
+  .legenda {
+    font-size: 14px;
+    gap: 5px;
+  }
+  .topo .botao {
+    padding: 11px;
+  }
+  .marca {
+    font-size: 1.85rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}

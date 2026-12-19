@@ -1,52 +1,78 @@
-import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
-import test from 'node:test';
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync, existsSync } from "node:fs";
+import { join } from "node:path";
 
-const root = new URL('../', import.meta.url);
-const html = await readFile(new URL('index.html', root), 'utf8');
-const css = await readFile(new URL('assets/site.css', root), 'utf8');
-const js = await readFile(new URL('assets/site.js', root), 'utf8');
+const read = (path) => readFileSync(path, "utf8");
+const home = read("index.html");
+const sites = [
+  "vao-27",
+  "sereno",
+  "sete-fornadas",
+  "duas-curvas",
+  "pedra-clara",
+  "mesa-onze",
+  "dobra",
+  "ramalhete",
+  "entrelinhas",
+  "compasso",
+];
 
-test('homepage v2 presents the operating-outcome proposition', () => {
-  assert.match(html, /Do improviso ao fluxo/);
-  assert.match(html, /Escolha o que precisa[\s\S]{0,30}funcionar melhor/);
-  assert.match(html, /Exemplo conceitual/);
-  assert.doesNotMatch(html, /Pendências[\s\S]{0,80}>08</);
-  assert.doesNotMatch(html, /Atendimentos[\s\S]{0,80}>14</);
+test("Predador Lab abre na Domo e mantém desafios, estilos e progresso", () => {
+  assert.match(home, /href="portfolio\/predador-lab\/"/);
+  const lab = read("portfolio/predador-lab/index.html");
+  assert.match(lab, /Operação Python/);
+  assert.match(lab, /href="\.\.\/(?:#predador-lab)?"/);
+  for (const file of [
+    "questions.js",
+    "app.js",
+    "style.css",
+    "assets/hero.webp",
+    "assets/avatar.webp",
+    "assets/icon.svg",
+  ]) {
+    assert.ok(existsSync(join("portfolio/predador-lab", file)), file);
+  }
+  assert.match(read("portfolio/predador-lab/app.js"), /localStorage/);
 });
-
-test('six commercial journeys have stable proof anchors', () => {
-  for (const id of ['agenda', 'orcamento', 'briefing', 'portfolio', 'triagem', 'automacao']) {
-    assert.match(html, new RegExp(`id=["']${id}["']`));
-    assert.match(html, new RegExp(`data-flow=["']${id}["']`));
+test("dez sites autorais funcionam por URL própria, cada um com sua interação", () => {
+  const index = read("portfolio/index.html");
+  for (const id of sites) {
+    assert.ok(index.includes('href="' + id + '/"'), id);
+    const page = read("portfolio/" + id + "/index.html");
+    assert.match(page, /<h1[ >]/);
+    assert.match(page, /<(?:button|input|select)[ >]/);
+    assert.match(page, /href="\.\.\/#/);
+    assert.doesNotMatch(page, /wa\.me|<form[^>]+action="https?:/i);
+    assert.ok(read("sitemap.xml").includes("/portfolio/" + id + "/"));
   }
 });
-
-test('interactive operating canvas is accessible and progressive', () => {
-  assert.match(html, /role="tablist"/);
-  assert.match(html, /aria-live="polite"/);
-  assert.match(html, /data-canvas-title/);
-  assert.match(js, /flowData/);
-  assert.match(js, /aria-selected/);
-  assert.match(js, /history\.replaceState/);
+test("a vitrine mantém os canais atuais e o acesso às soluções comerciais", () => {
+  assert.match(home, /https:\/\/wa\.me\/5522997028553/);
+  for (const id of ["trabalhos", "contato", "entregas"]) assert.ok(home.includes('id="' + id + '"'));
+  for (const label of ["agenda", "orçamento", "catálogo", "briefing"])
+    assert.ok(home.toLowerCase().includes(label), label);
 });
-
-test('commercial calls to action use the verified WhatsApp channel', () => {
-  assert.match(html, /https:\/\/wa\.me\/5522999686677/);
-  assert.match(js, /5522999686677/);
-  assert.match(js, /Quero explicar como funciona hoje/);
-});
-
-test('metadata and motion safeguards are present', () => {
-  assert.match(html, /domo-social-card-v2\.svg/);
-  assert.match(html, /application\/ld\+json/);
+test("acessibilidade, imagem de compartilhamento e dados estruturados", () => {
+  const css = read("assets/estudio/site.css");
+  assert.match(home, /application\/ld\+json/);
+  assert.match(home, /property="og:image" content="https:\/\/[^"]+\.jpg"/);
+  assert.match(home, /aria-live="polite"/);
   assert.match(css, /prefers-reduced-motion:\s*reduce/);
-  assert.match(css, /focus-visible/);
+  assert.match(css, /:focus-visible/);
 });
-
-test('commercial denylist identities never appear on the homepage', () => {
-  for (const forbidden of ['vidraçaria lopes', 'oficina do paple', 'vet center']) {
-    assert.equal(html.toLowerCase().includes(forbidden), false);
-    assert.equal(js.toLowerCase().includes(forbidden), false);
+test("superfícies da Domo não promovem comunidades, marcas alheias ou contatos restritos", () => {
+  for (const file of [
+    "index.html",
+    "404.html",
+    "sitemap.xml",
+    "portfolio/index.html",
+    "juridico/index.html",
+  ]) {
+    assert.doesNotMatch(
+      read(file),
+      /shogun|bunnyfy|uga-ugas|dimeo|os[ií]ris|vidraçaria lopes|oficina do paple|vet center/i,
+      file,
+    );
   }
 });

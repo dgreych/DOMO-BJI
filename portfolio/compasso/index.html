@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Compasso — Estúdio de movimento</title>
+    <meta
+      name="description"
+      content="Encontre uma turma de acordo com o seu ritmo e monte sua semana de aulas."
+    />
+    <meta name="robots" content="noindex,follow" />
+    <link rel="canonical" href="https://dgreych.github.io/DOMO-BJI/portfolio/compasso/" />
+    <meta property="og:image" content="https://dgreych.github.io/DOMO-BJI/assets/estudio/fotos/yoga.webp" />
+    <meta property="og:title" content="Compasso — Estúdio de movimento" />
+    <link rel="stylesheet" href="../../assets/estudio/projetos.css" />
+    <script defer src="../../assets/estudio/comum.js"></script>
+    <script defer src="site.js"></script>
+  </head>
+  <body class="compasso">
+    <header>
+      <a class="logo" href="#inicio">compasso ✷</a>
+      <nav>
+        <a href="#escolha">Horários ↓</a>
+        <a href="../#compasso">Portfólio ↗</a>
+      </nav>
+    </header>
+    <main id="inicio">
+      <section class="movimento">
+        <div>
+          <small>Estúdio de movimento</small>
+          <h1>
+            No seu
+            <em>tempo.</em>
+            <br />
+            No seu
+            <em>corpo.</em>
+          </h1>
+          <p>
+            Yoga, mobilidade e pilates solo em turmas pequenas. Cinquenta minutos para se mexer e respirar.
+          </p>
+          <a class="acao" href="#escolha">Montar minha semana ↓</a>
+        </div>
+        <img
+          src="../../assets/estudio/fotos/yoga.webp"
+          alt="Pessoa sentada em posição de concentração no estúdio"
+        />
+      </section>
+      <section id="escolha" class="colunas">
+        <div>
+          <h2>Grade semanal</h2>
+          <label>
+            Quando você pode vir?
+            <select id="periodo">
+              <option value="todos">Todos os horários</option>
+              <option value="manha">Pela manhã</option>
+              <option value="tarde">À tarde e à noite</option>
+            </select>
+          </label>
+          <button data-aula data-grupo="manha" aria-pressed="false">
+            <span>Segunda · 07h</span>
+            <b>Mobilidade</b>
+          </button>
+          <button data-aula data-grupo="tarde" aria-pressed="false">
+            <span>Terça · 18h</span>
+            <b>Pilates solo</b>
+          </button>
+          <button data-aula data-grupo="manha" aria-pressed="false">
+            <span>Quarta · 08h</span>
+            <b>Yoga suave</b>
+          </button>
+          <button data-aula data-grupo="tarde" aria-pressed="false">
+            <span>Quinta · 19h</span>
+            <b>Mobilidade</b>
+          </button>
+          <button data-aula data-grupo="manha" aria-pressed="false">
+            <span>Sexta · 09h</span>
+            <b>Pilates solo</b>
+          </button>
+          <button data-aula data-grupo="tarde" aria-pressed="false">
+            <span>Sábado · 16h</span>
+            <b>Yoga suave</b>
+          </button>
+        </div>
+        <aside>
+          <img src="../../assets/estudio/fotos/aula.webp" alt="Aula coletiva em um estúdio iluminado" />
+          <h2>Minha semana</h2>
+          <output role="status" id="resultado" aria-live="polite"></output>
+          <p>Essa seleção serve para planejar os dias de aula. A vaga é confirmada com a equipe.</p>
+        </aside>
+      </section>
+    </main>
+    <footer>
+      <a href="../#compasso">← Portfólio da Domo</a>
+      <span>Compasso &nbsp; / &nbsp; Estúdio de movimento</span>
+      <a href="#inicio">Início ↑</a>
+    </footer>
+  </body>
+</html>

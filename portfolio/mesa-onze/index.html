@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Mesa Onze — Cozinha de bairro</title>
+    <meta
+      name="description"
+      content="Um cardápio para montar a mesa, conferir os ingredientes e dividir a conta."
+    />
+    <meta name="robots" content="noindex,follow" />
+    <link rel="canonical" href="https://dgreych.github.io/DOMO-BJI/portfolio/mesa-onze/" />
+    <meta property="og:image" content="https://dgreych.github.io/DOMO-BJI/assets/estudio/fotos/mesa.webp" />
+    <meta property="og:title" content="Mesa Onze — Cozinha de bairro" />
+    <link rel="stylesheet" href="../../assets/estudio/projetos.css" />
+    <script defer src="../../assets/estudio/comum.js"></script>
+    <script defer src="site.js"></script>
+  </head>
+  <body class="mesa-onze">
+    <header>
+      <a class="logo" href="#inicio">Mesa Onze</a>
+      <nav>
+        <a href="#escolha">Cardápio ↓</a>
+        <a href="../#mesa-onze">Portfólio ↗</a>
+      </nav>
+    </header>
+    <main id="inicio">
+      <section class="cozinha">
+        <div>
+          <small>Cozinha de bairro</small>
+          <h1>
+            Almoço
+            <br />
+            <em>sem pressa.</em>
+          </h1>
+          <p>Molho no fogo baixo, uma mesa junto à janela e pão para aproveitar a última gota.</p>
+        </div>
+        <img src="../../assets/estudio/fotos/mesa.webp" alt="Prato servido diante do balcão da cozinha" />
+      </section>
+      <section class="colunas" id="escolha">
+        <div>
+          <h2>Da cozinha</h2>
+          <label class="check">
+            <input type="checkbox" id="vegetal" />
+            Mostrar só os pratos sem carne
+          </label>
+          <article class="linha" data-tipo="vegetal">
+            <div>
+              <h3>Gnocchi de abóbora</h3>
+              <p>Manteiga, sálvia e parmesão</p>
+              <b>R$ 38</b>
+            </div>
+            <div data-prato>
+              <div class="quant">
+                <button aria-label="Tirar Gnocchi de abóbora" data-remove>−</button>
+                <output>0</output>
+                <button data-add aria-label="Adicionar Gnocchi de abóbora">+</button>
+              </div>
+            </div>
+          </article>
+          <article class="linha" data-tipo="carne">
+            <div>
+              <h3>Frango com limão</h3>
+              <p>Batata rústica, tomilho e caldo da assadeira</p>
+              <b>R$ 42</b>
+            </div>
+            <div data-prato>
+              <div class="quant">
+                <button aria-label="Tirar Frango com limão" data-remove>−</button>
+                <output>0</output>
+                <button data-add aria-label="Adicionar Frango com limão">+</button>
+              </div>
+            </div>
+          </article>
+          <article class="linha" data-tipo="carne">
+            <div>
+              <h3>Talharim de domingo</h3>
+              <p>Massa fresca, linguiça artesanal e cogumelos</p>
+              <b>R$ 48</b>
+            </div>
+            <div data-prato>
+              <div class="quant">
+                <button aria-label="Tirar Talharim de domingo" data-remove>−</button>
+                <output>0</output>
+                <button data-add aria-label="Adicionar Talharim de domingo">+</button>
+              </div>
+            </div>
+          </article>
+          <article class="linha" data-tipo="vegetal">
+            <div>
+              <h3>Peras assadas</h3>
+              <p>Mel, canela e creme de baunilha</p>
+              <b>R$ 19</b>
+            </div>
+            <div data-prato>
+              <div class="quant">
+                <button aria-label="Tirar Peras assadas" data-remove>−</button>
+                <output>0</output>
+                <button data-add aria-label="Adicionar Peras assadas">+</button>
+              </div>
+            </div>
+          </article>
+        </div>
+        <aside>
+          <img src="../../assets/estudio/fotos/massa.webp" alt="Talharim com cogumelos e linguiça" />
+          <h2>A conta</h2>
+          <label>
+            Dividir por
+            <select id="pessoas">
+              <option value="1">1 pessoa</option>
+              <option value="2">2 pessoas</option>
+              <option value="3">3 pessoas</option>
+              <option value="4">4 pessoas</option>
+              <option value="5">5 pessoas</option>
+              <option value="6">6 pessoas</option>
+              <option value="7">7 pessoas</option>
+              <option value="8">8 pessoas</option>
+            </select>
+          </label>
+          <output role="status" id="resultado" aria-live="polite"></output>
+          <p>Valores sem taxa de serviço.</p>
+        </aside>
+      </section>
+    </main>
+    <footer>
+      <a href="../#mesa-onze">← Portfólio da Domo</a>
+      <span>Mesa Onze &nbsp; / &nbsp; Cozinha de bairro</span>
+      <a href="#inicio">Início ↑</a>
+    </footer>
+  </body>
+</html>

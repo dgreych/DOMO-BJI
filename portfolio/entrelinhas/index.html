@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Entrelinhas — Livraria</title>
+    <meta name="description" content="Uma curadoria que cruza o tempo disponível com a vontade de ler." />
+    <meta name="robots" content="noindex,follow" />
+    <link rel="canonical" href="https://dgreych.github.io/DOMO-BJI/portfolio/entrelinhas/" />
+    <meta property="og:image" content="https://dgreych.github.io/DOMO-BJI/assets/estudio/fotos/livros.webp" />
+    <meta property="og:title" content="Entrelinhas — Livraria" />
+    <link rel="stylesheet" href="../../assets/estudio/projetos.css" />
+    <script defer src="../../assets/estudio/comum.js"></script>
+    <script defer src="site.js"></script>
+  </head>
+  <body class="entrelinhas">
+    <header>
+      <a class="logo" href="#inicio">entrelinhas.</a>
+      <nav>
+        <a href="#escolha">Escolher leitura ↓</a>
+        <a href="../#entrelinhas">Portfólio ↗</a>
+      </nav>
+    </header>
+    <main id="inicio">
+      <section class="livros">
+        <div>
+          <small>Livraria independente</small>
+          <h1>
+            O que você quer
+            <em>ler agora?</em>
+          </h1>
+        </div>
+        <img
+          src="../../assets/estudio/fotos/livros.webp"
+          alt="Estantes de uma livraria iluminadas por luz quente"
+        />
+      </section>
+      <section class="colunas" id="escolha">
+        <div>
+          <h2>O livreiro indica</h2>
+          <label>
+            Hoje eu quero ler
+            <select id="genero">
+              <option value="conto">Um conto</option>
+              <option value="poesia">Poesia</option>
+              <option value="romance">Uma narrativa longa</option>
+            </select>
+          </label>
+          <label>
+            Tenho à disposição
+            <select id="foco">
+              <option value="0">Dez minutos</option>
+              <option value="1">Uma tarde</option>
+              <option value="2">Vários dias</option>
+            </select>
+          </label>
+        </div>
+        <aside>
+          <small>Da nossa estante</small>
+          <output role="status" id="resultado" aria-live="polite"></output>
+          <p id="nota"></p>
+          <button class="acao" id="salvar">Guardar na lista +</button>
+        </aside>
+      </section>
+      <section class="faixa">
+        <img src="../../assets/estudio/fotos/estante.webp" alt="Livros de capa dura vistos de perto" />
+        <div>
+          <h2>Minhas leituras</h2>
+          <ul id="lista"></ul>
+          <button id="limpar">Limpar lista</button>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <a href="../#entrelinhas">← Portfólio da Domo</a>
+      <span>Entrelinhas &nbsp; / &nbsp; Livraria</span>
+      <a href="#inicio">Início ↑</a>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,34 @@
+@font-face {
+  font-family: Sans;
+  src: url(fontes/sans.woff2);
+  font-display: swap;
+}
+@font-face {
+  font-family: Sans;
+  src: url(fontes/negrito.woff2);
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: Livro;
+  src: url(fontes/livro.woff2);
+  font-display: swap;
+}
+@font-face {
+  font-family: Livro;
+  src: url(fontes/italico.woff2);
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: Bloco;
+  src: url(fontes/bloco.woff2);
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: Estreita;
+  src: url(fontes/estreita.woff2);
+  font-weight: 700;
+  font-display: swap;
+}

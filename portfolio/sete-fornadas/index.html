@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Sete Fornadas — Padaria artesanal</title>
+    <meta
+      name="description"
+      content="Uma fornada de cada vez. Monte uma sacola e veja a melhor hora de retirar seus pães."
+    />
+    <meta name="robots" content="noindex,follow" />
+    <link rel="canonical" href="https://dgreych.github.io/DOMO-BJI/portfolio/sete-fornadas/" />
+    <meta property="og:image" content="https://dgreych.github.io/DOMO-BJI/assets/estudio/fotos/pao.webp" />
+    <meta property="og:title" content="Sete Fornadas — Padaria artesanal" />
+    <link rel="stylesheet" href="../../assets/estudio/projetos.css" />
+    <script defer src="../../assets/estudio/comum.js"></script>
+    <script defer src="site.js"></script>
+  </head>
+  <body class="sete-fornadas">
+    <header>
+      <a class="logo" href="#inicio">⑦ Sete Fornadas</a>
+      <nav>
+        <a href="#escolha">Escolher pães ↓</a>
+        <a href="../#sete-fornadas">Portfólio ↗</a>
+      </nav>
+    </header>
+    <main id="inicio">
+      <section class="pao">
+        <div>
+          <small>Padaria de fermentação natural</small>
+          <h1>
+            O pão de
+            <em>amanhã</em>
+            já começou.
+          </h1>
+          <p>Água, farinha, sal e uma noite inteira de descanso. O primeiro pão sai às sete.</p>
+          <a class="acao" href="#escolha">Montar minha sacola ↓</a>
+        </div>
+        <img
+          src="../../assets/estudio/fotos/pao.webp"
+          alt="Pão redondo de casca dourada nas mãos do padeiro"
+        />
+      </section>
+      <section id="escolha" class="colunas">
+        <div>
+          <h2>Na bancada</h2>
+          <article class="linha">
+            <img src="../../assets/estudio/fotos/pao.webp" alt="Pão da casa" />
+            <div>
+              <h3>Pão da casa</h3>
+              <p>Fermentação natural · 650 g</p>
+              <b>R$ 24</b>
+            </div>
+            <div class="quant">
+              <button aria-label="Tirar Pão da casa" data-remove>−</button>
+              <output>0</output>
+              <button data-add aria-label="Adicionar Pão da casa">+</button>
+            </div>
+          </article>
+          <article class="linha">
+            <img src="../../assets/estudio/fotos/folhado.webp" alt="Croissant" />
+            <div>
+              <h3>Croissant</h3>
+              <p>Manteiga e uma pitada de sal · 80 g</p>
+              <b>R$ 12</b>
+            </div>
+            <div class="quant">
+              <button aria-label="Tirar Croissant" data-remove>−</button>
+              <output>0</output>
+              <button data-add aria-label="Adicionar Croissant">+</button>
+            </div>
+          </article>
+          <article class="linha">
+            <img src="../../assets/estudio/fotos/fornada.webp" alt="Multigrãos" />
+            <div>
+              <h3>Multigrãos</h3>
+              <p>Linhaça, aveia e gergelim · 550 g</p>
+              <b>R$ 28</b>
+            </div>
+            <div class="quant">
+              <button aria-label="Tirar Multigrãos" data-remove>−</button>
+              <output>0</output>
+              <button data-add aria-label="Adicionar Multigrãos">+</button>
+            </div>
+          </article>
+        </div>
+        <aside>
+          <small>Retirada na padaria</small>
+          <h2>Sua sacola</h2>
+          <label>
+            Horário de amanhã
+            <select id="hora">
+              <option value="7">7h às 9h</option>
+              <option value="9">9h às 11h</option>
+              <option value="11">11h às 13h</option>
+            </select>
+          </label>
+          <output role="status" id="resultado" aria-live="polite"></output>
+          <p>O multigrãos sai às 9h. As quantidades ficam aqui para você conferir antes de ir à padaria.</p>
+        </aside>
+      </section>
+    </main>
+    <footer>
+      <a href="../#sete-fornadas">← Portfólio da Domo</a>
+      <span>Sete Fornadas &nbsp; / &nbsp; Padaria artesanal</span>
+      <a href="#inicio">Início ↑</a>
+    </footer>
+  </body>
+</html>

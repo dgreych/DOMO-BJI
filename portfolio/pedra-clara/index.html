@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Pedra Clara — Hospedagem</title>
+    <meta
+      name="description"
+      content="Planeje dias na serra e calcule o valor da estadia por data e número de hóspedes."
+    />
+    <meta name="robots" content="noindex,follow" />
+    <link rel="canonical" href="https://dgreych.github.io/DOMO-BJI/portfolio/pedra-clara/" />
+    <meta property="og:image" content="https://dgreych.github.io/DOMO-BJI/assets/estudio/fotos/cabana.webp" />
+    <meta property="og:title" content="Pedra Clara — Hospedagem" />
+    <link rel="stylesheet" href="../../assets/estudio/projetos.css" />
+    <script defer src="../../assets/estudio/comum.js"></script>
+    <script defer src="site.js"></script>
+  </head>
+  <body class="pedra-clara">
+    <header>
+      <a class="logo" href="#inicio">△ Pedra Clara</a>
+      <nav>
+        <a href="#escolha">Planejar estadia ↓</a>
+        <a href="../#pedra-clara">Portfólio ↗</a>
+      </nav>
+    </header>
+    <main id="inicio">
+      <section class="pousada">
+        <img src="../../assets/estudio/fotos/cabana.webp" alt="Uma cabana de madeira no meio da floresta" />
+        <div>
+          <small>Refúgio na serra</small>
+          <h1>
+            Deixe a manhã
+            <br />
+            <em>chegar devagar.</em>
+          </h1>
+          <a class="acao" href="#escolha">Calcular estadia ↓</a>
+        </div>
+      </section>
+      <section id="escolha">
+        <h2>Seus dias na serra</h2>
+        <div class="datas">
+          <label>
+            Chegada
+            <input type="date" id="entrada" />
+          </label>
+          <label>
+            Saída
+            <input type="date" id="saida" />
+          </label>
+          <label>
+            Hóspedes
+            <select id="hospedes">
+              <option value="1">1 pessoa</option>
+              <option value="2">2 pessoas</option>
+              <option value="3">3 pessoas</option>
+            </select>
+          </label>
+        </div>
+        <output role="status" id="resultado" aria-live="polite"></output>
+        <p>
+          Diária de R$ 320 para até duas pessoas. Hóspede adicional por R$ 80 por noite. O cálculo não
+          bloqueia datas.
+        </p>
+      </section>
+      <section class="faixa">
+        <img src="../../assets/estudio/fotos/mato.webp" alt="Trilha entre árvores" />
+        <div>
+          <small>A cabana</small>
+          <h2>Mata na janela.</h2>
+          <p>
+            Cozinha equipada, varanda com rede e uma trilha curta que começa na porta. Entrada às 14h e saída
+            até as 11h.
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <a href="../#pedra-clara">← Portfólio da Domo</a>
+      <span>Pedra Clara &nbsp; / &nbsp; Hospedagem</span>
+      <a href="#inicio">Início ↑</a>
+    </footer>
+  </body>
+</html>

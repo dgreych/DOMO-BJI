@@ -1,0 +1,140 @@
+@import "site.css";
+.topbar .shell,
+.identity,
+.footer .shell,
+.cta-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.topbar .shell {
+  padding: 26px 0;
+  border-bottom: 1px solid var(--fio);
+}
+.back,
+.refs a {
+  color: var(--azul);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.hero {
+  display: block;
+}
+.hero h1 {
+  max-width: 18ch;
+}
+.hero p,
+.section p,
+li,
+.cta p,
+.rights {
+  margin-top: 15px;
+  color: var(--cinza);
+  max-width: 70ch;
+  font-size: 18px;
+}
+.identity {
+  margin-top: 28px;
+  justify-content: flex-start;
+  gap: 10px;
+}
+.pill {
+  padding: 8px 15px;
+  border: 1px solid var(--fio);
+  border-radius: 24px;
+  font-size: 14px;
+}
+.section,
+.cta {
+  padding: 64px 0;
+  border-block-start: 1px solid var(--fio);
+}
+.section-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.45fr;
+  gap: 7%;
+}
+.section h2,
+.cta h2 {
+  font-size: clamp(34px, 3.4vw, 56px);
+  max-width: 20ch;
+}
+.eyebrow,
+.hero .eyebrow,
+.section .eyebrow,
+.cta .eyebrow {
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  font-size: 12px;
+  color: var(--azul);
+  margin: 0 0 15px;
+}
+.notice,
+.card,
+.rights article {
+  background: #ecebe2;
+  padding: 20px;
+  margin: 22px 0;
+}
+.rights {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+.rights article {
+  margin: 0;
+}
+.rights b,
+.rights span {
+  display: block;
+}
+.button {
+  background: var(--azul);
+  color: white;
+  padding: 14px 20px;
+  border-radius: 28px;
+}
+.button:hover {
+  color: white;
+  background: #182788;
+}
+.cta .refs {
+  font-size: 14px;
+  margin-top: 30px;
+}
+.footer {
+  background: var(--azul);
+  color: white;
+}
+.footer .shell {
+  margin: auto;
+}
+@media (max-width: 760px) {
+  .topbar .shell {
+    padding: 18px 0;
+  }
+  .back {
+    font-size: 14px;
+  }
+  .rights,
+  .section-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .section,
+  .cta {
+    padding: 40px 0;
+  }
+  .footer {
+    display: block;
+  }
+  .footer span {
+    text-align: left;
+    max-width: none;
+  }
+  .hero h1 {
+    font-size: 11vw;
+  }
+}

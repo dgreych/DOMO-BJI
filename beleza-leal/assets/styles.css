@@ -443,6 +443,12 @@ h2 {
   transform: rotate(28deg);
 }
 
+@media (max-width: 420px) {
+  .petal--one {
+    right: -4px;
+  }
+}
+
 .petal--two {
   right: 18px;
   bottom: -18px;
