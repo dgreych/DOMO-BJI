@@ -3,18 +3,18 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Domo — Sites, sistemas e aplicativos sob medida</title>
+    <title>Domo — Sistemas, sites e automações sob medida</title>
     <meta
       name="description"
-      content="A Domo desenvolve sites, sistemas de gestão, aplicativos e automações para empresas do Sudeste. Conheça o portfólio e converse sobre o seu projeto."
+      content="Do pedido no WhatsApp ao fechamento do caixa. Conheça os sistemas, sites e aplicativos que a Domo cria em Bom Jesus do Itabapoana, RJ."
     />
     <meta name="theme-color" content="#f8f7ef" />
     <link rel="icon" href="assets/estudio/d.svg" />
     <link rel="canonical" href="https://dgreych.github.io/DOMO-BJI/" />
-    <meta property="og:title" content="Domo — Sites, sistemas e aplicativos sob medida" />
+    <meta property="og:title" content="Domo — Sistemas, sites e automações sob medida" />
     <meta
       property="og:description"
-      content="A Domo desenvolve sites, sistemas de gestão, aplicativos e automações para empresas do Sudeste. Conheça o portfólio e converse sobre o seu projeto."
+      content="Do pedido no WhatsApp ao fechamento do caixa. Conheça os sistemas, sites e aplicativos que a Domo cria em Bom Jesus do Itabapoana, RJ."
     />
     <meta property="og:image" content="https://dgreych.github.io/DOMO-BJI/assets/estudio/capa.jpg" />
     <meta property="og:url" content="https://dgreych.github.io/DOMO-BJI/" />
@@ -48,7 +48,8 @@
     </script>
     <script src="assets/estudio/estudio.js" defer></script>
     <script src="assets/estudio/observacao.js" defer></script>
-    <script type="module" src="assets/estudio/painel.mjs"></script>
+    <script defer src="assets/estudio/rotinas.js"></script>
+    <link rel="stylesheet" href="assets/estudio/vitrine.css" />
   </head>
   <body id="topo">
     <a class="pular" href="#conteudo">Pular para o conteúdo</a>
@@ -57,14 +58,14 @@
         ><img src="assets/estudio/d.svg" width="45" height="42" alt="" />domo</a
       >
       <nav id="navegacao" aria-label="Principal">
-        <a href="portfolio/">Portfólio</a>
         <a href="#entregas">Soluções</a>
-        <a href="#demonstracao">Simular venda</a>
+        <a href="portfolio/">Portfólio</a>
+        <a href="sistemas/">Painel de gestão</a>
         <a href="#estudio">Estúdio</a>
       </nav>
       <div class="atalhos">
         <a class="botao" href="https://wa.me/5522997028553?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Domo%20e%20gostaria%20de%20conhecer%20os%20servi%C3%A7os%20de%20voc%C3%AAs." aria-label="Falar com a Domo no WhatsApp"
-          ><span><span class="longo">Falar no </span>WhatsApp</span
+          ><span>WhatsApp</span
           ><svg
             viewBox="0 0 24 24"
             width="21"
@@ -82,326 +83,199 @@
       </div>
     </header>
     <main id="conteudo">
-      <section class="abertura shell" aria-labelledby="apresentacao">
-        <div class="chamada">
-          <p class="chapeu"><i></i>Estúdio de software · Sudeste</p>
-          <h1 id="apresentacao">Sites e sistemas<br /><em>sob medida.</em></h1>
-          <p class="intro">
-            Criamos sites, aplicativos e automações para você receber pedidos, calcular orçamentos
-            e acompanhar as vendas sem digitar tudo de novo.
-          </p>
-          <div class="acoes">
-            <a class="botao" href="portfolio/">Ver portfólio <span aria-hidden="true">→</span></a>
-            <a class="texto" href="https://wa.me/5522997028553?text=Ol%C3%A1%21%20Gostaria%20de%20pedir%20um%20or%C3%A7amento.%20Que%20informa%C3%A7%C3%B5es%20voc%C3%AAs%20precisam%20para%20come%C3%A7ar%3F">Pedir orçamento ↗</a>
+      <section class="shell palco" aria-labelledby="apresentacao">
+        <div class="manifesto">
+          <p class="editoria"><span></span> Estúdio de software</p>
+          <h1 id="apresentacao">Software para<br />o seu jeito de<br /><em>trabalhar.</em></h1>
+          <p class="proposta">A Domo cria sistemas, aplicativos e sites sob medida. Automatize o atendimento no WhatsApp e acompanhe pedidos, agenda e caixa em um só lugar.</p>
+          <div class="partida">
+            <a class="botao" href="#entregas">Ver soluções <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+            <a class="atalho" id="orcamento" href="https://wa.me/5522997028553?text=Ol%C3%A1%21%20Quero%20pedir%20um%20or%C3%A7amento%20%C3%A0%20Domo.%20Podemos%20conversar%20sobre%20o%20que%20preciso%20para%20o%20meu%20neg%C3%B3cio%3F">Pedir orçamento <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
           </div>
         </div>
-        <a class="campo vitrine" href="portfolio/dobra/" aria-label="Conhecer o site da Dobra, projeto autoral de orçamento para gráfica">
-          <div class="selo"><span>Portfólio</span><span>Projeto autoral</span></div>
-          <div class="amostra-dobra">
-            <img alt="" src="assets/estudio/telas/dobra.jpg" width="1100" height="680" fetchpriority="high" />
+        <div id="demonstracao" aria-label="Simulação interativa por atividade" role="region" tabindex="-1">
+          <div class="ramos" role="group" aria-label="Escolha a atividade para simular">
+            <button type="button" data-ramo="restaurante" aria-pressed="true" aria-controls="cena"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M3 3v5a3 3 0 0 0 6 0V3 M6 3v18 M19 14h-5C14 7 15 4 19 2v19"/></svg><span>Restaurante</span></button>
+            <button type="button" data-ramo="padaria" aria-pressed="false" aria-controls="cena"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M2.5 15c0-5.5 7-13 14-12 3 .4 5.4 3 5 6-1 7-9 13-15 12-2.8-.5-4.1-2.5-4-6Zm11-11 3 5M8 7l3 5m-7-1 3 5"/></svg><span>Padaria</span></button>
+            <button type="button" data-ramo="pilates" aria-pressed="false" aria-controls="cena"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M12 5c5 5 5 11 0 15-5-4-5-10 0-15Zm-3 7a17 17 0 0 0-7-3q1 11 10 11 9 0 10-11a17 17 0 0 0-7 3"/></svg><span>Pilates</span></button>
+            <button type="button" data-ramo="oficina" aria-pressed="false" aria-controls="cena"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M21 5l-4.5 4.5-2-2L19 3a6 6 0 0 0-8 7.5l-8 7.4a2.2 2.2 0 0 0 3.1 3.1l7.4-8A6 6 0 0 0 21 5Z"/></svg><span>Oficina</span></button>
           </div>
-          <div class="legenda-vitrine">
-            <div class="nome">
-              <h2>Dobra</h2>
-              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-                <path d="M5 19 19 5M5 5h14v14" />
-              </svg>
+          <div class="cena" id="cena">
+            <img id="ambiente" src="assets/estudio/fotos/mesa.webp" alt="" width="1320" height="880" fetchpriority="high" />
+            <div class="tarja"><span><i></i> Simulação</span>
+              <button type="button" id="voltar-zero" title="Recomeçar exemplo" aria-label="Recomeçar exemplo"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M3 10a9 9 0 1 1 2 8M3 4v6h6"/></svg></button>
             </div>
-            <p>O cliente escolhe o papel e a quantidade. O site da gráfica calcula o preço na hora.</p>
+            <section id="comanda" aria-label="Experimente o sistema">
+              <div class="trilha" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+              <div class="topo-conta"><h2 id="tarefa">Mesa 03</h2><span id="fase">Novo pedido</span></div>
+              <div class="pedido-demo">
+                <div>
+                  <b id="linha-item">Prato do dia</b>
+                  <small id="linha-nota">R$ 32,00 por prato</small>
+                </div>
+                <div id="quantidade">
+                  <button id="reduzir" type="button" aria-label="Diminuir quantidade">−</button>
+                  <output id="unidades" aria-label="Quantidade">2</output>
+                  <button id="aumentar" type="button" aria-label="Aumentar quantidade">+</button>
+                </div>
+                <div id="escolha" hidden>
+                  <button type="button" id="opcao-a" aria-pressed="true"></button>
+                  <button type="button" id="opcao-b" aria-pressed="false"></button>
+                </div>
+                <div id="resumo-valor" hidden><small id="legenda-valor"></small><strong id="resultado-valor"></strong></div>
+              </div>
+              <button type="button" class="avancar" id="avancar"><span id="proxima">Enviar à cozinha</span><span id="total-conta">R$ 64,00</span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+              <p class="sr" id="retorno-cena" role="status" aria-live="polite" aria-atomic="true"></p>
+            </section>
           </div>
-        </a>
+          <div class="pos-cena">
+            <span id="legenda">Do pedido ao caixa</span>
+            <a class="atalho" id="continuar" href="portfolio/mesa-onze/">Abrir cardápio <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
+          </div>
+          <noscript>Ative o JavaScript para testar cada rotina. Os projetos e os contatos continuam disponíveis abaixo.</noscript>
+        </div>
       </section>
-      <section class="shell bloco" id="trabalhos">
-        <div class="titulo">
-          <h2>Projetos <em>selecionados.</em></h2>
-          <a class="texto" href="portfolio/">Ver os 11 projetos →</a>
+      <section class="shell bloco caminhos" id="entregas" aria-labelledby="pergunta">
+        <div class="contexto">
+          <p class="editoria"><span></span> Soluções</p>
+          <h2 id="pergunta">O que mais <br />toma <em>seu tempo?</em></h2>
+          <p>Escolha uma situação do seu dia a dia.</p>
         </div>
-        <div class="grade amostras">
-          <article class="projeto" data-tipo="Atendimento" id="beleza-leal">
-            <a href="beleza-leal/">
-              <div class="imagem">
-                <img
-                  alt=""
-                  height="680"
-                  loading="lazy"
-                  src="assets/estudio/telas/beleza-leal.jpg"
-                  width="1100"
-                />
+        <div class="perguntas">
+          <details name="dificuldade" open>
+            <summary><span>Os pedidos se perdem no WhatsApp.</span><i aria-hidden="true"></i></summary>
+            <div class="resposta">
+              <h3>Atendimento e automação</h3>
+              <p>O cliente escolhe no cardápio. A cozinha recebe os itens e as observações em uma única comanda. Se surgir uma dúvida, sua equipe entra na conversa com o pedido à mão.</p>
+              <div><a class="atalho" data-mostrar="restaurante" href="#demonstracao">Testar o restaurante <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+                <a class="atalho conversar" data-motivo="organizar os pedidos que chegam pelo WhatsApp" href="#contato">Falar sobre isso <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
               </div>
-              <div class="descricao">
-                <div class="setor">Clínica de estética</div>
-                <div class="nome">
-                  <h3>Beleza Leal</h3>
-                  <svg
-                    aria-hidden="true"
-                    fill="none"
-                    height="21"
-                    stroke="currentColor"
-                    stroke-width="1.7"
-                    viewbox="0 0 24 24"
-                    width="21"
-                  >
-                    <path d="M5 19 19 5M5 5h14v14"></path>
-                  </svg>
-                </div>
-                <p class="resumo">
-                  Conheça a equipe, escolha o assunto e confira a mensagem antes de enviá-la pelo WhatsApp da clínica.
-                </p>
-              </div></a
-            >
-          </article>
-          <article class="projeto" data-tipo="Pedidos" id="sete-fornadas">
-            <a href="portfolio/sete-fornadas/">
-              <div class="imagem">
-                <img
-                  alt=""
-                  height="680"
-                  loading="lazy"
-                  src="assets/estudio/telas/sete-fornadas.jpg"
-                  width="1100"
-                />
-              </div>
-              <div class="descricao">
-                <div class="setor">Padaria artesanal</div>
-                <div class="nome">
-                  <h3>Sete Fornadas</h3>
-                  <svg
-                    aria-hidden="true"
-                    fill="none"
-                    height="21"
-                    stroke="currentColor"
-                    stroke-width="1.7"
-                    viewbox="0 0 24 24"
-                    width="21"
-                  >
-                    <path d="M5 19 19 5M5 5h14v14"></path>
-                  </svg>
-                </div>
-                <p class="resumo">
-                  Monte uma sacola de pães. Ao escolher o multigrãos, veja como o site ajusta a retirada ao horário da fornada.
-                </p>
-              </div></a
-            >
-          </article>
-          <article class="projeto" data-tipo="Atendimento" id="compasso">
-            <a href="portfolio/compasso/">
-              <div class="imagem">
-                <img
-                  alt=""
-                  height="680"
-                  loading="lazy"
-                  src="assets/estudio/telas/compasso.jpg"
-                  width="1100"
-                />
-              </div>
-              <div class="descricao">
-                <div class="setor">Estúdio de movimento</div>
-                <div class="nome">
-                  <h3>Compasso</h3>
-                  <svg
-                    aria-hidden="true"
-                    fill="none"
-                    height="21"
-                    stroke="currentColor"
-                    stroke-width="1.7"
-                    viewbox="0 0 24 24"
-                    width="21"
-                  >
-                    <path d="M5 19 19 5M5 5h14v14"></path>
-                  </svg>
-                </div>
-                <p class="resumo">
-                  Filtre as aulas pelo horário e monte sua semana antes de confirmar uma vaga com a equipe.
-                </p>
-              </div></a
-            >
-          </article>
-        </div>
-        <p class="origem-projetos">Sete Fornadas e Compasso são projetos autorais. Você pode experimentar a sacola e a agenda sem fazer um pedido ou reservar uma vaga.</p>
-      </section>
-      <section class="shell bloco exemplo" id="demonstracao" aria-labelledby="titulo-exemplo">
-        <div>
-          <p class="chapeu"><i></i>Sistema de gestão · Exemplo de uma loja</p>
-          <h2 id="titulo-exemplo">Pedido feito.<br /><em>Dinheiro em caixa?</em></h2>
-          <p class="intro">
-            Imagine uma loja com 28 pacotes de café. Um cliente reserva quatro para pagar na retirada.
-            Sobram 24 para vender. Quanto entrou no caixa? Por enquanto, nada.
-          </p>
-          <p class="intro">
-            Veja como o mesmo pedido ajuda quem separa a mercadoria e quem fecha o caixa.
-          </p>
-        </div>
-        <div class="roteiro">
-          <ol class="passos">
-            <li><b>Reserve os produtos.</b> O estoque livre diminui.</li>
-            <li><b>Registre o pagamento.</b> O valor entra no caixa.</li>
-            <li><b>Conclua a entrega.</b> O estoque não diminui de novo.</li>
-          </ol>
-          <details id="teste-venda">
-            <summary><span>Testar o pedido de café</span><span>Fechar simulação</span></summary>
-            <div class="campo">
-              <div class="selo"><span>Loja de exemplo</span><span>Simulação</span></div>
-              <form class="cupom" id="pedido" aria-label="Simular um pedido" aria-describedby="orientacao">
-                <div class="barra-pedido">
-                  <div>
-                    <img src="assets/estudio/d.svg" alt="" width="25" height="24" /><b
-                      >Pedido <span id="codigo">#1042</span></b
-                    >
-                  </div>
-                  <span id="estado">Em aberto</span>
-                </div>
-                <div class="etapas" id="etapas" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-                <p class="orientacao" id="orientacao">Escolha o produto e a quantidade. Ao reservar, observe o estoque livre.</p>
-                <div class="artigo">
-                  <img src="assets/estudio/fotos/grao.webp" id="foto" loading="lazy" width="64" height="64" alt="" />
-                  <div>
-                    <select aria-label="Produto do pedido" id="produto">
-                      <option value="cafe">Café em grãos</option>
-                      <option value="pao">Pão artesanal</option>
-                      <option value="folhado">Croissant</option></select
-                    ><span id="info">Pacote de 250 g · R$ 36,00</span>
-                  </div>
-                </div>
-                <div class="edicao">
-                  <div class="numero">
-                    <button id="menos" type="button" aria-label="Diminuir quantidade">−</button
-                    ><input
-                      type="number"
-                      aria-label="Quantidade"
-                      id="qtd"
-                      min="1"
-                      max="9999"
-                      required
-                      inputmode="numeric"
-                      value="4"
-                    /><button type="button" aria-label="Aumentar quantidade" id="mais">+</button>
-                  </div>
-                  <strong id="preco">R$ 144,00</strong>
-                </div>
-                <div class="dados">
-                  <div>Estoque livre<b id="disponivel">28 un.</b></div>
-                  <div>Saldo em caixa<b id="saldo">R$ 0,00</b></div>
-                </div>
-                <button class="acao" type="submit">
-                  <span id="confirmar">Reservar produtos</span><span aria-hidden="true">→</span>
-                </button>
-                <p id="retorno" class="mensagem" role="status" aria-live="polite"></p>
-                <span id="aviso" hidden>Sem armazenamento local. Os dados duram até fechar a página.</span>
-                <noscript>Ative o JavaScript para simular os pedidos.</noscript>
-              </form>
-              <a href="sistemas/" class="abrir">Ver todos os pedidos da loja ↗</a>
             </div>
           </details>
-          <p class="aviso-teste">Os dados de exemplo ficam neste navegador. Nenhuma compra ou cobrança é feita.</p>
+          <details name="dificuldade">
+            <summary><span>Nunca sei o que ainda posso vender.</span><i aria-hidden="true"></i></summary>
+            <div class="resposta">
+              <h3>Estoque e caixa</h3>
+              <p>Uma encomenda separa as unidades na hora. O valor aparece em “A receber” até o cliente pagar. No fim do dia, você confere o que saiu e quanto entrou.</p>
+              <div><a class="atalho" href="sistemas/">Abrir o painel de gestão <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+                <a class="atalho conversar" data-motivo="acompanhar o estoque, os pedidos e o que ainda falta receber" href="#contato">Falar sobre isso <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+              </div>
+            </div>
+          </details>
+          <details name="dificuldade">
+            <summary><span>Perco tempo confirmando horários.</span><i aria-hidden="true"></i></summary>
+            <div class="resposta">
+              <h3>Agenda e lembretes</h3>
+              <p>O aluno consulta as turmas com vaga e escolhe um horário. Se cancelar, a vaga volta para a agenda e você pode chamar o próximo da lista de espera.</p>
+              <div><a class="atalho" data-mostrar="pilates" href="#demonstracao">Simular uma reserva <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+                <a class="atalho conversar" data-motivo="organizar minha agenda e as confirmações de horário" href="#contato">Falar sobre isso <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+              </div>
+            </div>
+          </details>
+          <details name="dificuldade">
+            <summary><span>É difícil acompanhar cada orçamento.</span><i aria-hidden="true"></i></summary>
+            <div class="resposta">
+              <h3>Orçamentos e ordens de serviço</h3>
+              <p>O orçamento aprovado vira uma ordem de serviço. Quem faz o trabalho vê o que foi combinado. Quem cobra sabe o que já foi pago e o saldo na entrega.</p>
+              <div><a class="atalho" data-mostrar="oficina" href="#demonstracao">Testar a oficina <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+                <a class="atalho conversar" data-motivo="acompanhar orçamentos, serviços e pagamentos" href="#contato">Falar sobre isso <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+              </div>
+            </div>
+          </details>
+          <details name="dificuldade">
+            <summary><span>Respondo as mesmas perguntas todo dia.</span><i aria-hidden="true"></i></summary>
+            <div class="resposta">
+              <h3>Sites, catálogos e lojas</h3>
+              <p>Um site pode mostrar os produtos disponíveis, calcular um orçamento ou reunir as informações do pedido. A conversa já começa com as escolhas do cliente.</p>
+              <div><a class="atalho" href="portfolio/">Ver sites em funcionamento <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+                <a class="atalho conversar" data-motivo="apresentar meus produtos ou serviços em um site" href="#contato">Falar sobre isso <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+              </div>
+            </div>
+          </details>
+          <details name="dificuldade">
+            <summary><span>Minha equipe lança tudo duas vezes.</span><i aria-hidden="true"></i></summary>
+            <div class="resposta">
+              <h3>Aplicativos e integrações</h3>
+              <p>O técnico registra a visita pelo celular. O escritório recebe o serviço concluído com as peças usadas e o valor a cobrar. Os mesmos dados podem alimentar o estoque e a emissão da nota fiscal.</p>
+              <div><a class="atalho" href="#estudio">Ver como a Domo trabalha <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+                <a class="atalho conversar" data-motivo="ligar os sistemas que a equipe usa e evitar digitar tudo de novo" href="#contato">Falar sobre isso <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+              </div>
+            </div>
+          </details>
         </div>
       </section>
-      <section class="shell bloco oferta" id="entregas">
+      <section class="shell bloco" id="trabalhos" aria-labelledby="titulo-projetos">
         <div class="titulo">
-          <h2>O que a Domo <em>desenvolve.</em></h2>
+          <h2 id="titulo-projetos">Projetos <em>em destaque.</em></h2>
+          <a class="atalho" href="portfolio/">Ver os 11 projetos <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
         </div>
-        <div class="capacidades">
-          <article>
-            <span class="ordem">01</span>
-            <h3>Sistemas de gestão</h3>
-            <p>Confira quais pedidos ainda estão em aberto, o que há em estoque e quanto entrou no caixa. Acompanhe os recebimentos e os balanços da empresa.</p>
-            <a class="texto" href="sistemas/">Simular a rotina da loja ↗</a>
+        <div class="grade amostras">
+          <article class="projeto" id="sete-fornadas">
+            <a href="portfolio/sete-fornadas/">
+              <div class="imagem"><img src="assets/estudio/telas/sete-fornadas.jpg" loading="lazy" width="1100" height="680" alt="" /></div>
+              <div class="descricao">
+                <div class="setor">Padaria · Projeto autoral</div>
+                <div class="nome"><h3>Sete Fornadas</h3><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></div>
+                <p class="resumo">Escolha os pães e veja os horários de retirada mudarem conforme a fornada.</p>
+              </div>
+            </a>
           </article>
-          <article>
-            <span class="ordem">02</span>
-            <h3>Aplicativos nativos</h3>
-            <p>O técnico registra a visita no Android. O escritório recebe as informações no Windows ou Linux, sem esperar a volta da equipe.</p>
-            <a class="texto" href="#contato">Conversar sobre um aplicativo ↓</a>
+          <article class="projeto" id="beleza-leal">
+            <a href="beleza-leal/">
+              <div class="imagem"><img src="assets/estudio/telas/beleza-leal.jpg" loading="lazy" width="1100" height="680" alt="" /></div>
+              <div class="descricao">
+                <div class="setor">Clínica de estética</div>
+                <div class="nome"><h3>Beleza Leal</h3><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></div>
+                <p class="resumo">Conheça a equipe e veja como a clínica organiza a primeira conversa pelo WhatsApp.</p>
+              </div>
+            </a>
           </article>
-          <article>
-            <span class="ordem">03</span>
-            <h3>Aplicativos web</h3>
-            <p>O cliente acompanha uma solicitação pelo celular. Sua equipe analisa o pedido, distribui o trabalho e atualiza o andamento pelo navegador.</p>
-            <a class="texto" href="#contato">Planejar um sistema para a equipe ↓</a>
-          </article>
-          <article>
-            <span class="ordem">04</span>
-            <h3>Automação e chatbots</h3>
-            <p>Um assistente recebe pedidos, informa o andamento de um serviço e passa a conversa para a pessoa certa no WhatsApp, Discord ou Telegram.</p>
-            <a class="texto" href="#contato">Planejar o atendimento ↓</a>
-          </article>
-          <article>
-            <span class="ordem">05</span>
-            <h3>Integração fiscal</h3>
-            <p>Conectamos o sistema da empresa à Sefaz para emitir notas fiscais e acompanhar a autorização de cada venda, conforme a sua operação.</p>
-            <a class="texto" href="#contato">Conversar sobre emissão fiscal ↓</a>
-          </article>
-          <article>
-            <span class="ordem">06</span>
-            <h3>Sites e lojas</h3>
-            <p>Um catálogo que calcula orçamentos, uma agenda que mostra horários disponíveis ou um formulário que organiza o briefing antes do primeiro contato.</p>
-            <a class="texto" href="portfolio/">Conhecer o portfólio ↗</a>
+          <article class="projeto" id="compasso">
+            <a href="portfolio/compasso/">
+              <div class="imagem"><img src="assets/estudio/telas/compasso.jpg" loading="lazy" width="1100" height="680" alt="" /></div>
+              <div class="descricao">
+                <div class="setor">Aulas · Projeto autoral</div>
+                <div class="nome"><h3>Compasso</h3><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></div>
+                <p class="resumo">Filtre as aulas por turno e monte sua semana antes de escolher uma turma.</p>
+              </div>
+            </a>
           </article>
         </div>
+        <p class="origem-projetos">Os projetos autorais são demonstrações. Nenhuma compra ou cobrança é feita. Na Beleza Leal, o contato vai para a equipe da clínica.</p>
       </section>
-      <section class="shell bloco" id="estudio">
-        <div class="oficina">
-          <p class="chapeu"><i></i>O estúdio · Bom Jesus do Itabapoana, RJ</p>
-          <h2>De Bom Jesus<br /><em>para o Sudeste.</em></h2>
-          <div>
-            <p>
-              A Domo nasceu em Bom Jesus do Itabapoana, no Noroeste Fluminense. Atendemos principalmente
-              empreendedores da região Sudeste.
-            </p>
-            <p>
-              Começamos com um caso real do seu negócio, como uma venda que precisa ser digitada em três
-              lugares. Sua equipe experimenta a primeira versão no celular e no computador antes de colocarmos
-              o sistema em uso.
-            </p>
-          </div>
+      <section class="shell bloco bastidores" id="estudio">
+        <div class="contexto">
+          <p class="editoria"><span></span> O estúdio</p>
+          <h2>De Bom Jesus <br /><em>para o Sudeste.</em></h2>
         </div>
-      </section>
-      <section class="shell bloco lgpd" id="privacidade">
-        <div>
-          <p class="chapeu"><i></i>Privacidade e LGPD</p>
-          <h2>Seus dados,<br /><em>suas escolhas.</em></h2>
-        </div>
-        <div>
-          <p>
-            A simulação de gestão guarda os pedidos neste navegador. Você pode apagá-los no painel. Para
-            consultar ou corrigir seus dados, pedir a exclusão ou interromper contatos comerciais, fale com a
-            Domo.
-          </p>
-          <div class="acoes">
-            <a class="texto" href="juridico/">Como tratamos os dados ↗</a
-            ><a class="texto" href="juridico/#direitos">Exercer meus direitos ↗</a>
-          </div>
+        <div class="processo">
+          <p>Em Bom Jesus do Itabapoana, RJ, a gente começa cada projeto com uma pergunta. Como você faz isso hoje? Vale mostrar uma comanda de almoço ou a ficha que acompanha um conserto.</p>
+          <p>A partir daí, combinamos o que entra no projeto, o prazo e o valor. Você experimenta a primeira versão com sua equipe antes de colocar o sistema em uso.</p>
+          <details><summary>O que podemos desenvolver <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></summary>
+            <p>Sites com catálogo, lojas virtuais, páginas de agendamento e formulários de orçamento ou briefing. Sistemas de gestão com estoque, contas a receber e balanços.</p>
+            <p>Aplicativos web e programas para Android, Windows e Linux. Automação de atendimento pelo WhatsApp, Telegram ou Discord e integração com a Sefaz para emissão de notas fiscais, conforme o projeto.</p>
+          </details>
         </div>
       </section>
       <section class="contato" id="contato">
         <div class="shell">
           <div>
-            <p class="chapeu">Contato</p>
-            <h2>Qual parte do trabalho <em>trava o resto?</em></h2>
+            <p class="chapeu">Fale com a Domo</p>
+            <h2>Vamos falar do <em>seu negócio?</em></h2>
           </div>
           <div>
-            <p>Pode mandar um áudio. Conte o que acontece hoje e onde sua equipe perde tempo.</p>
-            <a class="botao" href="https://wa.me/5522997028553?text=Ol%C3%A1%21%20Quero%20contar%20como%20funciona%20o%20meu%20neg%C3%B3cio%20e%20saber%20como%20a%20Domo%20pode%20ajudar."
-              >Falar com a Domo
-              <svg
-                width="21"
-                height="21"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.7"
-                aria-hidden="true"
-              >
-                <path d="M5 19 19 5M5 5h14v14" /></svg
-            ></a>
+            <p id="assunto">Conte o que você faz e onde o trabalho costuma travar. Pode mandar um áudio.</p>
+            <a class="botao" id="conversa" href="https://wa.me/5522997028553?text=Ol%C3%A1%2C%20Domo%21%20Quero%20contar%20como%20funciona%20o%20meu%20neg%C3%B3cio%20e%20saber%20o%20que%20voc%C3%AAs%20podem%20desenvolver%20para%20mim.">Conversar no WhatsApp <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
+            <button id="limpar-assunto" type="button" hidden>Escolher outra dificuldade</button>
           </div>
         </div>
       </section>
     </main>
-    <footer class="shell empresa">
+    <footer class="shell empresa" id="privacidade">
       <div>
         <a class="marca" href="./" aria-label="Domo, página inicial"
           ><img alt="" width="45" height="42" src="assets/estudio/d.svg" />domo</a
-        ><small>CNPJ 61.036.407/0001-63</small>
+        ><a class="ig" href="https://www.instagram.com/domo.software.bji/" rel="noreferrer">@domo.software.bji ↗</a><small>CNPJ 61.036.407/0001-63</small>
       </div>
       <address>
         Rua Vinte e Nove de Setembro, 84 &mdash; Centro<br />Bom Jesus do Itabapoana, RJ<br />CEP 28360-000 ·

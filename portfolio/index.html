@@ -6,7 +6,7 @@
     <title>Domo — Portfólio de sites e sistemas</title>
     <meta
       name="description"
-      content="Soluções digitais do estúdio Domo para gestão, orçamento, atendimento, pedidos e presença digital."
+      content="Experimente os projetos da Domo. Monte um pedido, calcule um orçamento, escolha uma aula ou veja o atendimento da Beleza Leal."
     />
     <meta name="theme-color" content="#f8f7ef" />
     <link rel="icon" href="../assets/estudio/d.svg" />
@@ -14,7 +14,7 @@
     <meta property="og:title" content="Domo — Portfólio de sites e sistemas" />
     <meta
       property="og:description"
-      content="Soluções digitais do estúdio Domo para gestão, orçamento, atendimento, pedidos e presença digital."
+      content="Experimente os projetos da Domo. Monte um pedido, calcule um orçamento, escolha uma aula ou veja o atendimento da Beleza Leal."
     />
     <meta property="og:image" content="https://dgreych.github.io/DOMO-BJI/assets/estudio/capa.jpg" />
     <meta property="og:url" content="https://dgreych.github.io/DOMO-BJI/portfolio/" />
@@ -48,6 +48,7 @@
     </script>
     <script src="../assets/estudio/estudio.js" defer></script>
     <script src="../assets/estudio/observacao.js" defer></script>
+    <link rel="stylesheet" href="../assets/estudio/vitrine.css" />
   </head>
   <body id="topo">
     <a class="pular" href="#conteudo">Pular para o conteúdo</a>
@@ -56,14 +57,14 @@
         ><img src="../assets/estudio/d.svg" width="45" height="42" alt="" />domo</a
       >
       <nav id="navegacao" aria-label="Principal">
-        <a href="../portfolio/" aria-current="page">Portfólio</a>
         <a href="../#entregas">Soluções</a>
-        <a href="../#demonstracao">Simular venda</a>
+        <a href="../portfolio/" aria-current="page">Portfólio</a>
+        <a href="../sistemas/">Painel de gestão</a>
         <a href="../#estudio">Estúdio</a>
       </nav>
       <div class="atalhos">
         <a class="botao" href="https://wa.me/5522997028553?text=Ol%C3%A1%21%20Vi%20o%20portf%C3%B3lio%20da%20Domo%20e%20queria%20conversar%20sobre%20uma%20ideia." aria-label="Falar com a Domo no WhatsApp"
-          ><span><span class="longo">Falar no </span>WhatsApp</span
+          ><span>WhatsApp</span
           ><svg
             viewBox="0 0 24 24"
             width="21"
@@ -98,21 +99,21 @@
           <span aria-live="polite" id="contagem">11 projetos</span>
         </div>
         <div class="grade">
-          <article class="projeto" data-tipo="Sistemas" id="dobra">
-            <a href="dobra/">
+          <article class="projeto" data-tipo="Pedidos" id="mesa-onze">
+            <a href="mesa-onze/">
               <div class="imagem">
                 <img
                   alt=""
                   height="680"
                   loading="lazy"
-                  src="../assets/estudio/telas/dobra.jpg"
+                  src="../assets/estudio/telas/mesa-onze.jpg"
                   width="1100"
                 />
               </div>
               <div class="descricao">
-                <div class="setor">Gráfica</div>
+                <div class="setor">Restaurante<span class="origem">Projeto autoral</span></div>
                 <div class="nome">
-                  <h3>Dobra</h3>
+                  <h3>Mesa Onze</h3>
                   <svg
                     aria-hidden="true"
                     fill="none"
@@ -126,42 +127,7 @@
                   </svg>
                 </div>
                 <p class="resumo">
-                  Compare papéis, tamanhos e tiragens. Veja quanto custa imprimir o lote e quanto sai cada
-                  unidade.
-                </p>
-              </div></a
-            >
-          </article>
-          <article class="projeto" data-tipo="Atendimento" id="compasso">
-            <a href="compasso/">
-              <div class="imagem">
-                <img
-                  alt=""
-                  height="680"
-                  loading="lazy"
-                  src="../assets/estudio/telas/compasso.jpg"
-                  width="1100"
-                />
-              </div>
-              <div class="descricao">
-                <div class="setor">Estúdio de movimento</div>
-                <div class="nome">
-                  <h3>Compasso</h3>
-                  <svg
-                    aria-hidden="true"
-                    fill="none"
-                    height="21"
-                    stroke="currentColor"
-                    stroke-width="1.7"
-                    viewbox="0 0 24 24"
-                    width="21"
-                  >
-                    <path d="M5 19 19 5M5 5h14v14"></path>
-                  </svg>
-                </div>
-                <p class="resumo">
-                  Encontre as turmas que cabem na sua rotina e monte uma semana de aulas de yoga, pilates e
-                  mobilidade.
+                  Filtre os pratos sem carne, monte o pedido da mesa e divida a conta entre os convidados.
                 </p>
               </div></a
             >
@@ -178,7 +144,7 @@
                 />
               </div>
               <div class="descricao">
-                <div class="setor">Padaria artesanal</div>
+                <div class="setor">Padaria artesanal<span class="origem">Projeto autoral</span></div>
                 <div class="nome">
                   <h3>Sete Fornadas</h3>
                   <svg
@@ -212,7 +178,7 @@
                 />
               </div>
               <div class="descricao">
-                <div class="setor">Clínica de estética</div>
+                <div class="setor">Clínica de estética<span class="origem">Contato da clínica</span></div>
                 <div class="nome">
                   <h3>Beleza Leal</h3>
                   <svg
@@ -234,6 +200,40 @@
               </div></a
             >
           </article>
+          <article class="projeto" data-tipo="Atendimento" id="compasso">
+            <a href="compasso/">
+              <div class="imagem">
+                <img
+                  alt=""
+                  height="680"
+                  loading="lazy"
+                  src="../assets/estudio/telas/compasso.jpg"
+                  width="1100"
+                />
+              </div>
+              <div class="descricao">
+                <div class="setor">Estúdio de movimento<span class="origem">Projeto autoral</span></div>
+                <div class="nome">
+                  <h3>Compasso</h3>
+                  <svg
+                    aria-hidden="true"
+                    fill="none"
+                    height="21"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    viewbox="0 0 24 24"
+                    width="21"
+                  >
+                    <path d="M5 19 19 5M5 5h14v14"></path>
+                  </svg>
+                </div>
+                <p class="resumo">
+                  Encontre as turmas que cabem na sua rotina e monte uma semana de aulas de yoga, pilates e
+                  mobilidade.
+                </p>
+              </div></a
+            >
+          </article>
           <article class="projeto" data-tipo="Atendimento" id="duas-curvas">
             <a href="duas-curvas/">
               <div class="imagem">
@@ -246,7 +246,7 @@
                 />
               </div>
               <div class="descricao">
-                <div class="setor">Oficina de bicicletas</div>
+                <div class="setor">Oficina de bicicletas<span class="origem">Projeto autoral</span></div>
                 <div class="nome">
                   <h3>Duas Curvas</h3>
                   <svg
@@ -267,6 +267,74 @@
               </div></a
             >
           </article>
+          <article class="projeto" data-tipo="Pedidos" id="ramalhete">
+            <a href="ramalhete/">
+              <div class="imagem">
+                <img
+                  alt=""
+                  height="680"
+                  loading="lazy"
+                  src="../assets/estudio/telas/ramalhete.jpg"
+                  width="1100"
+                />
+              </div>
+              <div class="descricao">
+                <div class="setor">Floricultura<span class="origem">Projeto autoral</span></div>
+                <div class="nome">
+                  <h3>Ramalhete</h3>
+                  <svg
+                    aria-hidden="true"
+                    fill="none"
+                    height="21"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    viewbox="0 0 24 24"
+                    width="21"
+                  >
+                    <path d="M5 19 19 5M5 5h14v14"></path>
+                  </svg>
+                </div>
+                <p class="resumo">
+                  Escolha a combinação de flores e o tamanho do buquê. Veja o preço e escreva o bilhete que
+                  vai junto.
+                </p>
+              </div></a
+            >
+          </article>
+          <article class="projeto" data-tipo="Sistemas" id="dobra">
+            <a href="dobra/">
+              <div class="imagem">
+                <img
+                  alt=""
+                  height="680"
+                  loading="lazy"
+                  src="../assets/estudio/telas/dobra.jpg"
+                  width="1100"
+                />
+              </div>
+              <div class="descricao">
+                <div class="setor">Gráfica<span class="origem">Projeto autoral</span></div>
+                <div class="nome">
+                  <h3>Dobra</h3>
+                  <svg
+                    aria-hidden="true"
+                    fill="none"
+                    height="21"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    viewbox="0 0 24 24"
+                    width="21"
+                  >
+                    <path d="M5 19 19 5M5 5h14v14"></path>
+                  </svg>
+                </div>
+                <p class="resumo">
+                  Compare papéis, tamanhos e tiragens. Veja quanto custa imprimir o lote e quanto sai cada
+                  unidade.
+                </p>
+              </div></a
+            >
+          </article>
           <article class="projeto" data-tipo="Atendimento" id="pedra-clara">
             <a href="pedra-clara/">
               <div class="imagem">
@@ -279,7 +347,7 @@
                 />
               </div>
               <div class="descricao">
-                <div class="setor">Hospedagem</div>
+                <div class="setor">Hospedagem<span class="origem">Projeto autoral</span></div>
                 <div class="nome">
                   <h3>Pedra Clara</h3>
                   <svg
@@ -312,7 +380,7 @@
                 />
               </div>
               <div class="descricao">
-                <div class="setor">Arquitetura</div>
+                <div class="setor">Arquitetura<span class="origem">Projeto autoral</span></div>
                 <div class="nome">
                   <h3>Vão 27</h3>
                   <svg
@@ -334,107 +402,6 @@
               </div></a
             >
           </article>
-          <article class="projeto" data-tipo="Sistemas" id="sereno">
-            <a href="sereno/">
-              <div class="imagem">
-                <img
-                  alt=""
-                  height="680"
-                  loading="lazy"
-                  src="../assets/estudio/telas/sereno.jpg"
-                  width="1100"
-                />
-              </div>
-              <div class="descricao">
-                <div class="setor">Cafés especiais</div>
-                <div class="nome">
-                  <h3>Sereno</h3>
-                  <svg
-                    aria-hidden="true"
-                    fill="none"
-                    height="21"
-                    stroke="currentColor"
-                    stroke-width="1.7"
-                    viewbox="0 0 24 24"
-                    width="21"
-                  >
-                    <path d="M5 19 19 5M5 5h14v14"></path>
-                  </svg>
-                </div>
-                <p class="resumo">
-                  Escolha o método de preparo e informe quantos gramas de café vai usar. O guia calcula a água
-                  e marca o tempo.
-                </p>
-              </div></a
-            >
-          </article>
-          <article class="projeto" data-tipo="Pedidos" id="mesa-onze">
-            <a href="mesa-onze/">
-              <div class="imagem">
-                <img
-                  alt=""
-                  height="680"
-                  loading="lazy"
-                  src="../assets/estudio/telas/mesa-onze.jpg"
-                  width="1100"
-                />
-              </div>
-              <div class="descricao">
-                <div class="setor">Restaurante</div>
-                <div class="nome">
-                  <h3>Mesa Onze</h3>
-                  <svg
-                    aria-hidden="true"
-                    fill="none"
-                    height="21"
-                    stroke="currentColor"
-                    stroke-width="1.7"
-                    viewbox="0 0 24 24"
-                    width="21"
-                  >
-                    <path d="M5 19 19 5M5 5h14v14"></path>
-                  </svg>
-                </div>
-                <p class="resumo">
-                  Filtre os pratos sem carne, monte o pedido da mesa e divida a conta entre os convidados.
-                </p>
-              </div></a
-            >
-          </article>
-          <article class="projeto" data-tipo="Pedidos" id="ramalhete">
-            <a href="ramalhete/">
-              <div class="imagem">
-                <img
-                  alt=""
-                  height="680"
-                  loading="lazy"
-                  src="../assets/estudio/telas/ramalhete.jpg"
-                  width="1100"
-                />
-              </div>
-              <div class="descricao">
-                <div class="setor">Floricultura</div>
-                <div class="nome">
-                  <h3>Ramalhete</h3>
-                  <svg
-                    aria-hidden="true"
-                    fill="none"
-                    height="21"
-                    stroke="currentColor"
-                    stroke-width="1.7"
-                    viewbox="0 0 24 24"
-                    width="21"
-                  >
-                    <path d="M5 19 19 5M5 5h14v14"></path>
-                  </svg>
-                </div>
-                <p class="resumo">
-                  Escolha a combinação de flores e o tamanho do buquê. Veja o preço e escreva o bilhete que
-                  vai junto.
-                </p>
-              </div></a
-            >
-          </article>
           <article class="projeto" data-tipo="Sites" id="entrelinhas">
             <a href="entrelinhas/">
               <div class="imagem">
@@ -447,7 +414,7 @@
                 />
               </div>
               <div class="descricao">
-                <div class="setor">Livraria</div>
+                <div class="setor">Livraria<span class="origem">Projeto autoral</span></div>
                 <div class="nome">
                   <h3>Entrelinhas</h3>
                   <svg
@@ -469,10 +436,44 @@
               </div></a
             >
           </article>
+          <article class="projeto" data-tipo="Sistemas" id="sereno">
+            <a href="sereno/">
+              <div class="imagem">
+                <img
+                  alt=""
+                  height="680"
+                  loading="lazy"
+                  src="../assets/estudio/telas/sereno.jpg"
+                  width="1100"
+                />
+              </div>
+              <div class="descricao">
+                <div class="setor">Cafés especiais<span class="origem">Projeto autoral</span></div>
+                <div class="nome">
+                  <h3>Sereno</h3>
+                  <svg
+                    aria-hidden="true"
+                    fill="none"
+                    height="21"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    viewbox="0 0 24 24"
+                    width="21"
+                  >
+                    <path d="M5 19 19 5M5 5h14v14"></path>
+                  </svg>
+                </div>
+                <p class="resumo">
+                  Escolha o método de preparo e informe quantos gramas de café vai usar. O guia calcula a água
+                  e marca o tempo.
+                </p>
+              </div></a
+            >
+          </article>
         </div>
-        <a class="texto proximo-exemplo" href="../#demonstracao">E depois do pedido? Veja como a venda atualiza o estoque e o caixa →</a>
+        <a class="texto proximo-exemplo" href="../sistemas/">Teste o controle de estoque e caixa no painel de gestão →</a>
         <p class="nota">
-          A seleção inclui dez projetos autorais. Nas simulações, pedidos e reservas ficam apenas no navegador.
+          Os dez projetos autorais usam dados de exemplo. Nenhum pedido ou reserva é enviado. O WhatsApp da Beleza Leal atende clientes da própria clínica.
         </p>
       </section>
       <div class="shell aviso-publico">
@@ -481,24 +482,12 @@
       <section class="contato" id="contato">
         <div class="shell">
           <div>
-            <p class="chapeu">Contato</p>
-            <h2>Qual parte do trabalho <em>trava o resto?</em></h2>
+            <p class="chapeu">Fale com a Domo</p>
+            <h2>Qual deles lembra <em>seu negócio?</em></h2>
           </div>
           <div>
-            <p>Pode mandar um áudio. Conte o que acontece hoje e onde sua equipe perde tempo.</p>
-            <a class="botao" href="https://wa.me/5522997028553?text=Ol%C3%A1%21%20Gostei%20de%20um%20dos%20projetos%20do%20portf%C3%B3lio.%20Podemos%20conversar%20sobre%20algo%20parecido%20para%20o%20meu%20neg%C3%B3cio%3F"
-              >Falar com a Domo
-              <svg
-                width="21"
-                height="21"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.7"
-                aria-hidden="true"
-              >
-                <path d="M5 19 19 5M5 5h14v14" /></svg
-            ></a>
+            <p>Conte qual projeto chamou sua atenção e o que você mudaria para atender melhor seus clientes.</p>
+            <a class="botao" href="https://wa.me/5522997028553?text=Ol%C3%A1%21%20Gostei%20de%20um%20dos%20projetos%20do%20portf%C3%B3lio.%20Podemos%20conversar%20sobre%20algo%20parecido%20para%20o%20meu%20neg%C3%B3cio%3F">Conversar no WhatsApp <svg class="" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
           </div>
         </div>
       </section>
@@ -507,7 +496,7 @@
       <div>
         <a class="marca" href="../" aria-label="Domo, página inicial"
           ><img alt="" width="45" height="42" src="../assets/estudio/d.svg" />domo</a
-        ><small>CNPJ 61.036.407/0001-63</small>
+        ><a class="ig" href="https://www.instagram.com/domo.software.bji/" rel="noreferrer">@domo.software.bji ↗</a><small>CNPJ 61.036.407/0001-63</small>
       </div>
       <address>
         Rua Vinte e Nove de Setembro, 84 &mdash; Centro<br />Bom Jesus do Itabapoana, RJ<br />CEP 28360-000 ·

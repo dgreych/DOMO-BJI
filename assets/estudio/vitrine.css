@@ -1,0 +1,219 @@
+/* A apresentação da Domo usa as fontes e o símbolo do estúdio. */
+:root {--papel:#f9f8f1;--tinta:#181a1a;--cinza:#505250;--fio:#d6d5cc}
+.shell{width:min(89.5%,1380px)}
+.topo{height:88px}
+.topo .marca{font-size:2.48rem}
+.topo .botao,.partida .botao,.contato .botao{gap:15px;letter-spacing:-.015em}
+.topo .botao{min-height:45px;padding:12px 21px}
+nav{gap:clamp(20px,3vw,48px)}
+nav a{font-size:15px}
+.ig{font-size:14px;margin:14px 0 5px;display:inline-block;color:var(--azul)}
+.atalho,.editoria,.partida,.pos-cena,.tarja,.tarja span,.topo-conta,.pedido-demo,.avancar,.resposta>div{
+  display:flex;align-items:center
+}
+.atalho{display:inline-flex;gap:7px;min-height:44px;font-weight:700;letter-spacing:-.02em}
+.atalho svg{width:19px;height:19px;flex:none;transition:transform .22s}
+.atalho:hover svg{transform:translateX(3px)}
+.sr{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+.palco{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.09fr);gap:4%;align-items:center;padding-block:clamp(36px,3.35vw,68px) clamp(38px,4vw,72px)}
+.editoria{color:var(--azul);text-transform:uppercase;letter-spacing:.14em;font-size:12px;line-height:1.5;font-weight:700;gap:12px}
+.editoria span{width:30px;height:2px;background:currentColor}
+.manifesto h1{font:700 min(6.22vw,96px)/.99 var(--letra);letter-spacing:-.064em;margin:26px 0}
+.manifesto em{font:italic 400 1.065em/1 var(--livro);letter-spacing:-.057em}
+.proposta,.contexto h2+p,.processo p{font-size:clamp(18px,1.45vw,22px);line-height:1.5;color:var(--cinza);letter-spacing:-.016em;text-wrap:pretty}
+.proposta{max-width:40ch}
+.partida{gap:30px;margin-top:32px;flex-wrap:wrap}
+.partida .botao{min-height:52px;padding:14px 23px;font-size:16px;gap:20px}
+.partida .atalho{border-bottom:1px solid #989990;min-height:38px}
+#demonstracao{min-width:0;scroll-margin-top:4px}
+#demonstracao:focus{outline:none}
+.ramos{display:flex;justify-content:space-between;align-items:center;gap:4px;margin-bottom:14px}
+.ramos button{display:flex;gap:8px;justify-content:center;align-items:center;padding:9px clamp(8px,1vw,18px);min-height:45px;font-weight:700;font-size:clamp(14px,1.12vw,17px);letter-spacing:-.02em;border-radius:40px}
+.ramos button svg{width:20px;height:20px}
+.ramos button:not([aria-pressed=true]):hover{color:var(--azul);background:#e7e9f5}
+.ramos [aria-pressed=true]{background:var(--azul);color:white}
+.cena{position:relative;isolation:isolate;overflow:hidden;background:#282923;border-radius:20px;padding:clamp(17px,1.65vw,30px);min-height:clamp(435px,34.7vw,538px);display:flex;flex-direction:column;justify-content:space-between;gap:78px}
+#ambiente,.cena:after{position:absolute;inset:0;width:100%;height:100%;z-index:-2;object-fit:cover;object-position:50% center}
+.cena:after{content:"";z-index:-1;background:linear-gradient(170deg,#0e0d0a4d 2%,transparent 37%,#0c0a0633 80%,#04020055)}
+.tarja,.topo-conta,.pedido-demo,.pos-cena{justify-content:space-between;gap:10px}
+.tarja{color:white}
+.tarja span,.tarja button{border:1px solid #ffffff57;background:#14151c99;backdrop-filter:blur(12px);border-radius:30px}
+.tarja span{padding:8px 13px;font-size:12px;font-weight:700;gap:8px}
+.tarja i{width:7px;height:7px;border-radius:50%;background:#d3f8aa}
+.tarja button{width:44px;height:44px;display:grid;place-items:center}
+.tarja button:hover{background:#171717}
+.tarja button svg{width:19px}
+#comanda{width:min(84%,427px);align-self:center;box-shadow:0 10px 42px #0a080638;background:#fffefa;color:var(--tinta);border-radius:15px;padding:19px 21px 20px}
+.trilha{display:flex;gap:5px;margin-bottom:15px}
+.trilha i{display:block;flex:1;height:3px;border-radius:3px;background:#e4e5ed}
+.trilha .cheio{background:var(--azul)}
+.topo-conta h2{font:700 clamp(22px,1.79vw,28px)/1.12 var(--letra);letter-spacing:-.05em}
+#fase{font-size:12px;color:#233cae;background:#edf0ff;border-radius:6px;font-weight:700;padding:4px 9px;text-align:center}
+[data-step="3"] #fase{color:#185332;background:#d8f5de}
+.pedido-demo{border-top:1px dashed #cccac0;padding:13px 0;margin-top:14px;min-height:76px;font-size:16px;letter-spacing:-.018em}
+.pedido-demo small{display:block;color:#595e63;font-weight:400;font-size:13px;line-height:1.45;letter-spacing:0}
+#quantidade,#escolha{display:flex;align-items:center;border:1px solid #dadbdb;background:white;border-radius:10px;font-weight:700;flex-shrink:0}
+#quantidade button,#escolha button{min-width:42px;min-height:42px;padding:0 8px;border-radius:8px;font-size:21px;color:var(--azul)}
+#quantidade output{min-width:1.3em;text-align:center;font-variant-numeric:tabular-nums}
+#quantidade button:disabled{color:#969696;cursor:default}
+#escolha button{font-size:14px;min-width:47px}
+#escolha [aria-pressed=true]{background:#e1e6ff}
+#resumo-valor{text-align:right;flex-shrink:0}
+#resumo-valor strong{color:var(--azul);font-size:17px;font-variant-numeric:tabular-nums}
+.avancar{background:var(--azul);width:100%;min-height:48px;border-radius:10px;padding:11px 15px;font-weight:700;letter-spacing:-.013em;font-size:15px;gap:12px;color:white;justify-content:space-between;text-align:left;line-height:1.25}
+.avancar:hover{background:#102998}
+.avancar svg{width:19px;flex:none}
+#total-conta{margin-left:auto;white-space:nowrap}
+#total-conta:empty{display:none}
+.pos-cena{padding:6px 1px 0;color:var(--cinza);font-size:14px}
+.pos-cena .atalho{color:var(--azul);font-size:14px;gap:4px}
+.pos-cena svg{width:16px}
+.caminhos,.bastidores{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.09fr);gap:4%;align-items:start}
+.contexto h2{margin:24px 0 20px;font:700 clamp(43px,4.6vw,76px)/1.02 var(--letra);letter-spacing:-.06em}
+.contexto h2 em{font:italic 400 1.04em/1 var(--livro);letter-spacing:-.055em}
+.perguntas details,.processo details{border-bottom:1px solid var(--fio)}
+.perguntas summary,.processo summary{display:flex;align-items:center;justify-content:space-between;gap:16px;list-style:none;padding:22px 0;font:700 clamp(20px,1.65vw,26px)/1.28 var(--letra);letter-spacing:-.04em}
+.perguntas summary::-webkit-details-marker,.processo summary::-webkit-details-marker{display:none}
+.perguntas details:first-child summary{padding-top:0;min-height:52px}
+.perguntas summary i{display:grid;place-items:center;width:32px;aspect-ratio:1;border:1px solid var(--fio);border-radius:50%;color:var(--azul);flex-shrink:0}
+.perguntas summary i:after,.perguntas summary i:before{content:"";background:currentColor;width:13px;height:1.6px;grid-row:1;grid-column:1}
+.perguntas summary i:after{transform:rotate(90deg)}
+.perguntas details[open] summary i:after{display:none}
+.perguntas [open] summary i{color:white;border-color:var(--azul);background:var(--azul)}
+.perguntas [open] summary{color:var(--azul);padding-bottom:14px}
+.resposta{padding-bottom:18px}
+.resposta h3{font:700 17px/1.3 Sans,Arial,sans-serif;letter-spacing:-.015em}
+.resposta p,.processo details p{font-size:clamp(16px,1.22vw,19px);color:var(--cinza);line-height:1.53;max-width:55ch;letter-spacing:-.012em;margin:6px 0 12px;text-wrap:pretty}
+.resposta>div{gap:0 23px;flex-wrap:wrap}
+.resposta .atalho{font-size:15px;color:var(--azul);min-height:42px}
+.resposta .conversar{color:var(--tinta)}
+.atalho:hover{text-decoration:underline;text-underline-offset:5px}
+.partida .atalho:hover{text-decoration:none;border-color:currentColor}
+#trabalhos .imagem,.catalogo .imagem{border-radius:12px}
+#trabalhos .titulo h2,.cabecalho h1{font-family:var(--letra);font-weight:700;letter-spacing:-.055em}
+#trabalhos .titulo em,.cabecalho h1 em{font-family:var(--livro)}
+#trabalhos .atalho{color:var(--azul)}
+.processo>p+p{margin-top:18px}
+.processo summary{font-size:18px}
+.processo details[open] svg{transform:rotate(180deg)}
+#limpar-assunto{display:block;margin-top:14px;padding:10px 0;text-decoration:underline;text-underline-offset:5px}
+#painel .numeros{font-variant-numeric:tabular-nums}
+.catalogo .origem{display:inline-block;font-size:13px;line-height:1.4;font-weight:400;text-transform:none;letter-spacing:0;color:#515456}
+.catalogo .origem:before{content:"·";margin:0 8px}
+@media (max-width:1090px){
+ .ramos button{padding:8px 10px;gap:6px}
+ #comanda{width:min(96%,420px)}
+ .cena{min-height:405px}
+ .partida{gap:17px}.partida .botao{gap:12px;font-size:15px;padding:14px 18px}
+ .partida .atalho{font-size:15px}
+ .ramos button svg{width:17px}
+}
+@media (max-width:960px){
+ .ramos button{flex-direction:column;gap:3px;padding:7px 11px;border-radius:14px}
+ .ramos button svg{width:19px}
+ .topo .marca{font-size:2.15rem}
+ .topo .botao{padding:11px 15px}
+ nav{gap:17px}
+ #comanda{width:100%;padding:16px}
+ .partida .botao{min-height:48px;padding:12px 16px}
+ .partida .atalho{font-size:14px}
+ .manifesto h1{font-size:6.14vw}
+ .contexto h2{font-size:4.8vw}
+ .pos-cena{font-size:13px}
+ .pos-cena .atalho{font-size:13px}
+}
+@media (max-width:800px){
+ .palco,.caminhos,.bastidores{grid-template-columns:100%;gap:35px}
+ .manifesto{padding-top:8px}
+ .manifesto h1{font-size:clamp(48px,11.6vw,78px);margin:20px 0}
+ .proposta{max-width:46ch}
+ .ramos button{flex-direction:row;gap:7px;border-radius:30px;padding:9px 14px}
+ .cena{min-height:470px}
+ #comanda{width:min(100%,415px);padding:20px}
+ .contexto h2{font-size:clamp(42px,8.6vw,61px);margin:14px 0}
+ .contexto h2 br{display:none}
+
+ .partida{margin-top:24px;gap:25px}
+ .partida .botao{padding:13px 20px}
+ .partida .atalho{font-size:15px}
+}
+@media(max-width:730px){
+ .shell{width:90%}
+ .topo{height:auto;padding-block:12px}
+ .topo .marca{font-size:2.02rem}
+ nav{gap:8px 14px}
+ .topo .botao{gap:8px;min-height:43px;padding:10px 15px}
+ .editoria{font-size:11px;letter-spacing:.13em;gap:9px}
+ .editoria span{width:23px}
+ .palco{padding-top:31px;padding-bottom:32px;gap:31px}
+ .proposta{font-size:17px;line-height:1.49}
+ .manifesto h1{font-size:min(12.5vw,77px);letter-spacing:-.062em;margin:16px 0 18px}
+ .manifesto{padding:0}
+ .cena{min-height:410px;gap:82px}
+ .ramos button{padding:9px 10px}
+ .ramos{gap:0}
+ .contexto h2 br{display:block}
+ .contato .shell{gap:18px}
+ .caminhos,.bastidores{gap:26px}
+ .processo>p{font-size:17px}
+ .perguntas summary{font-size:20px}
+ .perguntas summary i{width:29px}
+}
+@media(max-width:510px){
+ .partida{gap:15px;justify-content:flex-start}
+ .partida .botao{padding:12px 16px;font-size:14px;gap:9px}
+ .partida .atalho{font-size:14px;gap:4px}
+ .partida svg{width:17px;height:17px}
+ .ramos{margin-bottom:10px;gap:3px}
+ .ramos button{font-size:13px;gap:4px;padding:7px 6px;flex:1;border-radius:12px;flex-direction:column}
+ .ramos button:first-child{flex:1.36}
+ .cena{border-radius:16px;min-height:390px;padding:13px}
+ #comanda{padding:15px;border-radius:12px}
+ .topo-conta h2{font-size:21px}
+ .trilha{margin-bottom:13px}
+ .pedido-demo{font-size:15px;gap:6px;min-height:74px;margin-top:12px;padding:11px 0}
+ .avancar{font-size:14px;gap:9px;padding:11px 13px}
+ #resumo-valor strong{font-size:15px}
+ .pos-cena{gap:6px}
+ .pos-cena .atalho{flex:none}
+ #quantidade button{min-width:39px}
+ #escolha button{min-width:42px}
+ .pos-cena span{max-width:56%}
+ .topo-conta{gap:6px}
+ #fase{font-size:11px}
+}
+@media(max-width:369px){
+ .topo .marca{font-size:1.73rem}
+ .topo .botao{font-size:13px;padding:9px 12px}
+ .partida{gap:12px}
+ .partida .botao,.partida .atalho{font-size:13px}
+ .partida .botao{padding:12px 13px}
+ .ramos button{font-size:12px;padding:7px 4px}
+ .cena{padding:10px}
+ #comanda{padding:12px}
+ #quantidade button{min-width:36px}
+ .avancar{font-size:13px}
+ .topo-conta h2{font-size:19px}
+ .pedido-demo small{font-size:12px}
+ #fase{font-size:10px;padding:5px}
+ .pos-cena,.pos-cena .atalho{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+}
+#movimentos li, .numeros > div, .dados > div{min-width:0;overflow-wrap:anywhere}
+#movimentos li>div{flex-wrap:wrap}
+#contato{scroll-margin-top:2rem}
+#comanda button:focus-visible,.ramos button:focus-visible{outline-offset:2px}
+@media(max-width:550px){
+ .numeros strong{font-size:clamp(17px,5.3vw,22px)}
+ .numeros{gap:15px 9px}
+ #movimentos li{flex-wrap:wrap}
+ .partida .atalho,.resposta .atalho{min-height:44px}
+}
+@media(max-width:800px) and (min-width:731px){
+ .topo .marca{font-size:1.95rem}
+ .topo .botao{gap:6px;padding:10px 12px}
+ .topo nav{gap:15px}
+ .topo nav a{font-size:14px}
+}

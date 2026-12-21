@@ -60,28 +60,36 @@ test("superfícies da Domo não promovem comunidades, marcas alheias ou contatos
   }
 });
 
-test("a abertura apresenta a Domo e o portfólio antes de qualquer simulação", () => {
-  const hero = home.split("<main")[1].split('id="trabalhos"')[0];
-  assert.match(hero, /<h1[^>]*>Sites e sistemas/);
-  assert.match(hero, /href="portfolio\/"/);
-  assert.match(hero, /href="portfolio\/dobra\/"/);
+test("na abertura há quatro atividades, começando com alimentação", () => {
+  const hero = home.split("<main")[1].split('id="entregas"')[0];
+  assert.match(hero, /<h1[^>]*>Software para/);
+  assert.match(home.split("<main")[0], /href="sistemas\/"/);
   assert.match(hero, /wa\.me\/5522997028553/);
-  assert.doesNotMatch(hero, /<form|id="pedido"|beleza-leal|hero-equipe|predador-lab|doze projetos/i);
-  const selected = home.split('id="trabalhos"')[1].split('id="demonstracao"')[0];
+  assert.deepEqual([...hero.matchAll(/data-ramo="([^"]+)"/g)].map(m => m[1]),
+    ["restaurante", "padaria", "pilates", "oficina"]);
+  assert.match(hero, /data-ramo="restaurante" aria-pressed="true"/);
+  assert.match(hero, /Simulação/);
+  assert.doesNotMatch(hero, /café|vidraçaria|hero-equipe|predador-lab/i);
+  const selected = home.split('id="trabalhos"')[1].split('id="estudio"')[0];
   for (const route of ["beleza-leal/", "portfolio/compasso/", "portfolio/sete-fornadas/"]) {
     assert.ok(selected.includes('href="' + route + '"'));
     assert.match(read(route + "index.html"), /<h1[ >]/);
   }
-  assert.doesNotMatch(selected, /<form/);
 });
-test("o exemplo de venda é opcional, explica as etapas e oferece o painel completo", () => {
-  const example = home.split('id="demonstracao"')[1].split('id="entregas"')[0];
-  assert.match(example, /Reserva|Reserve/);
-  assert.match(example, /pagamento/);
-  assert.match(example, /entrega/);
-  assert.match(example, /<details id="teste-venda">[\s\S]*?<summary>[\s\S]*?id="pedido"[\s\S]*?<\/details>/);
-  assert.match(example, /href="sistemas\/"/);
-  assert.match(example, /Nenhuma compra ou cobrança/);
+test("a escolha do problema leva à experiência e ao contato", () => {
+  const section = home.split('id="entregas"')[1].split('id="trabalhos"')[0];
+  const motives = [...section.matchAll(/data-motivo="([^"]+)"/g)].map(m => m[1]);
+  assert.equal(new Set(motives).size, 6);
+  assert.match(section, /href="sistemas\/"/);
+  assert.match(section, /href="portfolio\/"/);
+  assert.match(home, /Nenhuma compra ou cobrança/);
+  const js = read("assets/estudio/rotinas.js");
+  assert.doesNotMatch(js, /localStorage|fetch\(|XMLHttpRequest|sendBeacon|window\.open/);
+  assert.match(js, /encodeURIComponent/);
+  assert.match(js, /wa\.me\/5522997028553/);
+});
+test("o painel de venda explica reserva, pagamento e entrega", () => {
+  assert.match(read("sistemas/index.html"), /<option value="prato">Prato do dia/);
   const panel = read("sistemas/index.html");
   assert.match(panel, /id="painel"/);
   assert.match(panel, /class="guia-painel"[\s\S]*?href="#pedido"[\s\S]*?href="#pedidos"[\s\S]*?class="numeros"/);

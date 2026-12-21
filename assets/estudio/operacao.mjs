@@ -1,4 +1,6 @@
 export const goods = [
+  { sku: "prato", name: "Prato do dia", detail: "Uma porção", price: 3200, qty: 24, img: "mesa" },
+  // Manter o produto original para restaurar pedidos feitos nas versões anteriores.
   { sku: "cafe", name: "Café em grãos", detail: "Pacote de 250 g", price: 3600, qty: 28, img: "grao" },
   {
     sku: "pao",
